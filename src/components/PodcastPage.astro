@@ -9,6 +9,69 @@ const { lang, alternateUrl } = Astro.props;
 const isLv = lang === 'lv';
 const playlistId = 'PLfpAVBirI9Bh3fZ_yCCMQbRENF4kKuN4V';
 
+const englishEpisodes: Record<number, { title: string; description: string }> = {
+  "15": {
+    "title": "Literature, Models, Intelligence",
+    "description": "Haralds Matulis talks with literary scholar and National Library of Latvia researcher Anda Baklāne about the path from literature and philosophy to digital humanities, the role of models and interdisciplinary research. They also discuss her roles as a literary critic and a digital humanities researcher, and how to use large language models in literary research without letting artificial intelligence do the research for you."
+  },
+  "14": {
+    "title": "The Library and Digital Tools for Researchers",
+    "description": "A conversation about the University of Latvia Library as both a physical and digital library, the digital tools available to researchers, and the potential impact of artificial intelligence on library work."
+  },
+  "13": {
+    "title": "AI Literacy for Humanities Researchers",
+    "description": "A conversation about artificial intelligence tools for humanities and social science researchers, critical thinking, effective prompting and working with unstructured data."
+  },
+  "12": {
+    "title": "Programming and Artificial Intelligence in Digital Humanities",
+    "description": "A conversation about programming, data mining and machine learning in digital humanities, research tools at the National Library of Latvia, and learning to code."
+  },
+  "11": {
+    "title": "Digital Methods in Historical Research",
+    "description": "A conversation about using digital methods in historical research and a Latvian War Museum historian’s experience of working with digital sources and research approaches."
+  },
+  "10": {
+    "title": "The Beginnings of Computational Linguistics in Latvia",
+    "description": "A look back at the beginnings of computational linguistics in Latvia, early machine translation, linguistic statistics and the creation of a frequency dictionary of Latvian journalistic writing."
+  },
+  "9": {
+    "title": "Linguistics in the Digital Age",
+    "description": "A conversation about the work of the Latvian Language Institute, the role of digital technologies in linguistics, the formation of new words and public participation in digital crowdsourcing initiatives."
+  },
+  "8": {
+    "title": "Language Technologies and Digital Humanities",
+    "description": "A conversation about the history of language technologies in Latvia, the Artificial Intelligence Laboratory, large language models for Latvian and language resources in the CLARIN repository."
+  },
+  "7": {
+    "title": "Digital Humanities from a Policymaker’s Perspective",
+    "description": "A conversation about collaboration between researchers and policymakers, state research programmes, the Research and Innovation Strategy for Smart Specialisation (RIS3), advanced digital skills and microcredentials."
+  },
+  "6": {
+    "title": "Endangered Communities: The Livonians and Digital Humanities",
+    "description": "A conversation about the role of digital resources in documenting, researching and standardising the Livonian language and culture, and making them accessible."
+  },
+  "5": {
+    "title": "Studying Digital Humanities at Riga Technical University",
+    "description": "A conversation about the master’s programme in digital humanities at Riga Technical University, its main areas of study, student backgrounds and internship opportunities."
+  },
+  "4": {
+    "title": "Citizen Science and Digital Humanities",
+    "description": "A conversation about the concept and current state of citizen science in Latvia, the “Balsu talka” voice crowdsourcing campaign, the roles of researchers and contributors, and data quality."
+  },
+  "3": {
+    "title": "The Latgalian Language and the Digital World",
+    "description": "A conversation with Sanita Martena, Professor of Applied Linguistics at Rēzekne Academy of Technologies, about the Latgalian language and the digital world."
+  },
+  "2": {
+    "title": "Getting Started in Digital Humanities",
+    "description": "A conversation about personal experience in digital humanities, the distinctive features of the research field, and advice on where beginners should start and what they should avoid."
+  },
+  "1": {
+    "title": "Speech Corpora",
+    "description": "A conversation about the history of text and speech corpora, the study of spoken language, Latvian speech recognition and training artificial intelligence."
+  }
+};
+
 const episodes = [
   { number: 15, video: 'y6s8k8cXmrw', title: 'Literatūra, modeļi, intelekts', guest: 'Anda Baklāne', description: 'Haralds Matulis sarunā ar literatūrzinātnieci, Latvijas Nacionālās bibliotēkas pētnieci Andu Baklāni par ceļu no literatūras un filozofijas uz digitālajām humanitārajām zinātnēm, modeļiem un starpdisciplināru pētniecību. Arī par literatūrkritiķes un DH pētnieces lomām un lielo valodas modeļu izmantošanu literatūras pētniecībā, neļaujot mākslīgajam intelektam darīt pētniecību pētnieka vietā.', support: 'Raidieraksta sērija tapusi sadarbībā ar Valsts pētījumu programmu “Latviešu literatūra kā piederība: personības, poētika un publiskā telpa (LITBEL)” (Nr. VPP-IZM-Letonika-2025/1-0006).' },
   { number: 14, video: 'Tx7VS9Jhn-w', title: 'Bibliotēka un digitālie rīki pētniekiem', guest: 'Uldis Zariņš', description: 'Saruna par Latvijas Universitātes bibliotēku kā fizisku un digitālu bibliotēku, pētniekiem pieejamajiem digitālajiem rīkiem un mākslīgā intelekta iespējamo ietekmi uz bibliotēku darbu.' },
@@ -25,12 +88,12 @@ const episodes = [
   { number: 3, video: '_CZaGdAzvKY', title: 'Latgaliešu valoda un digitālā vide', guest: 'Sanita Martena', description: 'Saruna ar Rēzeknes Tehnoloģiju akadēmijas lietišķās valodniecības profesori Sanitu Martenu par latgaliešu valodu un digitālo vidi.' },
   { number: 2, video: '8ajEssYdL-g', title: 'Ko darīt DH iesācējiem', guest: 'Anda Baklāne', description: 'Saruna par personisko pieredzi digitālajās humanitārajās zinātnēs, pētnieciskā lauka specifiku un ieteikumiem, ar ko sākt un ar ko labāk nesākt DH iesācējiem.' },
   { number: 1, video: '9vAdw9o5vRE', title: 'Runas korpusi', guest: 'Ilze Auziņa', description: 'Saruna par tekstu un runas korpusu vēsturi, dzīvās valodas pētniecības specifiku, latviešu valodas runas atpazīšanu un mākslīgā intelekta apmācīšanu.' },
-].map(episode => ({ ...episode, id: `epizode-${String(episode.number).padStart(2, '0')}`, image: `/assets/podcast/episode-${String(episode.number).padStart(2, '0')}.${episode.number === 15 ? 'png' : 'jpg'}`, url: `https://www.youtube.com/watch?v=${episode.video}&list=${playlistId}&index=${episode.number}` }));
+].map(episode => ({ ...episode, ...(!isLv ? englishEpisodes[episode.number] : {}), support: !isLv && episode.support ? 'This episode was produced in cooperation with the State Research Programme “Latvian Literature as Belonging: Personalities, Poetics and Public Space (LITBEL)” (No. VPP-IZM-Letonika-2025/1-0006).' : episode.support, id: `epizode-${String(episode.number).padStart(2, '0')}`, image: `/assets/podcast/episode-${String(episode.number).padStart(2, '0')}.${episode.number === 15 ? 'png' : 'jpg'}`, url: `https://www.youtube.com/watch?v=${episode.video}&list=${playlistId}&index=${episode.number}` }));
 
 const labels = isLv ? {
   title: 'Raidieraksts “Digitālās humanitārās zinātnes”', kicker: 'Sarunas par digitālajām humanitārajām zinātnēm Latvijā', intro: 'Raidierakstā piedāvājam sarunas ar digitālo humanitāro zinātņu jomas pārstāvjiem par aktuālākajiem pētījumiem, metodēm, resursiem un pieredzi Latvijā.', detail: 'Raidierakstu kopīgi organizē Latvijas Universitātes Literatūras, folkloras un mākslas institūts un Latvijas Nacionālā bibliotēka.', playlist: 'Atskaņošanas saraksts', playlistHelp: `Visas ${episodes.length} epizodes vienuviet`, openPlaylist: 'Atvērt YouTube atskaņošanas sarakstu', archive: 'Epizožu arhīvs', search: 'Meklēt pēc tēmas vai viesa', episodes: 'epizodes', episode: 'Epizode', guest: 'Viesis', moderator: 'Moderators', watch: 'Skatīties YouTube', copy: 'Kopēt saiti uz epizodi', copied: 'Saite nokopēta', empty: 'Neviena epizode netika atrasta.', originalNote: '', description: `Raidieraksta “Digitālās humanitārās zinātnes” ${episodes.length} epizožu arhīvs.`
 } : {
-  title: 'Digital Humanities Podcast', kicker: 'Conversations about digital humanities in Latvia', intro: 'The podcast features conversations with representatives of the digital humanities community about current research, methods, resources and experiences in Latvia.', detail: 'The podcast is jointly organised by the Institute of Literature, Folklore and Art, University of Latvia, and the National Library of Latvia.', playlist: 'Playlist', playlistHelp: `All ${episodes.length} episodes in one place`, openPlaylist: 'Open the YouTube playlist', archive: 'Episode archive', search: 'Search by topic or guest', episodes: 'episodes', episode: 'Episode', guest: 'Guest', moderator: 'Moderator', watch: 'Watch on YouTube', copy: 'Copy link to episode', copied: 'Link copied', empty: 'No episodes found.', originalNote: 'Episode titles and descriptions are retained in Latvian where no English source text is available.', description: `Archive of all ${episodes.length} episodes of the Digital Humanities Podcast.`
+  title: 'Digital Humanities Podcast', kicker: 'Conversations about digital humanities in Latvia', intro: 'The podcast features conversations with representatives of the digital humanities community about current research, methods, resources and experiences in Latvia.', detail: 'The podcast is jointly organised by the Institute of Literature, Folklore and Art, University of Latvia, and the National Library of Latvia.', playlist: 'Playlist', playlistHelp: `All ${episodes.length} episodes in one place`, openPlaylist: 'Open the YouTube playlist', archive: 'Episode archive', search: 'Search by topic or guest', episodes: 'episodes', episode: 'Episode', guest: 'Guest', moderator: 'Moderator', watch: 'Watch on YouTube', copy: 'Copy link to episode', copied: 'Link copied', empty: 'No episodes found.', originalNote: 'All podcast episodes are in Latvian.', description: `Archive of all ${episodes.length} episodes of the Digital Humanities Podcast.`
 };
 ---
 <BaseLayout title={`${labels.title} – Digital Humanities LV`} description={labels.description} lang={lang} alternateUrl={alternateUrl}>
