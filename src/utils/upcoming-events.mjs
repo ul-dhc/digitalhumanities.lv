@@ -17,3 +17,11 @@ export function getUpcomingEvents(records, language, today) {
     || (a.event_time || '').localeCompare(b.event_time || '')
     || a.record_id.localeCompare(b.record_id));
 }
+
+export function getHomepageHighlights(records, language, today) {
+  const unique = [...new Map(records.map(record => [record.record_id, record])).values()];
+  const news = unique.filter(record => record.language === language
+    && record.status === 'published' && record.content_type === 'news' && record.featured)
+    .sort((a, b) => b.published_at.localeCompare(a.published_at));
+  return news.length ? news : getUpcomingEvents(unique, language, today);
+}
