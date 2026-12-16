@@ -43,8 +43,8 @@ const specialEvents = isLv ? [
       {items.map(([label, href], index) => index === 0 ? (
         <div class="nav-dropdown">
           <a href={href}>{label}</a>
-          <button class="dropdown-toggle" aria-expanded="false" aria-label={isLv ? 'Atvērt norišu izvēlni' : 'Open events menu'}><ChevronDown size={16} /></button>
-          <div class="dropdown-panel updates-dropdown">
+          <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="updates-menu" aria-label={isLv ? 'Norišu apakšizvēlne' : 'Events submenu'}><ChevronDown size={16} /></button>
+          <div id="updates-menu" class="dropdown-panel updates-dropdown">
             {updatesMain.map(([text, url]) => <a class="dropdown-primary" href={url}>{text}</a>)}
             {specialEvents.map(([text, year, url]) => <a class="dropdown-child" href={url}><span>{text}</span><small>{year}</small></a>)}
             {updateSeries.map(([text, url]) => <a class="dropdown-primary" href={url}>{text}</a>)}

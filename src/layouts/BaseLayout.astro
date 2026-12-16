@@ -42,7 +42,7 @@ const { title, description, lang, alternateUrl } = Astro.props;
   <body>
     <a class="skip-link" href="#main">{lang === 'lv' ? 'Pāriet uz saturu' : 'Skip to content'}</a>
     <Header lang={lang} alternateUrl={alternateUrl} />
-    <main id="main"><slot /></main>
+    <main id="main" tabindex="-1"><slot /></main>
     <Footer lang={lang} />
     <script is:inline src="/site.js"></script>
   </body>

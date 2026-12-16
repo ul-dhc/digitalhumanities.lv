@@ -7,6 +7,7 @@
   --text: #151528;
   --muted: #626276;
   --line: #dedee7;
+  --control-border: #858596;
   --accent: #6240e8;
   --accent-soft: #eeeafe;
   --button-primary: #5131c8;
@@ -25,6 +26,7 @@
   --text: #f2f1f7;
   --muted: #aaa9b8;
   --line: #2d2e3e;
+  --control-border: #858596;
   --accent: #ad7aff;
   --accent-soft: #251b3c;
   --button-primary: #6840b8;
@@ -67,7 +69,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .dropdown-toggle { border: 0; border-radius: 6px; background: none; color: inherit; padding: 12px 3px; display: grid; place-items: center; cursor: pointer; transition: color .18s ease, background .18s ease; }
 .dropdown-toggle:hover, .dropdown-toggle:focus-visible, .language:hover, .language:focus-visible { background: var(--surface-soft); color: var(--accent); }
 .dropdown-panel { display: none; position: absolute; top: 60px; left: -16px; width: 220px; padding: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: var(--shadow); }
-.dropdown-toggle[aria-expanded='true'] + .dropdown-panel, .nav-dropdown:focus-within .dropdown-panel { display: grid; }
+.dropdown-toggle[aria-expanded='true'] + .dropdown-panel { display: grid; }
 .dropdown-panel a { padding: 10px 12px; border-radius: 6px; }
 .dropdown-panel a:hover { background: var(--surface-soft); }
 .updates-dropdown { width: 286px; padding: 10px; }
@@ -1334,3 +1336,49 @@ h1 { margin: 0; max-width: 760px; font-size: clamp(2.7rem, 4.3vw, 4.25rem); line
   .upcoming-event-poster { max-width: 360px; }
   .upcoming-event-card .button { flex-grow: 1; }
 }
+
+/* Keep decorative dividers subtle, but make control boundaries and focus clear. */
+:root :is(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+html { scroll-padding-top: 100px; }
+#main { scroll-margin-top: 100px; }
+#main:focus { outline: none; }
+:root :is(.resource-search, .resource-sort, .resource-creator-search, .resource-page-size,
+  .archive-search, .seminar-search, .podcast-search):focus-within {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+:root :is(.resource-search, .resource-sort, .resource-creator-search, .resource-page-size,
+  .archive-search, .seminar-search, .podcast-search) :is(input, select):focus-visible {
+  outline: none;
+}
+:root :is(.resource-search, .resource-sort, .resource-creator-search, .resource-filter-toggle,
+  .resource-access-trigger, .resource-view-toggle, .archive-search, .seminar-search,
+  .podcast-search, .newsletter input, .button.secondary) {
+  border-color: var(--control-border);
+}
+.resource-filter-options span svg { border-color: var(--control-border); }
+.resource-network-node:focus-visible { opacity: 1; }
+.resource-network-node:focus-visible .node-core {
+  stroke: var(--text);
+  stroke-width: 2;
+}
+.resource-creator-options { padding: 5px; }
+.mobile-nav { max-height: calc(100dvh - 90px); overflow-y: auto; }
+:where(h1, h2, h3, p, a) { overflow-wrap: anywhere; }
+@media (max-width: 1120px) {
+  .resource-filters { visibility: hidden; }
+  .resources-page.filters-open .resource-filters { visibility: visible; }
+}
+@media (max-width: 760px) {
+  .header-inner { flex-wrap: wrap; padding-block: 8px; }
+  .header-tools { flex-shrink: 0; }
+  .resource-sort select { min-width: 0; max-width: 100%; }
+  .resource-sort { gap: 5px; }
+  .resource-view-toggle { flex-wrap: wrap; }
+}
+
+/* Contain absolute screen-reader labels within the scrolling timeline. */
+.archive-pixel-timeline { position: relative; }

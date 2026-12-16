@@ -110,8 +110,8 @@ const accessLabel = (value = '') => {
     <section class="resources-directory shell">
       <div class="resources-topbar">
         <label class="resource-search"><Search size={20} /><span class="sr-only">{copy.search}</span><input type="search" placeholder={copy.search} data-resource-search /></label>
-        <button class="resource-filter-toggle" type="button" aria-expanded="false" data-filter-toggle><Filter size={18} /><span>{copy.filters}</span><span class="resource-filter-count" data-filter-count hidden>0</span></button>
-        <label class="resource-sort"><span>{copy.sort}</span><select data-resource-sort><option value="random">{copy.recommended}</option><option value="az">{copy.az}</option><option value="za">{copy.za}</option></select><ChevronDown size={15} /></label>
+        <button class="resource-filter-toggle" type="button" aria-expanded="false" aria-controls="resource-filters" data-filter-toggle><Filter size={18} /><span>{copy.filters}</span><span class="resource-filter-count" data-filter-count hidden>0</span></button>
+        <label class="resource-sort"><span>{copy.sort}</span><select data-resource-sort aria-label={copy.sort}><option value="random">{copy.recommended}</option><option value="az">{copy.az}</option><option value="za">{copy.za}</option></select><ChevronDown size={15} /></label>
         <div class="resource-view-toggle" aria-label={copy.view}>
           <button type="button" data-resource-view="cards" aria-pressed="true" title={copy.cards}><Grid2X2 size={17} /><span>{copy.cards}</span></button>
           <button type="button" data-resource-view="list" aria-pressed="false" title={copy.list}><List size={18} /><span>{copy.list}</span></button>
@@ -120,7 +120,7 @@ const accessLabel = (value = '') => {
       </div>
 
       <div class="resource-workspace">
-        <aside class="resource-filters" data-resource-filters>
+        <aside id="resource-filters" class="resource-filters" data-resource-filters>
           <div class="resource-filter-heading"><div><SlidersHorizontal size={17} /><strong>{copy.filters}</strong><small>{copy.filterHint}</small></div><button type="button" data-filter-close aria-label={copy.close}><X size={20} /></button></div>
           <fieldset><legend>{copy.type}</legend><div class="resource-filter-options">{typeDefs.map(([value,, label]) => <label><input type="checkbox" value={value} data-resource-type /><span><Check size={13} />{label}</span></label>)}</div></fieldset>
           <fieldset><legend>{copy.topic}</legend><div class="resource-filter-options">{topicDefs.map(([value,, label]) => <label><input type="checkbox" value={value} data-resource-topic /><span><Check size={13} />{label}</span></label>)}</div></fieldset>
@@ -377,7 +377,35 @@ const accessLabel = (value = '') => {
       }
       return cardCreators.includes(filter.value) || Boolean(filter.code && cardCreatorCodes.includes(filter.code));
     };
-    const closeFilters = () => { root.classList.remove('filters-open'); filterToggle?.setAttribute('aria-expanded', 'false'); };
+    const compactFilters = window.matchMedia('(max-width: 1120px)');
+    const syncFilterAccess = () => {
+      if (filterPanel) filterPanel.inert = compactFilters.matches && !root.classList.contains('filters-open');
+    };
+    const closeFilters = () => {
+      const wasOpen = root.classList.contains('filters-open');
+      root.classList.remove('filters-open');
+      filterToggle?.setAttribute('aria-expanded', 'false');
+      if (wasOpen && compactFilters.matches) filterToggle?.focus();
+      syncFilterAccess();
+    };
+    syncFilterAccess();
+    compactFilters.addEventListener('change', () => {
+      // Do not leave keyboard focus inside a panel that is becoming hidden.
+      if (compactFilters.matches && filterPanel?.contains(document.activeElement)) filterToggle?.focus();
+      closeFilters();
+      syncFilterAccess();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (!compactFilters.matches || !root.classList.contains('filters-open')) return;
+      if (event.key === 'Escape') { event.preventDefault(); closeFilters(); }
+      if (event.key === 'Tab' && filterPanel) {
+        const controls = [...filterPanel.querySelectorAll<HTMLElement>('button, input, select, a[href]')]
+          .filter((element) => !element.closest('[hidden]') && !element.matches(':disabled') && element.getClientRects().length);
+        const first = controls[0], last = controls[controls.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+      }
+    });
     const renderActiveFilters = () => {
       if (!activeFilters) return;
       activeFilters.replaceChildren();
@@ -458,7 +486,13 @@ const accessLabel = (value = '') => {
     root.querySelector('[data-resource-reset]')?.addEventListener('click', resetFilters);
     previous?.addEventListener('click', () => { currentPage--; applyFilters(); root.querySelector('.resources-topbar')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
     next?.addEventListener('click', () => { currentPage++; applyFilters(); root.querySelector('.resources-topbar')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
-    filterToggle?.addEventListener('click', () => { const open = root.classList.toggle('filters-open'); filterToggle.setAttribute('aria-expanded', String(open)); });
+    filterToggle?.addEventListener('click', () => {
+      if (root.classList.contains('filters-open')) { closeFilters(); return; }
+      root.classList.add('filters-open');
+      filterToggle.setAttribute('aria-expanded', 'true');
+      syncFilterAccess();
+      filterPanel?.querySelector<HTMLButtonElement>('[data-filter-close]')?.focus();
+    });
     root.querySelector('[data-filter-close]')?.addEventListener('click', closeFilters);
     root.querySelector('[data-filter-scrim]')?.addEventListener('click', closeFilters);
 
