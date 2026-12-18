@@ -1,5 +1,5 @@
 ---
-import { Check, ChevronDown, Database, ExternalLink, Filter, Focus, Grid2X2, Link2, List, Network, Orbit, Pause, Pin, Play, Plus, RotateCcw, Search, SlidersHorizontal, X, ZoomIn, ZoomOut } from '@lucide/astro';
+import { Check, ChevronDown, Database, ExternalLink, Filter, Focus, Grid2X2, Link2, List, Network, Orbit, Pause, Pin, Play, RotateCcw, Search, SlidersHorizontal, X, ZoomIn, ZoomOut } from '@lucide/astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBackLink from './HomeBackLink.astro';
 import resourceData from '../data/resources.json';
@@ -166,7 +166,7 @@ const accessLabel = (value = '') => {
                       <div class="resource-topic-tags">{topics.map(({ value, label }) => <span data-kind={value}>{label}</span>)}</div>
                     </div>
                   </div>
-                  <span class="resource-open" aria-hidden="true"><Plus size={18} /></span>
+                  <span class="resource-open" aria-hidden="true"><ChevronDown size={18} /></span>
                 </button>
                 <template data-resource-detail>
                   <div class="resource-detail-layout">

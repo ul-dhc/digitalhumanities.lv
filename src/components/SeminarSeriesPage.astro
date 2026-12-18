@@ -1,5 +1,5 @@
 ---
-import { CalendarDays, Check, ExternalLink, Link2, Play, Search, Users } from '@lucide/astro';
+import { CalendarDays, Check, ChevronDown, ExternalLink, Link2, Play, Search, Users } from '@lucide/astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBackLink from './HomeBackLink.astro';
 import SheetMarkdown from './SheetMarkdown.astro';
@@ -96,6 +96,7 @@ const formatDate = (item: typeof items[number]) => item.dateEnd
     <div class="seminar-list">
       {items.map((item, index) => <details class="seminar-item" id={item.id} data-seminar-item data-year={item.date.slice(0, 4)} data-search={`${item.title} ${item.speakers} ${item.description}`.toLocaleLowerCase(lang)} open={index === 0}>
         <summary aria-label={`${labels.expand}: ${item.title}`}>
+          <ChevronDown class="seminar-item-chevron" size={20} aria-hidden="true" />
           <div class="seminar-thumb">{item.image && <img src={item.image} alt="" width="1200" height="600" loading={index === 0 ? 'eager' : 'lazy'} />}</div>
           <div class="seminar-summary-copy"><div class="seminar-date"><CalendarDays size={16} /><time datetime={item.date}>{formatDate(item)}</time></div><h3>{item.title}</h3><p>{item.speakers}</p></div>
           <button class="seminar-copy-link" type="button" data-copy={item.id} data-copy-label={labels.copy} data-copied-label={labels.copied} aria-label={labels.copy} title={labels.copy}><Link2 class="link-icon" size={18} /><Check class="check-icon" size={18} /></button>
