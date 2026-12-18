@@ -3,6 +3,7 @@ import { ArrowDown, ArrowLeft, CalendarRange } from '@lucide/astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LegacyProjectBlock from './LegacyProjectBlock.astro';
 import ProjectEventArchive from './ProjectEventArchive.astro';
+import { projectNews } from '../data/project-news-content';
 
 interface Link { text: string; url: string; }
 interface Block { tag: string; text?: string; links?: Link[]; src?: string; alt?: string; }
@@ -141,6 +142,9 @@ const facts: ProjectFact[] = (['number', 'source', 'period', 'amount'] as FactKe
 const profileKeywords = keywordSets[slug]?.[lang] || [];
 if (profileKeywords.length) facts.push({ label: isLv ? 'Atslēgas vārdi' : 'Keywords', value: '', keywords: profileKeywords, wide: true });
 if (facts.length) sectionFacts.set(aboutSection, facts);
+if (!sections.some((section) => section.events) && projectNews.some((entry) => entry.status === 'published' && entry.language === lang && entry.project_id === slug)) {
+  sections.push({ title: isLv ? 'Projekta aktualitātes' : 'Project updates', blocks: [], events: true });
+}
 const orderedSections = [...sections.filter((section) => !section.events), ...sections.filter((section) => section.events)];
 ---
 <BaseLayout title={`${acronym} – ${title}`} description={title} lang={lang} alternateUrl={alternateUrl}>

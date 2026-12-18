@@ -1,0 +1,2440 @@
+{
+  "lv": {
+    "year": "2025",
+    "edition": "7th",
+    "dates": "4–8 August 2025",
+    "place": "House of Science, University of Latvia, Riga",
+    "theme": "Digital Methods for History Research",
+    "image": "/assets/bssdh/2025.jpg",
+    "topics": [
+      "Handwritten text recognition",
+      "Historical networks",
+      "GIS and mapping",
+      "AI for humanities"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b></b>\n</p><p>7th Baltic Summer School of Digital Humanities \n<i>Digital Methods for History Studies</i></p><p></p><i><b></b></i><p></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <p></p>\n<p>\n</p>\n\n<p></p><p><b>Welcome to BSSDH2025!</b></p>\n<p>We’re happy to welcome all participants to the 7th Baltic Summer School of Digital Humanities 2025. The programme begins on <b>August 4, 13:00</b> – you can find the full schedule <a href=\"Programme/index.html\">here</a>.</p>\n<p>To help you settle in and explore the city, we’ve also prepared a brief and unconventional <b><a href=\"https://drive.google.com/file/d/1TjyoUkP9n-0i_uQtWIJY_3qtjFRWWBtc/view?usp=sharing\" target=\"_blank\" rel=\"noopener\">Rīga Summer Guide</a></b> – perfect for discovering what’s beyond the usual tourist routes.</p>\n<p>We look forward to meeting you in Rīga!</p><p>*</p><p></p><p>The 7th Baltic Summer School for Digital Humanities will be held in Riga at the University of Latvia's House of Science from August 4–8. This year’s Summer School will focus on topics relevant to history researchers, students, and anyone interested in exploring history and humanities through digital methods. Lectures and workshops will cover subjects such as automated digitization of handwritten texts, network visualization, historical networks, spatial analysis and mapping (GIS), as well as a practical overview of the emerging AI technologies and their use in humanities research, by using chat prompting versions and also accessing LLM (large language models) with API. You can see the confirmed keynote lectures and workshops here, the full programme will be finalized during March.</p><p><b>PARTICIPANTS</b></p><p>There are no prerequisites for participation, as the workshops do not require any prior knowledge of Digital Humanities computing. The summer school is aimed at humanities researchers and students who have interest in digital methods, with beginner to intermediate skills in digital humanities. Learning computers and new technologies for humanists can be a demanding task. Building on the experience of previous years, BSSDH strives to create a community where participants can share their challenges, their findings and their know-how with each other. For that reason we plan daily wrap-up and sharing sessions – to process what was experienced during the day, what has been learned, and what needs to be addressed again.&nbsp;</p><p><b>REGISTRATION FEE</b><b><br></b></p><p>The fee for the Summer School is 50 EUR. Payment is due upon receipt of confirmation of acceptance. The registration fee covers access to all workshops, lectures, receptions, and refreshments as outlined in the programme. Participants are responsible for organizing their own accommodation, travel arrangements, and covering these expenses.</p><p>\nECTS points or micro-credentials will be awarded upon completion of all requirements.\n\n<br></p><p></p><p>Please note that we do not provide visas for travel.</p><p>\n<b>REGISTRATION FORM</b><b><br></b></p><p>The initial round of applications is open until March 20, \nor until class capacity is reached. Applicants will be notified by April 3 regarding their acceptance to the BSSDH2025. (Registration is already closed)</p><p><b>ORGANIZERS</b><br></p><p>\n</p><p>Sanita Reinsone<sup>2</sup>, Haralds Matulis<sup>1, 2</sup>, Anda Baklāne<sup>3</sup>, Elīna Gailīte<sup>1</sup>, Ieva Vīvere<sup>1</sup>, Jānis Daugavietis<sup>1</sup>, Jānis Tomaševskis<sup>2</sup>, Ilze Ļaksa-Timinska<sup>1, 2</sup>, Mārcis Kalniņš<sup>2</sup>, Eva Ausēja<sup>3</sup>, Ieva Garda-Rozenberga1.&nbsp;</p><p>BSSDH 2025 is organized by a joint effort of the&nbsp;<a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art (University of Latvia)</a><sup>1</sup>, DH Center at the&nbsp;<a href=\"https://www.hzf.lu.lv/en/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities of the University of Latvia</a><sup>2,</sup> and <a href=\"../../institutions/nll/index.html\">National Library of Latvia</a><sup>3</sup>.</p><p></p><p><b>SUPPORTERS</b><b><br></b>State Research programme<br><a href=\"https://www.lvi.lu.lv/en/historylv-xx-xxi/\" target=\"_blank\" rel=\"noopener\">VPP-IZM-Vēsture-2023/1-0003</a></p><p><a href=\"https://www.hzf.lu.lv/en/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities of the University of Latvia</a></p><p><a href=\"https://www.kkf.lv/index/english.html\" target=\"_blank\" rel=\"noopener\">State Culture Capital Foundation</a></p><p>Project “University of Latvia and Institutes in the European Research Area – Excellence in Research and Collaboration” (Project No. 1.1.1.5/3/25/I/011).</p><p>\n\n\n</p><p>\nERAF project No. 1.1.1.5/3/25/I/011 “Latvijas Universitāte un institūti Eiropas pētniecības telpā- izcilība pētniecībā un sadarbībā”.\n\n</p><p></p><p><b>CONTACT US<br></b>Coordinator Elīna Gailīte<br><a href=\"mailto:dh@lulfmi.lv\">dh@lulfmi.lv</a></p><p><br></p>\n\n \n\n<p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>PROGRAMME</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>4–8 AUGUST, 2025</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location:&nbsp;</b><b>House of Science, University of Latvia (</b><b>Jelgavas Street 3, Riga)<br>Auditorium: Gamma, 1st floor.&nbsp;</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<p>August 4</p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00–13.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.45–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Opening of Summer School</b><br>Chair: Sanita Reinsone<br>Welcome speeches: Prof. <b>Indra Karapetjana,&nbsp;</b>Vice-Dean for Studies of the&nbsp;University of Latvia, Faculty of Humanities; PhD <b>Anda Baklāne</b>,&nbsp;<i>Head of Digital Research Services at the National Library of Latvia</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00–15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 1<br><strong>Fragments from the Past: the Computational Study of Missing Records </strong><br><i>Gabor Mihaly Toth</i><br><i>Chair: Sanita Reinsone</i><br>(<a href=\"https://www.youtube.com/watch?v=6d5vnZg7Bx8\" target=\"_blank\" rel=\"noopener\">Opening &amp; the first keynote on YouTube</a>)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30–16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00–16.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Pre-workshop session <br><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.00–19.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Reception and networking</b><br>7th floor, UL House of Science",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 5",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00–9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30–11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open Lecture 2</b><br>Reading Code That Reads Text: An Introduction to Python<br><i>Daniel Ihrmark</i><br><b>Chair: Haralds Matulis<br></b><a href=\"https://www.youtube.com/watch?v=VxP9otWYQ0s\" target=\"_blank\" rel=\"noopener\">(Recording on YouTube)</a>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00–11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30–13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1</b><br>Reading Code That Reads Text: An Introduction to Python<br><i>Daniel Ihrmark</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00–15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b><br>Unlock every doc! Using Transkribus<br><i>Annemieke Romein</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30–16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00–17.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b><br>Unlock every doc! Using Transkribus<br><i>Annemieke Romein</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.30–18.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Coffee break &amp; Reflection session</b><br><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "18.30–",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Social Programme<br>Guided tour at the National Library of Latvia with Anda Baklāne. Meeting point: near the House of Science",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 6",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00–9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30–11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 3</b><br>Network Analysis for Humanists<br><b><i>Giovanni Pietro Vitali</i><br></b><i>Introduction: Sanita Reinsone</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00–11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30–13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 3</b><br>Network Analysis for Humanists<br><i>Giovanni Pietro Vitali</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00–15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open Lecture 3</b><br>Numbers and Networks: Between Quantitative History and Digital Humanities<br><b><i>Claire Lemercier</i><br></b><i>Chair: Ieva Weaver</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30–16.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Coffee break &amp; Reflection session</b><br><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.30–",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Social Programme<br><table><tbody><tr><td><b>Walking tour “Āgenskalns Then and Now” </b>(starting point: near House of Science)<br>On Wednesday, August 6th at 5:00 PM, BSSDH 2025 participants and lecturers will have the opportunity to take part in a slightly educational and somewhat entertaining walk through the parks and wooden buildings of Āgenskalns, a historic district of Riga. The approximately 90-minute walk, led by the Summer School organizers, historian <b>Jānis Tomaševskis</b>, and the National Library of Latvia researcher <b>Anda Baklāne</b>, will end at the historic Āgenskalns Market, where everyone will have the opportunity to taste various local and foreign drinks and dishes, as well as to chat with other participants and lecturers in a relaxed atmosphere.</td></tr><tr><td></td></tr></tbody></table><br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 7",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00–9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30–11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open Lecture 4</b><br>New Approaches in Using LLMs for Historical Newspapers Research<br><i><b>Sarah Oberbichler <br></b>Chair: Anda Baklāne</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00–11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30–13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b><br>Using LLMs in Humanities Research via API<br><i>Valdis Saulespurēns &amp; Anda Baklāne </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00–15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b><br>Using LLMs in Humanities Research via API<br><i>Valdis Saulespurēns &amp; Anda Baklāne </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30–16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00–17.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b><br>Using LLMs in Humanities Research via API<br><i>Valdis Saulespurēns &amp; Anda Baklāne </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.30–18.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Coffee break &amp; Reflection Session</b><br><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>August 8</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00–9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30–11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 5</b><br>Digital Mapping for Humanists<br><i>Giovanni Pietro Vitali </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00–11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30–13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 5</b><br>Digital Mapping for Humanists<br><i>Giovanni Pietro Vitali </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.05–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Post-workshop session and Summer School Closing<br></b><b><i>Haralds Matulis, Sanita Reinsone</i></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00....",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Goodbyes &amp; Until Next Time",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "\n\n"
+      },
+      {
+        "type": "text",
+        "body": "<p><b><br></b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "\n\n"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n            \n            \n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "<b>Numbers and Networks: Between Quantitative History and Digital Humanities</b>",
+        "level": "h2",
+        "body": "<b>\n\n</b><p></p><i>\nClaire Lemercier\n\n </i>\n            \n\n                    <p>The use of digital technologies in historical research has a long history – or, rather, two long histories. Quantitative history was born from interactions with social sciences (sociology, economics, geography, etc.) and statistics, whereas digital history, a part of digital humanities, evolved from meetings between humanists and computer scientists. In both traditions, the substantive interest in social ties and relationships, on the one hand, and the attraction to network visualizations, on the other hand, have been steadily increasing since the 2000s. Yet historical network research is still not mainstream. This lecture aims at clarifying its dual lineage, which may be a source of puzzlement (when vocabularies don't match or when software offers proliferate) but also of mutual enrichment, opening many possibilities of analysis. It pleads for a firmly historical engagement with network methods, i.e. one that remains rooted, whatever the tools used, in source criticism and historical questions.</p><p></p><p><b>Claire Lemercier</b> is a research professor of history at CNRS, based in Paris (France). She is the author, with Claire Zalc, of <i>Quantitative Methods in the Humanities. An Introduction</i> (University of Virginia Press, 2019). A modern historian of France, specializing in the history of justice, work, and commerce, she has been practicing and teaching quantitative history, and especially network analysis, for ca. 25 years, happily learning from sociologists, archaeologists, and many others along the way. <a href=\"https://shs.hal.science/search/index/?q=%2A&amp;rows=30&amp;authIdPerson_i=11168&amp;sort=publicationDate_tdate+desc\" target=\"_blank\" rel=\"noopener\">Most of her introductory pieces on network analysis are available here</a>, along with completely unrelated publications.</p><p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Fragments from the Past: the Computational Study of Missing Records</b>",
+        "level": "h2",
+        "body": "<p></p><i>Gabor Mihaly Toth</i>\n            \n\n                    Missing records are a common challenge in historical scholarship. At some point in their careers, almost all historians encounter this issue, regardless of the periods or sub-fields they study. Over the last three decades, statisticians, literary scholars, and some historians have tackled the problem of missing records. They began using complex computational and mathematical methods to reconstruct lost information. This lecture will explore this emerging approach in historical scholarship. It will demonstrate how studies of incomplete information in science and technology have influenced the historical examination of missing records. Using several recent case studies, the lecture will present recent findings based on the computational analysis of missing information.<br><b>Gabor Mihaly Toth</b> is a research scientist at the Center for Contemporary and Digital History at the University of Luxembourg. He is the principal investigator of VOICES, a DFG and FNR funded consortium studying the multimodal memory of the Holocaust. After completing his PhD in history at the University of Oxford, he taught digital humanities at the University of Passau. In 2016, he moved to the United States and worked as a researcher at the German Historical Institute in Washington, DC, as well as at Yale and the University of Southern California in Los Angeles.\n            \n\n                    "
+      },
+      {
+        "heading": "<b>New Approaches in Using LLMs for Historical Newspapers Research</b>",
+        "level": "h2",
+        "body": "<p></p><i>Sarah Oberbichler&nbsp;</i>\n            \n\n                    <p>Recent AI developments have opened new perspectives for historical newspaper research, particularly for qualitative analysis. While traditional methods treated texts as a \"bag of words\" and identified linguistic patterns based on frequency distributions, Large Language Models (LLMs) offer significantly more profound language, semantic, and contextual processing capabilities. This lecture will introduce how LLMs can be integrated into the historical workflow, using natural disaster coverage as a case study. It will provide new insights into model capabilities and limitations, address potential biases, and demonstrate how researchers can carefully balance automation with established historical-hermeneutical practices and ethical considerations.</p><p><b>Sarah Oberbichler</b> is a research associate at the DH Lab of Leibniz Institute of European History in Mainz (Germany), with interdisciplinary expertise spanning historical migration studies, environmental studies, transnational media studies, NLP, and critical AI studies. In her current habilitation project, she is investigating transnational news flows across languages and borders, using case studies on natural disasters and migration. Oberbichler is the author of two monographs and her work has received international recognition.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Reading Code That Reads Text: An Introduction to Python</b>",
+        "level": "h2",
+        "body": "<p></p><p><i>Daniel Ihrmark</i></p><i>\n\n</i>\n\n\n            <p></p>\n            \n\n                    During this workshop, we will focus on understanding how a code script operates and on how we can think about tasks we intend to carry out through programming. We will be using Named-Entity Recognition as an example, and will together explore a script that finds names, places, and other things in a text. After the workshop, attendees will have an understanding of how Python code scripts operate and have an initial understanding of core concepts of code reading. We will also have the opportunity to make small alterations to the script in order to further explore how it all goes together.While we will work with the same text file together as a starting point, you are very welcome to bring your own text to explore during the workshop. If you have a text in mind, please try to bring it in a .txt file format.<br><b>Daniel Ihrmark </b>is a senior lecturer of Digital Humanities at Linnaeus University, Sweden. His Ph.D. project has dealt with the implementation of digital tools within language teaching, especially within the realm of second language learner diagnostics in English as an additional language. He has also performed research on the stylistic development of F. Scott Fitzgerald and Ernest Hemingway using digital methods and has a keen interest in 1920s American fiction and the ‘lost generation’. The work on Ernest Hemingway has focused on the author’s language development over the course of his career and has been published in The Hemingway Review. Recent work on F. Scott Fitzgerald includes a comparative analysis of Swedish language translations of the novel Tender is the Night. Ihrmark’s work in digital methods has focused on how digital tools and techniques can be made more accessible to researchers in the traditional humanities.\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Network Analysis for Humanists</b>",
+        "level": "h2",
+        "body": "<p><i>Giovanni Pietro Vitali</i>\n            </p>\n            \n\n                    <p>\n</p><p>This course is designed to introduce participants to the fundamental concepts of network analysis. It is structured into three main sections, progressively guiding learners from basic examples to practical application using Gephi, a network visualization tool.</p><p><b>Examples of Network Analysis</b> – this section provides an introduction to network analysis through real-world examples. Participants will explore various types of data visualization applied to network structures.</p><p><b>Preparing Your Data </b>– data preparation is a crucial step in network analysis. This part covers formatting data for visualization and ensuring its usability in network modeling.</p><p><b>Building Your Own Network</b> – a hands-on tutorial on creating a network using Gephi. Participants will learn how to visualize and analyze network structures through the software.</p>\n\n<p></p><p>\n</p><p><b>Giovanni Pietro Vitali</b> is Associate Professor in Cultural History and Digital Humanities at Versailles Saint-Quentin-en-Yvelines University – Paris-Saclay University. Previously he was Marie Curie Research Fellow at University College Cork in collaboration with the University of Reading and New York University. His MSCA project, Last Letters from the World Wars: Forming Italian Language, Identity and Memory in Texts of Conflict, dealt with a linguistic and thematic analysis of the last letters of people sentenced to death during the First and the Second World Wars. From 2014 to 2018, he worked in France as a lecturer of Italian Studies at the University of Lorraine and the University of Poitiers. In 2018 he became an associate researcher at University of Oxford where he is the Digital Humanities advisor of the Prismatic Translation project.</p>\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Using LLMs in Humanities Research via API</b>",
+        "level": "h2",
+        "body": "<p><i>Valdis Saulespurēns &amp; Anda Baklāne&nbsp;</i>\n            </p>\n            \n\n                    <p>In this workshop, participants will learn how to access large language models via API and utilize them for bulk data analysis using Python. Through practical examples, we will explore prompt engineering techniques for tasks such as concept mining and named entity recognition in textual data. Additionally, we will examine challenges associated with historical digitized texts, including optical character recognition (OCR) errors, which may affect compatibility with language models. Participants will gain insights into how these models can be leveraged for error correction and translation, enhancing the usability of imperfect textual data.</p><p>The workshop is designed for researchers, data analysts, and professionals in text analysis, digital humanities, and computational linguistics. Only a basic familiarity with Python is required, which can be gained by attending introductory workshops at the summer school or reviewing the provided preparatory materials.</p><p>\n</p><p><b>Valdis Saulespurēns</b> works as a researcher and developer at the National Library of Latvia. Additionally, he is a lecturer at Riga Technical University, where he teaches Python, JavaScript, and other computer science subjects. Valdis has a specialization in Machine Learning and Data Analysis, and he enjoys transforming disordered data into structured knowledge. With more than 30 years of programming experience, Valdis began his professional career by writing programs for quantum scientists at the University of California, Santa Barbara. Before moving into teaching, he developed software for a radio broadcast equipment manufacturer. Valdis holds a Master's degree in Computer Science from the University of Latvia. When not working or spending time with his family, Valdis enjoys biking and playing chess, sometimes even at the same time.</p><p><b>Anda Baklāne</b> is a researcher and curator of digital research services at the National Library of Latvia. She teaches Introduction to Digital Humanities and Digital Social Sciences and Text Analysis and Visualization courses at the University of Latvia. Anda holds a master’s degree in philosophy and a PhD in literary theory. Her research interests include Latvian contemporary literature, metaphor, models, distant reading, and academic data visualization.</p><p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Digital Mapping for Humanists</b>",
+        "level": "h2",
+        "body": "<p>\n</p><i>Giovanni Pietro Vitali&nbsp;</i>\n\n<br><p></p>\n            \n\n                    <p>This course is designed to introduce participants to the fundamental concepts of digital mapping for humanists. It is structured into three main sections, progressively guiding learners from basic IT skills to hands-on mapping using Carto, a web-based mapping platform.</p><p><b>Fundamental IT Skills</b> – digital mapping requires a broad set of technical skills. This section covers the most commonly used programming languages, file formats, applications, and software necessary for working with digital maps.</p><p><b>Preparing Your Data</b> – a crucial step in mapping is the creation and formatting of datasets. This section focuses on how to structure and organize data for use in mapping tools.</p><p><b>Building Your Own Map</b> – a hands-on tutorial on creating custom maps using Carto. Participants will learn how to visualize spatial data effectively. </p><p>Carto platform: https://carto.com/</p><p><b>Giovanni Pietro Vitali</b> is Associate Professor in Cultural History and Digital Humanities at Versailles Saint-Quentin-en-Yvelines University – Paris-Saclay University. Previously he was Marie Curie Research Fellow at University College Cork in collaboration with the University of Reading and New York University. His MSCA project, Last Letters from the World Wars: Forming Italian Language, Identity and Memory in Texts of Conflict, dealt with a linguistic and thematic analysis of the last letters of people sentenced to death during the First and the Second World Wars. From 2014 to 2018, he worked in France as a lecturer of Italian Studies at the University of Lorraine and the University of Poitiers. In 2018 he became an associate researcher at University of Oxford where he is the Digital Humanities advisor of the Prismatic Translation project.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Unlock every doc! Using Transkribus</b>",
+        "level": "h2",
+        "body": "<p><i>Annemieke Romein</i>\n            </p>\n            \n\n                    Discover the power of Transkribus, an AI-driven system originally developed through EU funding that revolutionizes handwritten text recognition. This workshop introduces both fundamental and advanced features of this essential tool for researchers, archivists, and students. Participants will gain hands-on experience with the complete Transkribus workflow: uploading documents, applying existing recognition models, enhancing transcriptions, performing manual layout analysis, creating custom models trained on your specific handwriting styles, and exporting processed files.Please bring at least five pages of documents (samples available if needed). By the workshop's end, you'll navigate Transkribus confidently, transforming historical handwritten documents into searchable, accessible digital text – significantly reducing the time and expertise traditionally required for paleographic analysis.<br>Content of this workshop:- uploading documents on the server- perform the simple workflow within Transkribus (application of existing models)- alter and enhance the transcriptions (from the simple workflow)- learn how to do manual layout analysis- how to create a model for your material (advanced workflow)- and of course: how to export your files!<br><b>Annemieke Romein</b> is a teacher, an early modern (legal) historian by training, and a digital historian by choice. She works at the HAICu-project at the Technical University of Twente (Enschede, the Netherlands). She combines in-depth historical research with the practical application of digital tools such as automatic text recognition, automatic meta-dating, and ontologies/ linked data. In 2023, she was elected (honorary) community director of READ-COOP to represent the members and users on the Board of Directors. She has been a volunteer tutor in many workshops, webinars, and training sessions, as she strongly believes in the Transkribus motto: unlock the written past together.\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Reflection and Support Sessions</b>",
+        "level": "h2",
+        "body": "<p><i>Haralds Matulis</i>\n\n\n            </p>\n            \n\n                    <p></p>There will be five Reflection and Support (RS) sessions throughout the summer school: an introductory session on the first day, three daily reflection sessions, and a final reflection session on the last day.<p></p>This practice of daily reflection was developed in previous BSSDH editions (2023, 2024) and has proven to be a crucial complement to technical training. RS sessions are designed to help integrate the learned DH tools and methods into participants’ own research processes.<p></p>The approach emphasizes horizontal, peer-to-peer learning: in small groups, participants share challenges, tips, and experiences in applying methods. To make it accessible to everyone, regardless of technical background, a shared Google Doc will be used for collaboratively documenting reflections, solutions, and workflows.<p>These sessions provide space for feedback, process-sharing, and well-being check-ins, and help adapt the pace and structure of the program if needed.</p><p></p><p>\n</p><b>Haralds Matulis</b> is a Digital Humanities (DH) researcher at Institute of Literature, Folklore and Art of the University of Latvia (ILFA) and a PhD student at the University of Latvia. He is working with computational methods and their application to humanities and culture domain data – data analysis, visualization, natural language processing, as well as consult on data management and digital collections creation, organize educational and well-being events on data and python programming for humanities researchers, &amp; run a DH podcast.<p></p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1></h1>\n<b><h1>PRACTICAL INFORMATION</h1><h2><b>Venue – House of Science, University of Latvia</b></h2></b><p></p><p><b>BSSDH2025 </b>takes place at the University of Latvia's new Academic Center – House of Science. This exceptional, spacious, and luminous venue has been generously made available by the University of Latvia.<br><br><b>Address</b>: Jelgavas Street 3, Riga</p><p><b>How to get there</b><br>Tram No. 1, 2, 5, 10 – stop \"Nacionālā bibliotēka\" + 10 minute walk<br>Bus No. 3, 4, 7, 8, 10, 21, 22, 25, 26, 32, 38, 39, 43, 54, 55, 63 – stop \"Nacionālā bibliotēka\" + 10 minute walk<br>Bus No. 23 – stop \"Latvijas Universitātes Akadēmiskais centrs\"</p>\n            \n\n                    <h3><b>WI-FI during the summer school</b></h3><p>network: LU WIFI<br>user name: wlan15<br>password: bssdh2025</p><p></p><h3><b><br>Drinking Water</b></h3>\n<p>Free drinking water is available on the 1st floor, near the kitchen. You are welcome to refill your own bottle.</p>\n<p></p>\n            \n\n                    <h2><b>Getting around Rīga</b></h2><p>▪️&nbsp;The summer school venue (House of Science) is just a short walk (about 7 minutes) from the National Library.<br></p><p>▪️&nbsp;<b>For public transport</b>:<br></p><ul><li>Use an e-talons ticket (1.50 EUR), available at Narvesen kiosks. Don’t forget to validate it when boarding.</li><li>The <a href=\"https://mobilly.lv/en/\" target=\"_blank\" rel=\"noopener\">Mobilly app</a> is a convenient alternative for buying tickets for buses, trams, and even regional trains.</li></ul><p></p><p>▪️&nbsp;<b>For taxis</b>:&nbsp;We recommend using the Bolt app instead of hailing a taxi on the street. It’s reliable, widely used, and shows the price in advance.</p><p>▪️&nbsp;<b>For inspiration beyond the classroom</b>:&nbsp;Explore our short and slightly unconventional <a href=\"https://drive.google.com/file/d/1TjyoUkP9n-0i_uQtWIJY_3qtjFRWWBtc/view?usp=sharing\" target=\"_blank\" rel=\"noopener\">Rīga Summer Guide</a> for ideas on what to see, eat, and experience off the usual tourist paths.</p>\n            \n\n                    <h2><b>Emergencies</b></h2><p></p><p>During the summer school, the organising team will be present on site at all times, and the <b>registration desk will remain open throughout the event</b>. You’ll be able to recognise organisers by their <b>yellow name badge ribbons</b>.</p>\n<p>If you need help, you can reach us by email at <b><a>[email&nbsp;protected]</a></b> – this inbox will be actively monitored <b>every day from 8:00 to 22:00</b>. In case of emergency, don’t hesitate to send a message – we’ll respond as quickly as possible.</p>\n<p>To contact emergency services (ambulance, police, fire), call <b>112</b> – the EU-wide emergency number.</p><br><p></p>\n            ",
+    "registration": "\n                    <p></p>\n\n\n\n\n\n\n\n\n<p>REGISTRATION IS CLOSED.</p><p></p>\n\n\n            ",
+    "gallery": [
+      {
+        "src": "/assets/bssdh/legacy/2c51effd03-BSSDH-atklasana-4_08__3_-2c403347.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/e5aad27d50-BSSDH2025_Atklashana_IMG_9025_2-88b1f19e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/4dbc5c87c1-BSSDH2025_Atklashana_IMG_9027_2__1_-a75c3f35.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a166f4f563-BSSDH2025_Atklashana_IMG_9033_2-c68c9bb0.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ba9370f9d1-BSSDH2025_Atklashana_IMG_9035_2-1c21607d.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/bbc0d8d0e6-BSSDH2025_Atklashana_IMG_9040_2-47f21d96.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/3542c83dae-BSSDH2025_Atklashana_IMG_9044_2-ad943267.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/5e71e0b980-IMG_5748-f9df1cad.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a0c69b3b51-IMG_5751-f913f112.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/03c6289c68-IMG_5765__1_-46d2648e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/eba86c6420-BSSDH2025_Atklashana_speles_IMG_9050-5e977806.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/804c3a1f33-IMG_5716__1_-468d6786.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a95c424dcc-BSSDH-atklasana-4_08__1_-1-2691f6b8.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ebca2368a2-IMG_5740-8b7fd9fa.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a21fd36f1d-IMG_5791-6c4a058f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ed3aa2b576-1B830E7E-5E80-47BF-9659-6C6FF99156E1-88f1c4dd.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/44c1f3dc0d-091B45E6-2F37-427A-8B98-CB5E98464E19-6113980b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/80db41a3b5-542DF79A-41B8-4FE8-8E41-6AEBA5080B65-67ee6716.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a48d915771-E06470A9-4CAC-4FD5-AA12-A2E7EF911384-2aaf0eb9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0d79807358-IMG_5792-0d531a46.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/539aca1fa2-IMG_5788-08c4d806.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/eed4a7e072-IMG_5789-2bb82401.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a44f2f087e-IMG_5810-b83567b7.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6699e0a9eb-IMG_5809-f3c43213.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/52a63a64c2-IMG_5808-4f2c3181.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/7c7ec7548f-IMG_5807-81fa0a53.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/b0ed1147d3-IMG_5802-4ae50dde.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6a33c846c9-IMG_5819-118fc604.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/33c7d366c6-IMG_5827-c66a21ed.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/da0cbce6a8-IMG_5830-5abc158e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/f8309d6984-97180AF6-D2C4-46FD-A18B-D79309F30A48-8196cef9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/913c4bfe0c-IMG_5847-2a46a9ef.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6a0d22a57e-IMG_5851-b1c75066.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/62d202765f-IMG_5854-a6374326.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ff44f71509-IMG_5869-6087b216.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/501168ce0e-IMG_5881-f9dd02f0.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/d14d1677b3-IMG_5884-17b707dc.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/080f8b6b38-IMG_5908-830c52ce.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/edfe5e005c-IMG_5924-64d08197.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      }
+    ],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  },
+  "en": {
+    "year": "2025",
+    "edition": "7th",
+    "dates": "4–8 August 2025",
+    "place": "House of Science, University of Latvia, Riga",
+    "theme": "Digital Methods for History Research",
+    "image": "/assets/bssdh/2025.jpg",
+    "topics": [
+      "Handwritten text recognition",
+      "Historical networks",
+      "GIS and mapping",
+      "AI for humanities"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b></b>\n</p><p>7th Baltic Summer School of Digital Humanities \n<i>Digital Methods for History Studies</i></p><p></p><i><b></b></i><p></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <p></p>\n<p>\n</p>\n\n<p></p><p><b>Welcome to BSSDH2025!</b></p>\n<p>We’re happy to welcome all participants to the 7th Baltic Summer School of Digital Humanities 2025. The programme begins on <b>August 4, 13:00</b> – you can find the full schedule <a href=\"Programme/index.html\">here</a>.</p>\n<p>To help you settle in and explore the city, we’ve also prepared a brief and unconventional <b><a href=\"https://drive.google.com/file/d/1TjyoUkP9n-0i_uQtWIJY_3qtjFRWWBtc/view?usp=sharing\" target=\"_blank\" rel=\"noopener\">Rīga Summer Guide</a></b> – perfect for discovering what’s beyond the usual tourist routes.</p>\n<p>We look forward to meeting you in Rīga!</p><p>*</p><p></p><p>The 7th Baltic Summer School for Digital Humanities will be held in Riga at the University of Latvia's House of Science from August 4–8. This year’s Summer School will focus on topics relevant to history researchers, students, and anyone interested in exploring history and humanities through digital methods. Lectures and workshops will cover subjects such as automated digitization of handwritten texts, network visualization, historical networks, spatial analysis and mapping (GIS), as well as a practical overview of the emerging AI technologies and their use in humanities research, by using chat prompting versions and also accessing LLM (large language models) with API. You can see the confirmed keynote lectures and workshops here, the full programme will be finalized during March.</p><p><b>PARTICIPANTS</b></p><p>There are no prerequisites for participation, as the workshops do not require any prior knowledge of Digital Humanities computing. The summer school is aimed at humanities researchers and students who have interest in digital methods, with beginner to intermediate skills in digital humanities. Learning computers and new technologies for humanists can be a demanding task. Building on the experience of previous years, BSSDH strives to create a community where participants can share their challenges, their findings and their know-how with each other. For that reason we plan daily wrap-up and sharing sessions – to process what was experienced during the day, what has been learned, and what needs to be addressed again.&nbsp;</p><p><b>REGISTRATION FEE</b><b><br></b></p><p>The fee for the Summer School is 50 EUR. Payment is due upon receipt of confirmation of acceptance. The registration fee covers access to all workshops, lectures, receptions, and refreshments as outlined in the programme. Participants are responsible for organizing their own accommodation, travel arrangements, and covering these expenses.</p><p>\nECTS points or micro-credentials will be awarded upon completion of all requirements.\n\n<br></p><p></p><p>Please note that we do not provide visas for travel.</p><p>\n<b>REGISTRATION FORM</b><b><br></b></p><p>The initial round of applications is open until March 20, \nor until class capacity is reached. Applicants will be notified by April 3 regarding their acceptance to the BSSDH2025. (Registration is already closed)</p><p><b>ORGANIZERS</b><br></p><p>\n</p><p>Sanita Reinsone<sup>2</sup>, Haralds Matulis<sup>1, 2</sup>, Anda Baklāne<sup>3</sup>, Elīna Gailīte<sup>1</sup>, Ieva Vīvere<sup>1</sup>, Jānis Daugavietis<sup>1</sup>, Jānis Tomaševskis<sup>2</sup>, Ilze Ļaksa-Timinska<sup>1, 2</sup>, Mārcis Kalniņš<sup>2</sup>, Eva Ausēja<sup>3</sup>, Ieva Garda-Rozenberga1.&nbsp;</p><p>BSSDH 2025 is organized by a joint effort of the&nbsp;<a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art (University of Latvia)</a><sup>1</sup>, DH Center at the&nbsp;<a href=\"https://www.hzf.lu.lv/en/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities of the University of Latvia</a><sup>2,</sup> and <a href=\"../../institutions/nll/index.html\">National Library of Latvia</a><sup>3</sup>.</p><p></p><p><b>SUPPORTERS</b><b><br></b>State Research programme<br><a href=\"https://www.lvi.lu.lv/en/historylv-xx-xxi/\" target=\"_blank\" rel=\"noopener\">VPP-IZM-Vēsture-2023/1-0003</a></p><p><a href=\"https://www.hzf.lu.lv/en/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities of the University of Latvia</a></p><p><a href=\"https://www.kkf.lv/index/english.html\" target=\"_blank\" rel=\"noopener\">State Culture Capital Foundation</a></p><p>Project “University of Latvia and Institutes in the European Research Area – Excellence in Research and Collaboration” (Project No. 1.1.1.5/3/25/I/011).</p><p>\n\n\n</p><p>\nERAF project No. 1.1.1.5/3/25/I/011 “Latvijas Universitāte un institūti Eiropas pētniecības telpā- izcilība pētniecībā un sadarbībā”.\n\n</p><p></p><p><b>CONTACT US<br></b>Coordinator Elīna Gailīte<br><a href=\"mailto:dh@lulfmi.lv\">dh@lulfmi.lv</a></p><p><br></p>\n\n \n\n<p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>PROGRAMME</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>4–8 AUGUST, 2025</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location:&nbsp;</b><b>House of Science, University of Latvia (</b><b>Jelgavas Street 3, Riga)<br>Auditorium: Gamma, 1st floor.&nbsp;</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<p>August 4</p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00–13.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.45–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Opening of Summer School</b><br>Chair: Sanita Reinsone<br>Welcome speeches: Prof. <b>Indra Karapetjana,&nbsp;</b>Vice-Dean for Studies of the&nbsp;University of Latvia, Faculty of Humanities; PhD <b>Anda Baklāne</b>,&nbsp;<i>Head of Digital Research Services at the National Library of Latvia</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00–15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 1<br><strong>Fragments from the Past: the Computational Study of Missing Records </strong><br><i>Gabor Mihaly Toth</i><br><i>Chair: Sanita Reinsone</i><br>(<a href=\"https://www.youtube.com/watch?v=6d5vnZg7Bx8\" target=\"_blank\" rel=\"noopener\">Opening &amp; the first keynote on YouTube</a>)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30–16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00–16.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Pre-workshop session <br><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.00–19.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Reception and networking</b><br>7th floor, UL House of Science",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 5",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00–9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30–11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open Lecture 2</b><br>Reading Code That Reads Text: An Introduction to Python<br><i>Daniel Ihrmark</i><br><b>Chair: Haralds Matulis<br></b><a href=\"https://www.youtube.com/watch?v=VxP9otWYQ0s\" target=\"_blank\" rel=\"noopener\">(Recording on YouTube)</a>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00–11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30–13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1</b><br>Reading Code That Reads Text: An Introduction to Python<br><i>Daniel Ihrmark</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00–15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b><br>Unlock every doc! Using Transkribus<br><i>Annemieke Romein</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30–16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00–17.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b><br>Unlock every doc! Using Transkribus<br><i>Annemieke Romein</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.30–18.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Coffee break &amp; Reflection session</b><br><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "18.30–",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Social Programme<br>Guided tour at the National Library of Latvia with Anda Baklāne. Meeting point: near the House of Science",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 6",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00–9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30–11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 3</b><br>Network Analysis for Humanists<br><b><i>Giovanni Pietro Vitali</i><br></b><i>Introduction: Sanita Reinsone</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00–11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30–13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 3</b><br>Network Analysis for Humanists<br><i>Giovanni Pietro Vitali</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00–15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open Lecture 3</b><br>Numbers and Networks: Between Quantitative History and Digital Humanities<br><b><i>Claire Lemercier</i><br></b><i>Chair: Ieva Weaver</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30–16.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Coffee break &amp; Reflection session</b><br><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.30–",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Social Programme<br><table><tbody><tr><td><b>Walking tour “Āgenskalns Then and Now” </b>(starting point: near House of Science)<br>On Wednesday, August 6th at 5:00 PM, BSSDH 2025 participants and lecturers will have the opportunity to take part in a slightly educational and somewhat entertaining walk through the parks and wooden buildings of Āgenskalns, a historic district of Riga. The approximately 90-minute walk, led by the Summer School organizers, historian <b>Jānis Tomaševskis</b>, and the National Library of Latvia researcher <b>Anda Baklāne</b>, will end at the historic Āgenskalns Market, where everyone will have the opportunity to taste various local and foreign drinks and dishes, as well as to chat with other participants and lecturers in a relaxed atmosphere.</td></tr><tr><td></td></tr></tbody></table><br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 7",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00–9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30–11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open Lecture 4</b><br>New Approaches in Using LLMs for Historical Newspapers Research<br><i><b>Sarah Oberbichler <br></b>Chair: Anda Baklāne</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00–11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30–13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b><br>Using LLMs in Humanities Research via API<br><i>Valdis Saulespurēns &amp; Anda Baklāne </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00–15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b><br>Using LLMs in Humanities Research via API<br><i>Valdis Saulespurēns &amp; Anda Baklāne </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30–16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00–17.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b><br>Using LLMs in Humanities Research via API<br><i>Valdis Saulespurēns &amp; Anda Baklāne </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.30–18.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Coffee break &amp; Reflection Session</b><br><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>August 8</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00–9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30–11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 5</b><br>Digital Mapping for Humanists<br><i>Giovanni Pietro Vitali </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00–11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30–13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 5</b><br>Digital Mapping for Humanists<br><i>Giovanni Pietro Vitali </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.05–14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Post-workshop session and Summer School Closing<br></b><b><i>Haralds Matulis, Sanita Reinsone</i></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00....",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Goodbyes &amp; Until Next Time",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "\n\n"
+      },
+      {
+        "type": "text",
+        "body": "<p><b><br></b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "\n\n"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n            \n            \n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "<b>Numbers and Networks: Between Quantitative History and Digital Humanities</b>",
+        "level": "h2",
+        "body": "<b>\n\n</b><p></p><i>\nClaire Lemercier\n\n </i>\n            \n\n                    <p>The use of digital technologies in historical research has a long history – or, rather, two long histories. Quantitative history was born from interactions with social sciences (sociology, economics, geography, etc.) and statistics, whereas digital history, a part of digital humanities, evolved from meetings between humanists and computer scientists. In both traditions, the substantive interest in social ties and relationships, on the one hand, and the attraction to network visualizations, on the other hand, have been steadily increasing since the 2000s. Yet historical network research is still not mainstream. This lecture aims at clarifying its dual lineage, which may be a source of puzzlement (when vocabularies don't match or when software offers proliferate) but also of mutual enrichment, opening many possibilities of analysis. It pleads for a firmly historical engagement with network methods, i.e. one that remains rooted, whatever the tools used, in source criticism and historical questions.</p><p></p><p><b>Claire Lemercier</b> is a research professor of history at CNRS, based in Paris (France). She is the author, with Claire Zalc, of <i>Quantitative Methods in the Humanities. An Introduction</i> (University of Virginia Press, 2019). A modern historian of France, specializing in the history of justice, work, and commerce, she has been practicing and teaching quantitative history, and especially network analysis, for ca. 25 years, happily learning from sociologists, archaeologists, and many others along the way. <a href=\"https://shs.hal.science/search/index/?q=%2A&amp;rows=30&amp;authIdPerson_i=11168&amp;sort=publicationDate_tdate+desc\" target=\"_blank\" rel=\"noopener\">Most of her introductory pieces on network analysis are available here</a>, along with completely unrelated publications.</p><p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Fragments from the Past: the Computational Study of Missing Records</b>",
+        "level": "h2",
+        "body": "<p></p><i>Gabor Mihaly Toth</i>\n            \n\n                    Missing records are a common challenge in historical scholarship. At some point in their careers, almost all historians encounter this issue, regardless of the periods or sub-fields they study. Over the last three decades, statisticians, literary scholars, and some historians have tackled the problem of missing records. They began using complex computational and mathematical methods to reconstruct lost information. This lecture will explore this emerging approach in historical scholarship. It will demonstrate how studies of incomplete information in science and technology have influenced the historical examination of missing records. Using several recent case studies, the lecture will present recent findings based on the computational analysis of missing information.<br><b>Gabor Mihaly Toth</b> is a research scientist at the Center for Contemporary and Digital History at the University of Luxembourg. He is the principal investigator of VOICES, a DFG and FNR funded consortium studying the multimodal memory of the Holocaust. After completing his PhD in history at the University of Oxford, he taught digital humanities at the University of Passau. In 2016, he moved to the United States and worked as a researcher at the German Historical Institute in Washington, DC, as well as at Yale and the University of Southern California in Los Angeles.\n            \n\n                    "
+      },
+      {
+        "heading": "<b>New Approaches in Using LLMs for Historical Newspapers Research</b>",
+        "level": "h2",
+        "body": "<p></p><i>Sarah Oberbichler&nbsp;</i>\n            \n\n                    <p>Recent AI developments have opened new perspectives for historical newspaper research, particularly for qualitative analysis. While traditional methods treated texts as a \"bag of words\" and identified linguistic patterns based on frequency distributions, Large Language Models (LLMs) offer significantly more profound language, semantic, and contextual processing capabilities. This lecture will introduce how LLMs can be integrated into the historical workflow, using natural disaster coverage as a case study. It will provide new insights into model capabilities and limitations, address potential biases, and demonstrate how researchers can carefully balance automation with established historical-hermeneutical practices and ethical considerations.</p><p><b>Sarah Oberbichler</b> is a research associate at the DH Lab of Leibniz Institute of European History in Mainz (Germany), with interdisciplinary expertise spanning historical migration studies, environmental studies, transnational media studies, NLP, and critical AI studies. In her current habilitation project, she is investigating transnational news flows across languages and borders, using case studies on natural disasters and migration. Oberbichler is the author of two monographs and her work has received international recognition.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Reading Code That Reads Text: An Introduction to Python</b>",
+        "level": "h2",
+        "body": "<p></p><p><i>Daniel Ihrmark</i></p><i>\n\n</i>\n\n\n            <p></p>\n            \n\n                    During this workshop, we will focus on understanding how a code script operates and on how we can think about tasks we intend to carry out through programming. We will be using Named-Entity Recognition as an example, and will together explore a script that finds names, places, and other things in a text. After the workshop, attendees will have an understanding of how Python code scripts operate and have an initial understanding of core concepts of code reading. We will also have the opportunity to make small alterations to the script in order to further explore how it all goes together.While we will work with the same text file together as a starting point, you are very welcome to bring your own text to explore during the workshop. If you have a text in mind, please try to bring it in a .txt file format.<br><b>Daniel Ihrmark </b>is a senior lecturer of Digital Humanities at Linnaeus University, Sweden. His Ph.D. project has dealt with the implementation of digital tools within language teaching, especially within the realm of second language learner diagnostics in English as an additional language. He has also performed research on the stylistic development of F. Scott Fitzgerald and Ernest Hemingway using digital methods and has a keen interest in 1920s American fiction and the ‘lost generation’. The work on Ernest Hemingway has focused on the author’s language development over the course of his career and has been published in The Hemingway Review. Recent work on F. Scott Fitzgerald includes a comparative analysis of Swedish language translations of the novel Tender is the Night. Ihrmark’s work in digital methods has focused on how digital tools and techniques can be made more accessible to researchers in the traditional humanities.\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Network Analysis for Humanists</b>",
+        "level": "h2",
+        "body": "<p><i>Giovanni Pietro Vitali</i>\n            </p>\n            \n\n                    <p>\n</p><p>This course is designed to introduce participants to the fundamental concepts of network analysis. It is structured into three main sections, progressively guiding learners from basic examples to practical application using Gephi, a network visualization tool.</p><p><b>Examples of Network Analysis</b> – this section provides an introduction to network analysis through real-world examples. Participants will explore various types of data visualization applied to network structures.</p><p><b>Preparing Your Data </b>– data preparation is a crucial step in network analysis. This part covers formatting data for visualization and ensuring its usability in network modeling.</p><p><b>Building Your Own Network</b> – a hands-on tutorial on creating a network using Gephi. Participants will learn how to visualize and analyze network structures through the software.</p>\n\n<p></p><p>\n</p><p><b>Giovanni Pietro Vitali</b> is Associate Professor in Cultural History and Digital Humanities at Versailles Saint-Quentin-en-Yvelines University – Paris-Saclay University. Previously he was Marie Curie Research Fellow at University College Cork in collaboration with the University of Reading and New York University. His MSCA project, Last Letters from the World Wars: Forming Italian Language, Identity and Memory in Texts of Conflict, dealt with a linguistic and thematic analysis of the last letters of people sentenced to death during the First and the Second World Wars. From 2014 to 2018, he worked in France as a lecturer of Italian Studies at the University of Lorraine and the University of Poitiers. In 2018 he became an associate researcher at University of Oxford where he is the Digital Humanities advisor of the Prismatic Translation project.</p>\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Using LLMs in Humanities Research via API</b>",
+        "level": "h2",
+        "body": "<p><i>Valdis Saulespurēns &amp; Anda Baklāne&nbsp;</i>\n            </p>\n            \n\n                    <p>In this workshop, participants will learn how to access large language models via API and utilize them for bulk data analysis using Python. Through practical examples, we will explore prompt engineering techniques for tasks such as concept mining and named entity recognition in textual data. Additionally, we will examine challenges associated with historical digitized texts, including optical character recognition (OCR) errors, which may affect compatibility with language models. Participants will gain insights into how these models can be leveraged for error correction and translation, enhancing the usability of imperfect textual data.</p><p>The workshop is designed for researchers, data analysts, and professionals in text analysis, digital humanities, and computational linguistics. Only a basic familiarity with Python is required, which can be gained by attending introductory workshops at the summer school or reviewing the provided preparatory materials.</p><p>\n</p><p><b>Valdis Saulespurēns</b> works as a researcher and developer at the National Library of Latvia. Additionally, he is a lecturer at Riga Technical University, where he teaches Python, JavaScript, and other computer science subjects. Valdis has a specialization in Machine Learning and Data Analysis, and he enjoys transforming disordered data into structured knowledge. With more than 30 years of programming experience, Valdis began his professional career by writing programs for quantum scientists at the University of California, Santa Barbara. Before moving into teaching, he developed software for a radio broadcast equipment manufacturer. Valdis holds a Master's degree in Computer Science from the University of Latvia. When not working or spending time with his family, Valdis enjoys biking and playing chess, sometimes even at the same time.</p><p><b>Anda Baklāne</b> is a researcher and curator of digital research services at the National Library of Latvia. She teaches Introduction to Digital Humanities and Digital Social Sciences and Text Analysis and Visualization courses at the University of Latvia. Anda holds a master’s degree in philosophy and a PhD in literary theory. Her research interests include Latvian contemporary literature, metaphor, models, distant reading, and academic data visualization.</p><p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Digital Mapping for Humanists</b>",
+        "level": "h2",
+        "body": "<p>\n</p><i>Giovanni Pietro Vitali&nbsp;</i>\n\n<br><p></p>\n            \n\n                    <p>This course is designed to introduce participants to the fundamental concepts of digital mapping for humanists. It is structured into three main sections, progressively guiding learners from basic IT skills to hands-on mapping using Carto, a web-based mapping platform.</p><p><b>Fundamental IT Skills</b> – digital mapping requires a broad set of technical skills. This section covers the most commonly used programming languages, file formats, applications, and software necessary for working with digital maps.</p><p><b>Preparing Your Data</b> – a crucial step in mapping is the creation and formatting of datasets. This section focuses on how to structure and organize data for use in mapping tools.</p><p><b>Building Your Own Map</b> – a hands-on tutorial on creating custom maps using Carto. Participants will learn how to visualize spatial data effectively. </p><p>Carto platform: https://carto.com/</p><p><b>Giovanni Pietro Vitali</b> is Associate Professor in Cultural History and Digital Humanities at Versailles Saint-Quentin-en-Yvelines University – Paris-Saclay University. Previously he was Marie Curie Research Fellow at University College Cork in collaboration with the University of Reading and New York University. His MSCA project, Last Letters from the World Wars: Forming Italian Language, Identity and Memory in Texts of Conflict, dealt with a linguistic and thematic analysis of the last letters of people sentenced to death during the First and the Second World Wars. From 2014 to 2018, he worked in France as a lecturer of Italian Studies at the University of Lorraine and the University of Poitiers. In 2018 he became an associate researcher at University of Oxford where he is the Digital Humanities advisor of the Prismatic Translation project.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Unlock every doc! Using Transkribus</b>",
+        "level": "h2",
+        "body": "<p><i>Annemieke Romein</i>\n            </p>\n            \n\n                    Discover the power of Transkribus, an AI-driven system originally developed through EU funding that revolutionizes handwritten text recognition. This workshop introduces both fundamental and advanced features of this essential tool for researchers, archivists, and students. Participants will gain hands-on experience with the complete Transkribus workflow: uploading documents, applying existing recognition models, enhancing transcriptions, performing manual layout analysis, creating custom models trained on your specific handwriting styles, and exporting processed files.Please bring at least five pages of documents (samples available if needed). By the workshop's end, you'll navigate Transkribus confidently, transforming historical handwritten documents into searchable, accessible digital text – significantly reducing the time and expertise traditionally required for paleographic analysis.<br>Content of this workshop:- uploading documents on the server- perform the simple workflow within Transkribus (application of existing models)- alter and enhance the transcriptions (from the simple workflow)- learn how to do manual layout analysis- how to create a model for your material (advanced workflow)- and of course: how to export your files!<br><b>Annemieke Romein</b> is a teacher, an early modern (legal) historian by training, and a digital historian by choice. She works at the HAICu-project at the Technical University of Twente (Enschede, the Netherlands). She combines in-depth historical research with the practical application of digital tools such as automatic text recognition, automatic meta-dating, and ontologies/ linked data. In 2023, she was elected (honorary) community director of READ-COOP to represent the members and users on the Board of Directors. She has been a volunteer tutor in many workshops, webinars, and training sessions, as she strongly believes in the Transkribus motto: unlock the written past together.\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Reflection and Support Sessions</b>",
+        "level": "h2",
+        "body": "<p><i>Haralds Matulis</i>\n\n\n            </p>\n            \n\n                    <p></p>There will be five Reflection and Support (RS) sessions throughout the summer school: an introductory session on the first day, three daily reflection sessions, and a final reflection session on the last day.<p></p>This practice of daily reflection was developed in previous BSSDH editions (2023, 2024) and has proven to be a crucial complement to technical training. RS sessions are designed to help integrate the learned DH tools and methods into participants’ own research processes.<p></p>The approach emphasizes horizontal, peer-to-peer learning: in small groups, participants share challenges, tips, and experiences in applying methods. To make it accessible to everyone, regardless of technical background, a shared Google Doc will be used for collaboratively documenting reflections, solutions, and workflows.<p>These sessions provide space for feedback, process-sharing, and well-being check-ins, and help adapt the pace and structure of the program if needed.</p><p></p><p>\n</p><b>Haralds Matulis</b> is a Digital Humanities (DH) researcher at Institute of Literature, Folklore and Art of the University of Latvia (ILFA) and a PhD student at the University of Latvia. He is working with computational methods and their application to humanities and culture domain data – data analysis, visualization, natural language processing, as well as consult on data management and digital collections creation, organize educational and well-being events on data and python programming for humanities researchers, &amp; run a DH podcast.<p></p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1></h1>\n<b><h1>PRACTICAL INFORMATION</h1><h2><b>Venue – House of Science, University of Latvia</b></h2></b><p></p><p><b>BSSDH2025 </b>takes place at the University of Latvia's new Academic Center – House of Science. This exceptional, spacious, and luminous venue has been generously made available by the University of Latvia.<br><br><b>Address</b>: Jelgavas Street 3, Riga</p><p><b>How to get there</b><br>Tram No. 1, 2, 5, 10 – stop \"Nacionālā bibliotēka\" + 10 minute walk<br>Bus No. 3, 4, 7, 8, 10, 21, 22, 25, 26, 32, 38, 39, 43, 54, 55, 63 – stop \"Nacionālā bibliotēka\" + 10 minute walk<br>Bus No. 23 – stop \"Latvijas Universitātes Akadēmiskais centrs\"</p>\n            \n\n                    <h3><b>WI-FI during the summer school</b></h3><p>network: LU WIFI<br>user name: wlan15<br>password: bssdh2025</p><p></p><h3><b><br>Drinking Water</b></h3>\n<p>Free drinking water is available on the 1st floor, near the kitchen. You are welcome to refill your own bottle.</p>\n<p></p>\n            \n\n                    <h2><b>Getting around Rīga</b></h2><p>▪️&nbsp;The summer school venue (House of Science) is just a short walk (about 7 minutes) from the National Library.<br></p><p>▪️&nbsp;<b>For public transport</b>:<br></p><ul><li>Use an e-talons ticket (1.50 EUR), available at Narvesen kiosks. Don’t forget to validate it when boarding.</li><li>The <a href=\"https://mobilly.lv/en/\" target=\"_blank\" rel=\"noopener\">Mobilly app</a> is a convenient alternative for buying tickets for buses, trams, and even regional trains.</li></ul><p></p><p>▪️&nbsp;<b>For taxis</b>:&nbsp;We recommend using the Bolt app instead of hailing a taxi on the street. It’s reliable, widely used, and shows the price in advance.</p><p>▪️&nbsp;<b>For inspiration beyond the classroom</b>:&nbsp;Explore our short and slightly unconventional <a href=\"https://drive.google.com/file/d/1TjyoUkP9n-0i_uQtWIJY_3qtjFRWWBtc/view?usp=sharing\" target=\"_blank\" rel=\"noopener\">Rīga Summer Guide</a> for ideas on what to see, eat, and experience off the usual tourist paths.</p>\n            \n\n                    <h2><b>Emergencies</b></h2><p></p><p>During the summer school, the organising team will be present on site at all times, and the <b>registration desk will remain open throughout the event</b>. You’ll be able to recognise organisers by their <b>yellow name badge ribbons</b>.</p>\n<p>If you need help, you can reach us by email at <b><a>[email&nbsp;protected]</a></b> – this inbox will be actively monitored <b>every day from 8:00 to 22:00</b>. In case of emergency, don’t hesitate to send a message – we’ll respond as quickly as possible.</p>\n<p>To contact emergency services (ambulance, police, fire), call <b>112</b> – the EU-wide emergency number.</p><br><p></p>\n            ",
+    "registration": "\n                    <p></p>\n\n\n\n\n\n\n\n\n<p>REGISTRATION IS CLOSED.</p><p></p>\n\n\n            ",
+    "gallery": [
+      {
+        "src": "/assets/bssdh/legacy/2c51effd03-BSSDH-atklasana-4_08__3_-2c403347.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/e5aad27d50-BSSDH2025_Atklashana_IMG_9025_2-88b1f19e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/4dbc5c87c1-BSSDH2025_Atklashana_IMG_9027_2__1_-a75c3f35.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a166f4f563-BSSDH2025_Atklashana_IMG_9033_2-c68c9bb0.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ba9370f9d1-BSSDH2025_Atklashana_IMG_9035_2-1c21607d.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/bbc0d8d0e6-BSSDH2025_Atklashana_IMG_9040_2-47f21d96.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/3542c83dae-BSSDH2025_Atklashana_IMG_9044_2-ad943267.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/5e71e0b980-IMG_5748-f9df1cad.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a0c69b3b51-IMG_5751-f913f112.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/03c6289c68-IMG_5765__1_-46d2648e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/eba86c6420-BSSDH2025_Atklashana_speles_IMG_9050-5e977806.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/804c3a1f33-IMG_5716__1_-468d6786.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a95c424dcc-BSSDH-atklasana-4_08__1_-1-2691f6b8.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ebca2368a2-IMG_5740-8b7fd9fa.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a21fd36f1d-IMG_5791-6c4a058f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ed3aa2b576-1B830E7E-5E80-47BF-9659-6C6FF99156E1-88f1c4dd.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/44c1f3dc0d-091B45E6-2F37-427A-8B98-CB5E98464E19-6113980b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/80db41a3b5-542DF79A-41B8-4FE8-8E41-6AEBA5080B65-67ee6716.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a48d915771-E06470A9-4CAC-4FD5-AA12-A2E7EF911384-2aaf0eb9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0d79807358-IMG_5792-0d531a46.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/539aca1fa2-IMG_5788-08c4d806.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/eed4a7e072-IMG_5789-2bb82401.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a44f2f087e-IMG_5810-b83567b7.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6699e0a9eb-IMG_5809-f3c43213.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/52a63a64c2-IMG_5808-4f2c3181.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/7c7ec7548f-IMG_5807-81fa0a53.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/b0ed1147d3-IMG_5802-4ae50dde.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6a33c846c9-IMG_5819-118fc604.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/33c7d366c6-IMG_5827-c66a21ed.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/da0cbce6a8-IMG_5830-5abc158e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/f8309d6984-97180AF6-D2C4-46FD-A18B-D79309F30A48-8196cef9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/913c4bfe0c-IMG_5847-2a46a9ef.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6a0d22a57e-IMG_5851-b1c75066.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/62d202765f-IMG_5854-a6374326.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ff44f71509-IMG_5869-6087b216.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/501168ce0e-IMG_5881-f9dd02f0.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/d14d1677b3-IMG_5884-17b707dc.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/080f8b6b38-IMG_5908-830c52ce.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/edfe5e005c-IMG_5924-64d08197.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      }
+    ],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  }
+}

@@ -1,0 +1,2172 @@
+{
+  "lv": {
+    "year": "2024",
+    "edition": "6th",
+    "dates": "22–26 July 2024",
+    "place": "Riga",
+    "theme": "Large Language Models and Small Languages",
+    "image": "/assets/bssdh/2024.jpg",
+    "topics": [
+      "Large language models",
+      "Small languages",
+      "Language technologies",
+      "Digital research skills"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b>6th Baltic Summer School of Digital Humanities</b><i>\nLarge Language Models and Small Languages\n</i></p><i><b></b></i><p></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <p></p>\n<p>\n</p>\n\n<p><b>When</b>: 22 July - 26 July 2024<br><b>Where</b>: Riga, National Library of Latvia and Online<br><b>Language</b>: English<br><b>Duration</b>: 5 days<br><b>Credits</b>: 3 ECTS<br><b>Fee</b>: 40 EUR*</p><p>----</p><p>Welcome to the annual Baltic Summer School of Digital Humanities (BSSDH 2024)!</p><p>This year's program presents essential introductory courses tailored for digital humanists and digital social scientists eager to master Python programming and explore the application of large language models in humanities research. Recognizing the pivotal role of lemmatization and dependency parsing in text analysis, particularly for small language datasets, we've dedicated a workshop to these techniques. The course is delivered by an international team of experienced researchers and practitioners from Latvia, Norway, and Estonia, representing the fields of digital humanities and digital social sciences. As always, this presents an invaluable opportunity to connect with peers and mentors from various countries, offering a rich exchange of ideas and perspectives.</p><p>The programem includes workshops and lectures in:</p><ul><li><p>programming with Python (basic and intermediate tracks)</p></li><li><p>parsing, tagging, lemmatization, dependency parsing / UDPipe</p></li><li><p>text and discourse analysis</p></li><li><p>creation of large language models for smaller languages</p></li><li><p>Latgalian language corpora</p></li><li><p>application of large language models in humanities research</p></li><li><p>practical guidance for using ChatGPT for humanities research</p></li><li><p>\nexploring multidimensional image data with a Collection Space Navigator tool.<br></p></li></ul><br><p><b>PARTICIPANTS</b></p><p>The Baltic Summer School of Digital Humanities is aimed at students and researchers of humanities and social sciences, library, and archives professionals. There are no prerequisites for participation, as the course does not require any background in DH computing. The working language of the summer school is English. After successful completion of the summer course, students will be awarded 3 ECTS by the University of Latvia.</p><p><b>REGISTRATION FEE*</b><b><br></b>40 EUR includes: Full access to all lectures and workshops, onsite or online. Food and drinks during lunch and coffee breaks for onsite students. <b>Access is free of charge for assistants of workshops and other volunteers</b>. Contact <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a> to apply!</p><p><b>\nREGISTRATION FORM<br></b>\nThe registration is now closed.&nbsp;<br></p><p><b>SUPPORTERS</b><b><br></b>State Research programme<br><a href=\"../../projects/DHELI-en/index.html\">Nr. VPP-IZM-DH-2020/1-0002</a></p><p>\n</p><p>Common Language Resources and Technology Infrastructure<br><a href=\"https://www.clarin.eu/\" target=\"_blank\" rel=\"noopener\">https://www.clarin.eu/</a><br><a href=\"https://clarin.lv/lv/\" target=\"_blank\" rel=\"noopener\">https://clarin.lv/lv/</a></p><p>EU Recovery and Resilience Facility project Language Technology Initiative<br><a href=\"https://www.vti.lu.lv/en/\" target=\"_blank\" rel=\"noopener\">No. 2.3.1.1.i.0/1/22/I/CFLA/002</a></p><p>\nState Culture Capital Foundation<br>\n\n\n<a href=\"https://www.kkf.lv/index/english.html\" target=\"_blank\" rel=\"noopener\">https://www.kkf.lv/index/english.html</a></p><p></p><p><b>ORGANIZERS</b><br></p><p>BSSDH 2024 is organized by a joint effort of the <a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>, <a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art (University of Latvia)</a>, <a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Social Sciences</a> of the University of Latvia.</p><p><b>CONTACT US</b></p><p>Coordinator Anda Baklāne<br><a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><br><a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><br>+371 29 143 299</p><br>\n\n \n\n<p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>PROGRAMME</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>22–26 JULY, 2024</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location: National Library of Latvia, Conference centre (level -1)</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;July 22</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.30-14.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.10-14.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Opening session</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.30-16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Pre-workshop session</b><i><b> <br></b>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00-17.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Reception and networking (level 11)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>July 23</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<p>9.30-11.00</p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n<b>Workshop 1-A / Python Basic<br></b>Python essentials and text analysis with NLTK<br><i>Uldis Bojārs</i>\n\n<i> </i><br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n<b>Workshop 1-B / Python Intermediate<br></b>Introduction to Text Content Analysis and Preprocessing<br><i>Valdis Saulespurēns</i>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1-A / Python Basic<br></b>Python essentials and text analysis with NLTK<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1-B / Python Intermediate<br></b>Introduction to Text Content Analysis and Preprocessing<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "12.30-13.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.30-15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1-A / Python Basic<br></b>Python essentials and text analysis with NLTK<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1-B / Python Intermediate<br></b>Introduction to Text Content Analysis and Preprocessing<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.00-15.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.10-16.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 1<br><strong></strong></b><strong>Artificial intelligence at the National Library of Norway<br>Javier de la Rosa\n\n<br></strong>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>July 24</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 2<br></b>Latgalian language corpora and other digital resources in the context of European lesser-used languages<br><i>Sanita Martena, Ilga Šuplinska, Antra Kļavinska</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-A / Python Basic<br></b>Data manipulation and visualization with Pandas, Matplotlib and Plotly<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-B / Python Intermediate<br></b>Advanced discourse analysis, machine learning, and visualization<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-A / Python Basic<br></b>Data manipulation and visualization with Pandas, Matplotlib and Plotly<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-B / Python Intermediate<br></b>Advanced discourse analysis, machine learning, and visualization<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-15.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.40-17.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-A / Python Basic<br></b>Data manipulation and visualization with Pandas, Matplotlib and Plotly<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-B / Python Intermediate<br></b>Advanced discourse analysis, machine learning, and visualization<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>July 25</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 3<br></b>Rapidly annotating and analyzing textual and visual data with zero-shot LLMs<br><i>Andres Karjus</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 3<br></b>Rapidly annotating and analyzing textual and visual data with zero-shot LLMs<br><i>Andres Karjus</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "12.30-13.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.30-15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4 <br></b>Creating and Analysing Multilingually Comparable Text Corpora <br><i>Normunds Grūzītis, Artūrs Znotiņš</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;15.00-15.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.10-16.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4 <br></b>Creating and Analysing Multilingually Comparable Text Corpora <br><i>Normunds Grūzītis, Artūrs Znotiņš</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.00-",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Social programme",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>July 26</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 5<br></b>Navigating Visual Collections using Image Embeddings<br><i>Mar Canet Solà</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;11.30-11.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 15 min&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.45-13.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 6<br></b>ChatGPT for Humanities Research<br><i>Līva Rotkale</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.15-14.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Post-workshop session <br></b><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.15 - 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Coffee and Summer School Closing</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "\n\n"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n\n"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "<b>Workshop 1-A (Python Beginners).</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i>Python Essentials and Text Analysis with NLTK</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Uldis Bojārs</b><br>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>In this introductory session, students will become acquainted with the versatile Jupyter Notebooks platform for Python programming. We will begin by exploring Python's fundamental data structures, including lists, dictionaries, and sets. Next, we will delve into text analysis by learning how to read, filter, and convert text files, as well as work with folders. By introducing the Natural Language Toolkit (NLTK) library, students will gain hands-on experience in processing and analyzing textual data. We will also explore how ChatGPT can help with programming tasks. The first day will provide a strong foundation in Python and set the stage for more advanced topics on Day 2.</p><p><b>Uldis Bojārs</b> is a computer scientist interested in the fields of Semantic Web, Open Data and Digital Libraries. He has a Ph.D. in Computer Science from the National University of Ireland, Galway, focusing on the Semantic Web and its applications. Uldis is an Associate Professor at the Faculty of Computing, University of Latvia, where he shares his knowledge and expertise with students, and a Data Semantics Development Manager at the National Library of Latvia, where he works on library linked data projects, enhancing information accessibility and resource sharing. At the University of Latvia, Uldis' teaching activities include the Python programming language, emphasizing its practical applications in diverse areas, including natural language processing.</p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>\nWorkshop 1-B (Python Intermediate).\n\n</b>",
+        "level": "h2",
+        "body": "<h2><b></b></h2>\n<h2></h2>\n"
+      },
+      {
+        "heading": "<b><i>Introduction to Text Content Analysis and Preprocessing</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>\nValdis Saulespurēns\n\n</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n<p></p>\n\n<p>The first day is dedicated to preparing text corpora for analysis. Participants will engage with essential preprocessing techniques, including text cleaning, tokenization, stemming, and lemmatization, utilizing prominent Python libraries such as Pandas and Spacy. Additionally, the integration of AI assistance, with a focus on Large Language Models (LLMs), will be introduced to enhance the efficiency of text analysis and workflow.<br>This session targets individuals with a basic understanding of Python, aiming to equip them with the necessary skills for digital humanities research. The workshop is structured to provide insights into transforming textual data for in-depth analysis and exploring the application of AI tools in research projects.</p><p><b>Valdis Saulespurēns</b><b> </b>works as a researcher and developer at the National Library of Latvia. Additionally, he is a lecturer at Riga Technical University, where he teaches Python, JavaScript, and other computer science subjects. Valdis has a specialization in Machine Learning and Data Analysis, and he enjoys transforming disordered data into structured knowledge. With more than 30 years of programming experience, Valdis began his professional career by writing programs for quantum scientists at the University of California, Santa Barbara. Before moving into teaching, he developed software for a radio broadcast equipment manufacturer. Valdis holds a Master's degree in Computer Science from the University of Latvia. When not working or spending time with his family, Valdis enjoys biking and playing chess, sometimes even at the same time.</p>\n\n<p></p><p></p>\n\n<p></p>\n            \n\n                    <h2></h2>\n<h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 2-B (Python Intermediate).</b>",
+        "level": "h2",
+        "body": "\n\n<h2><b></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Advanced Discourse Analysis, Machine Learning, and Visualization</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>\nValdis Saulespurēns\n\n</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n<p></p>\n<p>\nOn the second day participants will work with intermediate analytical techniques using Python libraries for topic modeling and sentiment analysis. Participants will explore how to extract themes and gauge sentiment from large text datasets, employing libraries designed for these sophisticated tasks. The day's agenda includes practical exercises with APIs from leading tech entities such as OpenAI and/or Google, offering a hands-on experience in leveraging external tools for enriching analysis. This session aims to broaden the participants' skill set in text analysis, demonstrating the power of integrating Python with cutting-edge technology platforms to uncover deeper insights in digital humanities research.\n\n</p>\n\n\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 2-A (Python Beginners).</b>",
+        "level": "h2",
+        "body": "<h2><b></b></h2>"
+      },
+      {
+        "heading": "<b><i>Data Manipulation and Visualization with Pandas, Matplotlib and Plotly</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Uldis Bojārs&nbsp;</b><br>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>Building upon the foundation established on Day 1, this session will focus on data manipulation and visualization using the powerful Pandas, Matplotlib and Plotly libraries. Students will learn how to load, filter, and transform data using Pandas DataFrames, as well as perform basic statistical analysis. We will then explore data visualization techniques, such as bar charts, scatter plots, and line graphs, by leveraging the capabilities of Matplotlib and Plotly. By the end of Day 2, participants will have gained valuable skills in Python programming, enabling them to analyze and visualize real-world data sets with confidence and ease.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 3</b>",
+        "level": "h2",
+        "body": "<h2><b></b></h2>"
+      },
+      {
+        "heading": "<b><i>Rapidly annotating and analyzing textual and visual data with zero-shot LLMs</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Andres Karjus</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>The increasing capacities of instructable large language models (LLMs) presents an unprecedented opportunity to scale up data analytics in the humanities, cultural studies and social sciences, and to automate qualitative tasks previously typically allocated to human labor. Of particular interest here is the capacity to use LLMs as zero-shot classifiers and inference engines. While classifying texts or images for various properties has been available for a while in the form of supervised learning, the necessity to train such models (or even tune pretrained models) on sufficiently large sets of laboriously labeled examples has arguably hampered their adoption. We will look into recent applications of LLMs to analytics, discuss transparency and replicability, and run some experiments of our own.</p><p><b>Andres Karjus </b>is a multidisciplinary scientist with a background in linguistics (University of Edinburgh, University of Tartu) and artificial intelligence (KU Leuven). His research focuses on the study of language, media, and culture, particularly changes over time and the evolutionary processes that drive them. He employs methods ranging from machine learning and statistics to cognitive experiments. In addition to his academic work, Andres also operates as an instructor and consultant in digital skills and AI (more on<a href=\"https://andreskarjus.github.io/\" target=\"_blank\" rel=\"noopener\"> https://andreskarjus.github.io</a>).</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 4</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i>Creating and Analysing Multilingually Comparable Text Corpora</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Normunds Grūzītis, Artūrs Znotiņš</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>\n</p><p>In this workshop, participants will explore the process of transforming an unstructured text collection into a grammatically annotated text corpus. Using Python and established multilingual NLP libraries, attendees will learn how to process text documents, segmenting them into sentences, words and other tokens, lemmatizing the words, and further annotating each token with a part-of-speech tag and a Universal Dependencies (UD) role to ensure consistency across different languages. The workshop will emphasize the use of UD for uniform annotations, facilitating queries and linguistic analysis across multilingual corpora. Participants will prepare the annotated corpora in a data format suitable for importing, indexing and querying this data in an open-source corpus platform like NoSketch Engine or Korp.</p><p><b>Normunds Grūzītis</b> is an associate professor at University of Latvia, Faculty of Computing, and a lead researcher at AI Lab, Institute of Mathematics and Computer Science, University of Latvia. He has 20 years of experience in language technology and digital humanities. He has coordinated several research and innovation projects on natural language processing and creation of advanced language resources.</p><p> </p><p><b>Artūrs Znotiņš</b> is a researcher and a lead software engineer at AI Lab, IMCS, University of Latvia. He is a PhD candidate in computer science. Artūrs has 15 years of experience in language technology and machine learning. He has developed state-of-the-art language models for text and speech processing in Latvian.</p>\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 6</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i>ChatGPT for Humanities Research</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Līva Rotkale</b><br>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>This workshop introduces humanities scholars to <i>ChatGPT</i>, an artificial intelligence program adept at generating human-like text responses from user input. The workshop begins with a demonstration detailing the workflow and offering practical tips for using both the free and paid versions of <i>ChatGPT</i> effectively. With a foundational understanding of the tool’s capabilities and limitations, participants will then embark on hands-on tasks exclusively using the free version (GPT-3.5). These tasks encompass a range of activities: formulating precise prompts, generating text summaries, creating reading comprehension questions, translating and paraphrasing texts, analyzing arguments, brainstorming innovative topics, structuring essays, and formatting references. The workshop concludes with a Q&amp;A session, allowing attendees to share their insights and address challenges.</p><b>Līva Rotkale is an analytic philosopher who pursues metaphysics, likes logic, and loves Aristotle. With more than ten years of teaching experience at the University of Latvia,&nbsp;Līva has developed and taught courses on logic, metaphysics, ancient philosophy, philosophy of language, meta-ethics, and aesthetics. Her published research is primarily devoted to mereology (the theory of part and whole), specifically in relation to Aristotle’s conception of matter and form, ontology of kinds, and semantic ambiguity. In addition, she has contributed to the Latvian translation and publication of Aristotle’s <i>Rhetoric</i>. Currently, Līva is interested in the opportunities and risks created by large language models, their usability in humanities research and education.</b>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>\nWorkshop 5</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i>Navigating Visual Collections using Image Embeddings</i></b><b><i> </i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Mar Canet Solà</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    This practical workshop delves into image embeddings, and the Collection Space Navigator (CSN) tool developed by CUDAN research group researchers (<a href=\"https://cudan.tlu.ee/\" target=\"_blank\" rel=\"noopener\">https://cudan.tlu.ee</a>). The session is tailored to acquaint participants with the fundamentals of image embeddings, providing a launchpad for navigating vast visual datasets effortlessly. The workshop will begin with a brief introduction to various visual embeddings, followed by a step-by-step demonstration on preparing embeddings of visual datasets. Some time is dedicated to discussing the features and capabilities of the CSN tool, equipping participants with the know-how to harness its potential use in their research projects. Participants are encouraged to bring their own visual datasets (image collections and metadata). Utilizing a subset might be more manageable for the scope of this workshop if the data is large. For those without personal datasets, we will provision data to engage in the hands-on exercises. Given the novelty of the CSN tool, we value your feedback immensely and would appreciate participants completing a brief survey regarding their experience with the tool. Participants should bring their laptops and download the open-source CSN tool (<a href=\"https://github.com/Collection-Space-Navigator/CSN\" target=\"_blank\" rel=\"noopener\">https://github.com/Collection-Space-Navigator/CSN</a>) ahead of he workshop.\n            \n\n                    "
+      },
+      {
+        "heading": "<b><i>Artificial Intelligence at the National Library of Norway</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Javier de la Rosa</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>The integration of Artificial Intelligence technologies has profoundly impacted various sectors, including that of libraries and cultural institutions. The National Library of Norway (Nasjonalbiblioteket) stands at the forefront of this digital transformation, leveraging AI to revolutionize its operations, services, and user experiences. Through real-world examples, we will delve into the innovative applications of AI within the context of Norway's national repository of knowledge and cultural heritage, from enhancing cataloging to improving accessibility. The library's pioneering work includes developing AI models for Norwegian languages, including Sámi, ensuring accuracy and inclusivity. We hope to showcase AI's transformative potential in advancing cultural preservation and public access<b><i>.</i></b></p><p><b>Javier de la Rosa</b> is a Senior Research Scientist at the Artificial Intelligence Lab at the National Library of Norway. A former Postdoctoral Fellow at UNED Digital Humanities Innovation Lab, he holds a PhD in Hispanic Studies with a specialisation in Digital Humanities by the University of Western Ontario, and a Masters in Artificial Intelligence by the University of Seville. Javier has previously worked as a Research Engineer at the Stanford University Center for Interdisciplinary Digital Research, and as the Technical Lead at the University of Western Ontario CulturePlex Lab for Cultural Complexity. He is interested in Natural Language Processing applied to historical and literary text, with a special focus on large language models.</p>\n            \n\n                    <h2><b><i></i></b></h2>\n<p><b><i>\n</i></b></p><h2></h2><p></p>"
+      },
+      {
+        "heading": "<b><i>Latgalian Language Corpora and Other Digital Resources in the Context of European Lesser-used Languages</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Sanita Martena<br></b><b>Ilga Šuplinska<br></b><b>Antra Kļavinska</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p></p>\n<p>Corpora of lesser used languages play an important role in the documentation and development of the language and are also a valuable resource for the preparation of linguistic tools and teaching materials. In the first part of the session we will give insights into the current process of developing two corpora (written and speech) and a comprehensive electronic dictionary of Latgalian, a regional language in Eastern Latvia. In our lecture we will explain sources and principles of compiling these resources and compare the corpus of written Latgalian (MuLa) to corpora of other lesser used languages of Europe. We will further share our experience in using those resources in research and education as well as for increasing language awareness among speakers and all interested in Latgalian. In the summary part we also will indicate challenges.</p><p>In the second part (Workshop) we will invite participants to explore and work practically with examples from digital platforms and tools such as www.lingvistiskakarte.lv, www.tavaklase.lv, www.futureofmuseums.eu, https://iepazisimies.rta.lv/, Latgalian vowel pronunciation trainer and the digital e-book “Minority Languages” (2023). Participants will explore the unit on Latgalian through interactive reading, filling tasks, watching videos, and thereby learn about the language, culture and Latgalian community living in Latvia and abroad. Other units of the book will allow later on to investigate independently other endangered languages of Europe (South Saami, West-Frisian or Mirandese).</p><p><b>Dr Sanita Martena</b> is Professor in Applied Linguistics, her research interests include language and educational policies, multilingualism, lesser-used languages, language corpora of Latgalian, language education planning at schools, family language policy.</p><p><b>Dr Ilga Šuplinska</b> is Literary scholar, Head of Latgalian Culture Society, concept and content creator for educational computer games and some other digital resources, her research interests include approaches and methods in literary studies and education, gender issues, textual reception, Latgalian cultural concepts and language.</p><p><b>Dr Antra Kļavinska</b> is lead researcher and docent in Baltic linguistics at Rēzekne Academy of technologies (Latvia). Her research interests and academic work are related to ethnolinguistics, onomastics, corpus linguistics and promotion of corpus literacy.</p>\n\n<p></p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1>THE VENUE</h1><p>The Summer School will take place in the building of the&nbsp;<a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>&nbsp;(Mūkusalas street 3, Riga) where the&nbsp;<a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia) is also located.<br></p><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as congresses, conferences, workshops, concerts, presentations, receptions, and exhibitions. All reading rooms and event spaces are accessible to people with reduced mobility. Visually impaired visitors may be accompanied by guide dogs.<br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.50 EUR (one 90-minute ticket)<br>\n\n</p>\n            ",
+    "registration": "\n                    <p></p>\n\n\n\n\n\n\n<b></b>\n<b>\nThe registration is now closed.&nbsp;</b><p></p><p>The participation for the full course is EUR 40. The fee includes access to all workshops, lectures, lunches, and coffee breaks according to the programme.</p><p>Events marked as \"Open lectures\" are available free of charge and do not require registration.</p><p>If you have prior familiarity with programming, please consider joining us as a teaching assistant! </p><p>Students who apply for ECTS credit points will receive additional forms to enroll at the University of Latvia.</p><p>For applications to the assistant role or other inquiries, please contact us at: <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a></p>\n            ",
+    "gallery": [],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  },
+  "en": {
+    "year": "2024",
+    "edition": "6th",
+    "dates": "22–26 July 2024",
+    "place": "Riga",
+    "theme": "Large Language Models and Small Languages",
+    "image": "/assets/bssdh/2024.jpg",
+    "topics": [
+      "Large language models",
+      "Small languages",
+      "Language technologies",
+      "Digital research skills"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b>6th Baltic Summer School of Digital Humanities</b><i>\nLarge Language Models and Small Languages\n</i></p><i><b></b></i><p></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <p></p>\n<p>\n</p>\n\n<p><b>When</b>: 22 July - 26 July 2024<br><b>Where</b>: Riga, National Library of Latvia and Online<br><b>Language</b>: English<br><b>Duration</b>: 5 days<br><b>Credits</b>: 3 ECTS<br><b>Fee</b>: 40 EUR*</p><p>----</p><p>Welcome to the annual Baltic Summer School of Digital Humanities (BSSDH 2024)!</p><p>This year's program presents essential introductory courses tailored for digital humanists and digital social scientists eager to master Python programming and explore the application of large language models in humanities research. Recognizing the pivotal role of lemmatization and dependency parsing in text analysis, particularly for small language datasets, we've dedicated a workshop to these techniques. The course is delivered by an international team of experienced researchers and practitioners from Latvia, Norway, and Estonia, representing the fields of digital humanities and digital social sciences. As always, this presents an invaluable opportunity to connect with peers and mentors from various countries, offering a rich exchange of ideas and perspectives.</p><p>The programem includes workshops and lectures in:</p><ul><li><p>programming with Python (basic and intermediate tracks)</p></li><li><p>parsing, tagging, lemmatization, dependency parsing / UDPipe</p></li><li><p>text and discourse analysis</p></li><li><p>creation of large language models for smaller languages</p></li><li><p>Latgalian language corpora</p></li><li><p>application of large language models in humanities research</p></li><li><p>practical guidance for using ChatGPT for humanities research</p></li><li><p>\nexploring multidimensional image data with a Collection Space Navigator tool.<br></p></li></ul><br><p><b>PARTICIPANTS</b></p><p>The Baltic Summer School of Digital Humanities is aimed at students and researchers of humanities and social sciences, library, and archives professionals. There are no prerequisites for participation, as the course does not require any background in DH computing. The working language of the summer school is English. After successful completion of the summer course, students will be awarded 3 ECTS by the University of Latvia.</p><p><b>REGISTRATION FEE*</b><b><br></b>40 EUR includes: Full access to all lectures and workshops, onsite or online. Food and drinks during lunch and coffee breaks for onsite students. <b>Access is free of charge for assistants of workshops and other volunteers</b>. Contact <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a> to apply!</p><p><b>\nREGISTRATION FORM<br></b>\nThe registration is now closed.&nbsp;<br></p><p><b>SUPPORTERS</b><b><br></b>State Research programme<br><a href=\"../../projects/DHELI-en/index.html\">Nr. VPP-IZM-DH-2020/1-0002</a></p><p>\n</p><p>Common Language Resources and Technology Infrastructure<br><a href=\"https://www.clarin.eu/\" target=\"_blank\" rel=\"noopener\">https://www.clarin.eu/</a><br><a href=\"https://clarin.lv/lv/\" target=\"_blank\" rel=\"noopener\">https://clarin.lv/lv/</a></p><p>EU Recovery and Resilience Facility project Language Technology Initiative<br><a href=\"https://www.vti.lu.lv/en/\" target=\"_blank\" rel=\"noopener\">No. 2.3.1.1.i.0/1/22/I/CFLA/002</a></p><p>\nState Culture Capital Foundation<br>\n\n\n<a href=\"https://www.kkf.lv/index/english.html\" target=\"_blank\" rel=\"noopener\">https://www.kkf.lv/index/english.html</a></p><p></p><p><b>ORGANIZERS</b><br></p><p>BSSDH 2024 is organized by a joint effort of the <a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>, <a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art (University of Latvia)</a>, <a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Social Sciences</a> of the University of Latvia.</p><p><b>CONTACT US</b></p><p>Coordinator Anda Baklāne<br><a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><br><a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><br>+371 29 143 299</p><br>\n\n \n\n<p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>PROGRAMME</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>22–26 JULY, 2024</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location: National Library of Latvia, Conference centre (level -1)</b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;July 22</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.30-14.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.10-14.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Opening session</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.30-16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Pre-workshop session</b><i><b> <br></b>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00-17.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Reception and networking (level 11)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>July 23</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<p>9.30-11.00</p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n<b>Workshop 1-A / Python Basic<br></b>Python essentials and text analysis with NLTK<br><i>Uldis Bojārs</i>\n\n<i> </i><br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n<b>Workshop 1-B / Python Intermediate<br></b>Introduction to Text Content Analysis and Preprocessing<br><i>Valdis Saulespurēns</i>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1-A / Python Basic<br></b>Python essentials and text analysis with NLTK<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1-B / Python Intermediate<br></b>Introduction to Text Content Analysis and Preprocessing<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "12.30-13.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.30-15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1-A / Python Basic<br></b>Python essentials and text analysis with NLTK<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1-B / Python Intermediate<br></b>Introduction to Text Content Analysis and Preprocessing<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.00-15.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.10-16.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 1<br><strong></strong></b><strong>Artificial intelligence at the National Library of Norway<br>Javier de la Rosa\n\n<br></strong>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>July 24</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 2<br></b>Latgalian language corpora and other digital resources in the context of European lesser-used languages<br><i>Sanita Martena, Ilga Šuplinska, Antra Kļavinska</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-A / Python Basic<br></b>Data manipulation and visualization with Pandas, Matplotlib and Plotly<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-B / Python Intermediate<br></b>Advanced discourse analysis, machine learning, and visualization<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-A / Python Basic<br></b>Data manipulation and visualization with Pandas, Matplotlib and Plotly<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-B / Python Intermediate<br></b>Advanced discourse analysis, machine learning, and visualization<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-15.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.40-17.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-A / Python Basic<br></b>Data manipulation and visualization with Pandas, Matplotlib and Plotly<br><i>Uldis Bojārs</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2-B / Python Intermediate<br></b>Advanced discourse analysis, machine learning, and visualization<br><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>July 25</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 3<br></b>Rapidly annotating and analyzing textual and visual data with zero-shot LLMs<br><i>Andres Karjus</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 3<br></b>Rapidly annotating and analyzing textual and visual data with zero-shot LLMs<br><i>Andres Karjus</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "12.30-13.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.30-15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4 <br></b>Creating and Analysing Multilingually Comparable Text Corpora <br><i>Normunds Grūzītis, Artūrs Znotiņš</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;15.00-15.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.10-16.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4 <br></b>Creating and Analysing Multilingually Comparable Text Corpora <br><i>Normunds Grūzītis, Artūrs Znotiņš</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.00-",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Social programme",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>July 26</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 5<br></b>Navigating Visual Collections using Image Embeddings<br><i>Mar Canet Solà</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;11.30-11.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 15 min&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.45-13.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 6<br></b>ChatGPT for Humanities Research<br><i>Līva Rotkale</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.15-14.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Post-workshop session <br></b><i>Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.15 - 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Coffee and Summer School Closing</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "\n\n"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n\n"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "<b>Workshop 1-A (Python Beginners).</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i>Python Essentials and Text Analysis with NLTK</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Uldis Bojārs</b><br>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>In this introductory session, students will become acquainted with the versatile Jupyter Notebooks platform for Python programming. We will begin by exploring Python's fundamental data structures, including lists, dictionaries, and sets. Next, we will delve into text analysis by learning how to read, filter, and convert text files, as well as work with folders. By introducing the Natural Language Toolkit (NLTK) library, students will gain hands-on experience in processing and analyzing textual data. We will also explore how ChatGPT can help with programming tasks. The first day will provide a strong foundation in Python and set the stage for more advanced topics on Day 2.</p><p><b>Uldis Bojārs</b> is a computer scientist interested in the fields of Semantic Web, Open Data and Digital Libraries. He has a Ph.D. in Computer Science from the National University of Ireland, Galway, focusing on the Semantic Web and its applications. Uldis is an Associate Professor at the Faculty of Computing, University of Latvia, where he shares his knowledge and expertise with students, and a Data Semantics Development Manager at the National Library of Latvia, where he works on library linked data projects, enhancing information accessibility and resource sharing. At the University of Latvia, Uldis' teaching activities include the Python programming language, emphasizing its practical applications in diverse areas, including natural language processing.</p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>\nWorkshop 1-B (Python Intermediate).\n\n</b>",
+        "level": "h2",
+        "body": "<h2><b></b></h2>\n<h2></h2>\n"
+      },
+      {
+        "heading": "<b><i>Introduction to Text Content Analysis and Preprocessing</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>\nValdis Saulespurēns\n\n</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n<p></p>\n\n<p>The first day is dedicated to preparing text corpora for analysis. Participants will engage with essential preprocessing techniques, including text cleaning, tokenization, stemming, and lemmatization, utilizing prominent Python libraries such as Pandas and Spacy. Additionally, the integration of AI assistance, with a focus on Large Language Models (LLMs), will be introduced to enhance the efficiency of text analysis and workflow.<br>This session targets individuals with a basic understanding of Python, aiming to equip them with the necessary skills for digital humanities research. The workshop is structured to provide insights into transforming textual data for in-depth analysis and exploring the application of AI tools in research projects.</p><p><b>Valdis Saulespurēns</b><b> </b>works as a researcher and developer at the National Library of Latvia. Additionally, he is a lecturer at Riga Technical University, where he teaches Python, JavaScript, and other computer science subjects. Valdis has a specialization in Machine Learning and Data Analysis, and he enjoys transforming disordered data into structured knowledge. With more than 30 years of programming experience, Valdis began his professional career by writing programs for quantum scientists at the University of California, Santa Barbara. Before moving into teaching, he developed software for a radio broadcast equipment manufacturer. Valdis holds a Master's degree in Computer Science from the University of Latvia. When not working or spending time with his family, Valdis enjoys biking and playing chess, sometimes even at the same time.</p>\n\n<p></p><p></p>\n\n<p></p>\n            \n\n                    <h2></h2>\n<h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 2-B (Python Intermediate).</b>",
+        "level": "h2",
+        "body": "\n\n<h2><b></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Advanced Discourse Analysis, Machine Learning, and Visualization</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>\nValdis Saulespurēns\n\n</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n<p></p>\n<p>\nOn the second day participants will work with intermediate analytical techniques using Python libraries for topic modeling and sentiment analysis. Participants will explore how to extract themes and gauge sentiment from large text datasets, employing libraries designed for these sophisticated tasks. The day's agenda includes practical exercises with APIs from leading tech entities such as OpenAI and/or Google, offering a hands-on experience in leveraging external tools for enriching analysis. This session aims to broaden the participants' skill set in text analysis, demonstrating the power of integrating Python with cutting-edge technology platforms to uncover deeper insights in digital humanities research.\n\n</p>\n\n\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 2-A (Python Beginners).</b>",
+        "level": "h2",
+        "body": "<h2><b></b></h2>"
+      },
+      {
+        "heading": "<b><i>Data Manipulation and Visualization with Pandas, Matplotlib and Plotly</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Uldis Bojārs&nbsp;</b><br>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>Building upon the foundation established on Day 1, this session will focus on data manipulation and visualization using the powerful Pandas, Matplotlib and Plotly libraries. Students will learn how to load, filter, and transform data using Pandas DataFrames, as well as perform basic statistical analysis. We will then explore data visualization techniques, such as bar charts, scatter plots, and line graphs, by leveraging the capabilities of Matplotlib and Plotly. By the end of Day 2, participants will have gained valuable skills in Python programming, enabling them to analyze and visualize real-world data sets with confidence and ease.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 3</b>",
+        "level": "h2",
+        "body": "<h2><b></b></h2>"
+      },
+      {
+        "heading": "<b><i>Rapidly annotating and analyzing textual and visual data with zero-shot LLMs</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Andres Karjus</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>The increasing capacities of instructable large language models (LLMs) presents an unprecedented opportunity to scale up data analytics in the humanities, cultural studies and social sciences, and to automate qualitative tasks previously typically allocated to human labor. Of particular interest here is the capacity to use LLMs as zero-shot classifiers and inference engines. While classifying texts or images for various properties has been available for a while in the form of supervised learning, the necessity to train such models (or even tune pretrained models) on sufficiently large sets of laboriously labeled examples has arguably hampered their adoption. We will look into recent applications of LLMs to analytics, discuss transparency and replicability, and run some experiments of our own.</p><p><b>Andres Karjus </b>is a multidisciplinary scientist with a background in linguistics (University of Edinburgh, University of Tartu) and artificial intelligence (KU Leuven). His research focuses on the study of language, media, and culture, particularly changes over time and the evolutionary processes that drive them. He employs methods ranging from machine learning and statistics to cognitive experiments. In addition to his academic work, Andres also operates as an instructor and consultant in digital skills and AI (more on<a href=\"https://andreskarjus.github.io/\" target=\"_blank\" rel=\"noopener\"> https://andreskarjus.github.io</a>).</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 4</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i>Creating and Analysing Multilingually Comparable Text Corpora</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Normunds Grūzītis, Artūrs Znotiņš</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>\n</p><p>In this workshop, participants will explore the process of transforming an unstructured text collection into a grammatically annotated text corpus. Using Python and established multilingual NLP libraries, attendees will learn how to process text documents, segmenting them into sentences, words and other tokens, lemmatizing the words, and further annotating each token with a part-of-speech tag and a Universal Dependencies (UD) role to ensure consistency across different languages. The workshop will emphasize the use of UD for uniform annotations, facilitating queries and linguistic analysis across multilingual corpora. Participants will prepare the annotated corpora in a data format suitable for importing, indexing and querying this data in an open-source corpus platform like NoSketch Engine or Korp.</p><p><b>Normunds Grūzītis</b> is an associate professor at University of Latvia, Faculty of Computing, and a lead researcher at AI Lab, Institute of Mathematics and Computer Science, University of Latvia. He has 20 years of experience in language technology and digital humanities. He has coordinated several research and innovation projects on natural language processing and creation of advanced language resources.</p><p> </p><p><b>Artūrs Znotiņš</b> is a researcher and a lead software engineer at AI Lab, IMCS, University of Latvia. He is a PhD candidate in computer science. Artūrs has 15 years of experience in language technology and machine learning. He has developed state-of-the-art language models for text and speech processing in Latvian.</p>\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 6</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i>ChatGPT for Humanities Research</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Līva Rotkale</b><br>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>This workshop introduces humanities scholars to <i>ChatGPT</i>, an artificial intelligence program adept at generating human-like text responses from user input. The workshop begins with a demonstration detailing the workflow and offering practical tips for using both the free and paid versions of <i>ChatGPT</i> effectively. With a foundational understanding of the tool’s capabilities and limitations, participants will then embark on hands-on tasks exclusively using the free version (GPT-3.5). These tasks encompass a range of activities: formulating precise prompts, generating text summaries, creating reading comprehension questions, translating and paraphrasing texts, analyzing arguments, brainstorming innovative topics, structuring essays, and formatting references. The workshop concludes with a Q&amp;A session, allowing attendees to share their insights and address challenges.</p><b>Līva Rotkale is an analytic philosopher who pursues metaphysics, likes logic, and loves Aristotle. With more than ten years of teaching experience at the University of Latvia,&nbsp;Līva has developed and taught courses on logic, metaphysics, ancient philosophy, philosophy of language, meta-ethics, and aesthetics. Her published research is primarily devoted to mereology (the theory of part and whole), specifically in relation to Aristotle’s conception of matter and form, ontology of kinds, and semantic ambiguity. In addition, she has contributed to the Latvian translation and publication of Aristotle’s <i>Rhetoric</i>. Currently, Līva is interested in the opportunities and risks created by large language models, their usability in humanities research and education.</b>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>\nWorkshop 5</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i>Navigating Visual Collections using Image Embeddings</i></b><b><i> </i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Mar Canet Solà</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    This practical workshop delves into image embeddings, and the Collection Space Navigator (CSN) tool developed by CUDAN research group researchers (<a href=\"https://cudan.tlu.ee/\" target=\"_blank\" rel=\"noopener\">https://cudan.tlu.ee</a>). The session is tailored to acquaint participants with the fundamentals of image embeddings, providing a launchpad for navigating vast visual datasets effortlessly. The workshop will begin with a brief introduction to various visual embeddings, followed by a step-by-step demonstration on preparing embeddings of visual datasets. Some time is dedicated to discussing the features and capabilities of the CSN tool, equipping participants with the know-how to harness its potential use in their research projects. Participants are encouraged to bring their own visual datasets (image collections and metadata). Utilizing a subset might be more manageable for the scope of this workshop if the data is large. For those without personal datasets, we will provision data to engage in the hands-on exercises. Given the novelty of the CSN tool, we value your feedback immensely and would appreciate participants completing a brief survey regarding their experience with the tool. Participants should bring their laptops and download the open-source CSN tool (<a href=\"https://github.com/Collection-Space-Navigator/CSN\" target=\"_blank\" rel=\"noopener\">https://github.com/Collection-Space-Navigator/CSN</a>) ahead of he workshop.\n            \n\n                    "
+      },
+      {
+        "heading": "<b><i>Artificial Intelligence at the National Library of Norway</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Javier de la Rosa</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>The integration of Artificial Intelligence technologies has profoundly impacted various sectors, including that of libraries and cultural institutions. The National Library of Norway (Nasjonalbiblioteket) stands at the forefront of this digital transformation, leveraging AI to revolutionize its operations, services, and user experiences. Through real-world examples, we will delve into the innovative applications of AI within the context of Norway's national repository of knowledge and cultural heritage, from enhancing cataloging to improving accessibility. The library's pioneering work includes developing AI models for Norwegian languages, including Sámi, ensuring accuracy and inclusivity. We hope to showcase AI's transformative potential in advancing cultural preservation and public access<b><i>.</i></b></p><p><b>Javier de la Rosa</b> is a Senior Research Scientist at the Artificial Intelligence Lab at the National Library of Norway. A former Postdoctoral Fellow at UNED Digital Humanities Innovation Lab, he holds a PhD in Hispanic Studies with a specialisation in Digital Humanities by the University of Western Ontario, and a Masters in Artificial Intelligence by the University of Seville. Javier has previously worked as a Research Engineer at the Stanford University Center for Interdisciplinary Digital Research, and as the Technical Lead at the University of Western Ontario CulturePlex Lab for Cultural Complexity. He is interested in Natural Language Processing applied to historical and literary text, with a special focus on large language models.</p>\n            \n\n                    <h2><b><i></i></b></h2>\n<p><b><i>\n</i></b></p><h2></h2><p></p>"
+      },
+      {
+        "heading": "<b><i>Latgalian Language Corpora and Other Digital Resources in the Context of European Lesser-used Languages</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Sanita Martena<br></b><b>Ilga Šuplinska<br></b><b>Antra Kļavinska</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p></p>\n<p>Corpora of lesser used languages play an important role in the documentation and development of the language and are also a valuable resource for the preparation of linguistic tools and teaching materials. In the first part of the session we will give insights into the current process of developing two corpora (written and speech) and a comprehensive electronic dictionary of Latgalian, a regional language in Eastern Latvia. In our lecture we will explain sources and principles of compiling these resources and compare the corpus of written Latgalian (MuLa) to corpora of other lesser used languages of Europe. We will further share our experience in using those resources in research and education as well as for increasing language awareness among speakers and all interested in Latgalian. In the summary part we also will indicate challenges.</p><p>In the second part (Workshop) we will invite participants to explore and work practically with examples from digital platforms and tools such as www.lingvistiskakarte.lv, www.tavaklase.lv, www.futureofmuseums.eu, https://iepazisimies.rta.lv/, Latgalian vowel pronunciation trainer and the digital e-book “Minority Languages” (2023). Participants will explore the unit on Latgalian through interactive reading, filling tasks, watching videos, and thereby learn about the language, culture and Latgalian community living in Latvia and abroad. Other units of the book will allow later on to investigate independently other endangered languages of Europe (South Saami, West-Frisian or Mirandese).</p><p><b>Dr Sanita Martena</b> is Professor in Applied Linguistics, her research interests include language and educational policies, multilingualism, lesser-used languages, language corpora of Latgalian, language education planning at schools, family language policy.</p><p><b>Dr Ilga Šuplinska</b> is Literary scholar, Head of Latgalian Culture Society, concept and content creator for educational computer games and some other digital resources, her research interests include approaches and methods in literary studies and education, gender issues, textual reception, Latgalian cultural concepts and language.</p><p><b>Dr Antra Kļavinska</b> is lead researcher and docent in Baltic linguistics at Rēzekne Academy of technologies (Latvia). Her research interests and academic work are related to ethnolinguistics, onomastics, corpus linguistics and promotion of corpus literacy.</p>\n\n<p></p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1>THE VENUE</h1><p>The Summer School will take place in the building of the&nbsp;<a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>&nbsp;(Mūkusalas street 3, Riga) where the&nbsp;<a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia) is also located.<br></p><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as congresses, conferences, workshops, concerts, presentations, receptions, and exhibitions. All reading rooms and event spaces are accessible to people with reduced mobility. Visually impaired visitors may be accompanied by guide dogs.<br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.50 EUR (one 90-minute ticket)<br>\n\n</p>\n            ",
+    "registration": "\n                    <p></p>\n\n\n\n\n\n\n<b></b>\n<b>\nThe registration is now closed.&nbsp;</b><p></p><p>The participation for the full course is EUR 40. The fee includes access to all workshops, lectures, lunches, and coffee breaks according to the programme.</p><p>Events marked as \"Open lectures\" are available free of charge and do not require registration.</p><p>If you have prior familiarity with programming, please consider joining us as a teaching assistant! </p><p>Students who apply for ECTS credit points will receive additional forms to enroll at the University of Latvia.</p><p>For applications to the assistant role or other inquiries, please contact us at: <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a></p>\n            ",
+    "gallery": [],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  }
+}

@@ -2,11 +2,12 @@
 
 ## Google Sheets content
 
-`pnpm sync:data` imports the existing updates/archive and two additional tabs
-from the same content spreadsheet:
+`pnpm sync:data` imports updates/archive, resources and seminars from the
+content spreadsheet. Project updates have moved to `content/project-news`;
+normal sync/build uses `--cms-projects` and skips the old project tab entirely.
+The legacy `src/data/project-entries.json` snapshot is retained but no longer
+rendered. CMS changes do not write back to Google Sheets.
 
-- **DigiLATEs jaunumi** (`gid=2026101301`): updates shown on `/lv/projekti/digilate/`
-  and `/en/projects/digilate/`. Leave `project_id` blank or select `digilates`.
 - **Semināri** (`gid=2026101302`): entries shown in the workshop series and the
   updates archive. Leave `series_id` blank or select `digitalhumanities-lv`.
   `event_date` must be `YYYY-MM-DD`; `event_time` is local time and `timezone`
@@ -22,7 +23,7 @@ Only `status=published` appears on the site. Other statuses remain unpublished.
 The full text accepts paragraphs, Markdown links, bold text and bullet lists.
 Use a direct public image URL or a site-relative path for `image_url`.
 
-The two new tabs use the public spreadsheet CSV export, so they do not need
+The spreadsheet tabs use the public spreadsheet CSV export, so they do not need
 separate “Publish to web” configuration. The spreadsheet must remain readable
 without login. Environment overrides: `GOOGLE_SHEETS_CONTENT_ID`,
 `GOOGLE_SHEETS_PROJECTS_GID`, `GOOGLE_SHEETS_SEMINARS_GID`.

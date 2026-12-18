@@ -1,12 +1,13 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBackLink from './HomeBackLink.astro';
-import { bssdhYears } from '../data/bssdh';
+import { getSummerSchools } from '../data/summer-school-content';
 import { summerSchoolPage } from '../data/summer-school-content';
 import { announcementDates } from '../utils/summer-school.mjs';
 interface Props { lang:'lv'|'en'; }
 const { lang } = Astro.props;
 const lv = lang === 'lv';
+const bssdhYears = getSummerSchools(lang);
 const copy = summerSchoolPage[lang];
 const dates = announcementDates(copy, lang);
 ---

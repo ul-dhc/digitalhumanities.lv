@@ -2,7 +2,7 @@
 import { CalendarDays, Check, ChevronDown, ChevronLeft, ChevronRight, Images, Link, Search } from '@lucide/astro';
 import LegacyProjectBlock from './LegacyProjectBlock.astro';
 import SheetMarkdown from './SheetMarkdown.astro';
-import projectEntries from '../data/project-entries.json';
+import { projectNews as projectEntries } from '../data/project-news-content';
 
 interface Link { text: string; url: string; }
 interface Block { tag: string; text?: string; links?: Link[]; src?: string; alt?: string; }
@@ -71,9 +71,9 @@ for (let index = 0; index < blocks.length; index++) {
   else current.blocks.push(block);
 }
 
-if (slug === 'digilate') {
+{
   const additions: EventItem[] = projectEntries
-    .filter(item => item.language === lang && item.status === 'published' && item.project_id === 'digilates')
+    .filter(item => item.language === lang && item.status === 'published' && item.project_id === slug)
     .map(item => {
       const date = (item.event_date || item.published_at).slice(0, 10);
       return {

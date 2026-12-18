@@ -1,0 +1,161 @@
+{
+  "lv": {
+    "id": "lu-open",
+    "acronym": "ȬPEN",
+    "years": "2026–2028",
+    "status": "active",
+    "title": "Atvērtās zināšanu ekosistēmas sabiedriskās zinātnes attīstībai",
+    "description": "Atvērto zināšanu, sabiedriskās zinātnes un pētniecības kopienu sadarbības ekosistēmas attīstība.",
+    "tags": [
+      "Sabiedriskā zinātne",
+      "Atvērtā zinātne"
+    ],
+    "imageStyle": "placeholder",
+    "order": 1,
+    "detail_enabled": true,
+    "detail_title": "Atvērtās zināšanu ekosistēmas sabiedriskās zinātnes attīstībai",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "Atvērtās zināšanu ekosistēmas sabiedriskās zinātnes attīstībai"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta nosaukums (latviski):\nAtvērtās zināšanu ekosistēmas sabiedriskās zinātnes attīstībai (ȬPEN)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta nosaukums (angliski):\nOpen Knowledge Ecosystems for the Advancement of Citizen Science"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta numurs: No. ZDA-LIP 2025/2"
+      },
+      {
+        "type": "paragraph",
+        "text": "Finansējuma avots: Latvijas Universitātes Attīstības programma ar lielu ietekmi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Īstenošanas periods: 36 mēneši (2026–2028)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Finansējuma summa: 300 000 EUR"
+      },
+      {
+        "type": "paragraph",
+        "text": "Atslēgas vārdi: sabiedriskā zinātne (Citizen science), atvērtie dati, digitālās humanitārās zinātnes, valodu tehnoloģijas, kultūras mantojums, mākslīgais intelekts"
+      },
+      {
+        "type": "section",
+        "text": "Sadarbības partneri"
+      },
+      {
+        "type": "paragraph",
+        "text": "Iekšējie partneri (LU):"
+      },
+      {
+        "type": "paragraph",
+        "text": "LU HZF Digitālo humanitāro zinātņu centrs, LU bibliotēka, LU HZF Lībiešu institūts sadarbībā ar Filozofijas un socioloģijas institūtu, Bioloģijas institūtu, Latvijas vēstures institūtu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ārējie partneri:"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU MII Mākslīgā intelekta laboratorija",
+            "url": "https://lumii.lv/3/26s/"
+          },
+          {
+            "text": "Latvijas Atvērto tehnoloģiju asociācija",
+            "url": "https://www.lata.org.lv/"
+          },
+          {
+            "text": "LU Literatūras, folkloras un mākslas institūts",
+            "url": "https://www.lu.lv/par-mums/struktura/instituti/lu-literaturas-folkloras-un-makslas-instituts/"
+          }
+        ],
+        "text": "LU MII Mākslīgā intelekta laboratorija, Latvijas Atvērto tehnoloģiju asociācija, Latvijas Nacionālais arhīvs, LU Literatūras, folkloras un mākslas institūts"
+      },
+      {
+        "type": "section",
+        "text": "Apraksts"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta mērķis ir attīstīt atvērtas zināšanu ekosistēmas un digitālos risinājumus, kas veicina Latvijas valodu un kultūras mantojuma pieejamību, izmantošanu pētniecībā un sabiedrības līdzdalību zināšanu radīšanā."
+      },
+      {
+        "type": "paragraph",
+        "text": "ȬPEN projekts balstās uz sabiedriskās zinātnes pieeju, integrējot pētniekus, tehnoloģiju izstrādātājus, kultūras mantojuma institūcijas un sabiedrību kopīgā sadarbības vidē. Tas paredz attīstīt atvērtus mākslīgā intelekta risinājumus, tostarp rokrakstu atpazīšanas (HTR) un runas atpazīšanas modeļus latviešu, latgaliešu un lībiešu valodām, vienlaikus stiprinot kopienu iesaisti mantojuma digitalizācijā un pārvaldībā."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekts veicina starpdisciplināru sadarbību digitālo humanitāro zinātņu, valodniecības, kultūras mantojuma un informācijas tehnoloģiju jomās, kā arī stiprina Latvijas Universitātes kapacitāti sabiedriskās zinātnes attīstībā un digitālajā inovācijā."
+      },
+      {
+        "type": "subheading",
+        "text": "Galvenie projekta rezultāti:"
+      },
+      {
+        "type": "list_item",
+        "text": "atvērti latviešu un lībiešu valodas rokrakstu atpazīšanas (HTR) modeļi;"
+      },
+      {
+        "type": "list_item",
+        "text": "uzlabots latviešu un latgaliešu runas atpazīšanas modelis;"
+      },
+      {
+        "type": "list_item",
+        "text": "jaunas atvērtas datu kopas (teksts un runa);"
+      },
+      {
+        "type": "list_item",
+        "text": "rekomendācijas kopienu iesaistei kultūras mantojuma pārvaldībā;"
+      },
+      {
+        "type": "list_item",
+        "text": "zinātniskās publikācijas un starptautiska sadarbība;"
+      },
+      {
+        "type": "list_item",
+        "text": "sabiedrības iesaistes aktivitātes (talkas, semināri, hakatoni)."
+      },
+      {
+        "type": "section",
+        "text": "Projekta institūcijas"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/lu-open/01.png"
+      },
+      {
+        "type": "image",
+        "alt": "Latvijas Universitātes Humanitāro zinātņu fakultāte",
+        "src": "/assets/project-details/shared/hzf-lat.png"
+      }
+    ]
+  },
+  "en": {
+    "id": "lu-open",
+    "acronym": "ȬPEN",
+    "years": "2026–2028",
+    "status": "active",
+    "title": "Open Knowledge Ecosystems for the Development of Citizen Science",
+    "description": "Development of an ecosystem for open knowledge, citizen science and cooperation among research communities.",
+    "tags": [
+      "Citizen science",
+      "Open science"
+    ],
+    "imageStyle": "placeholder",
+    "order": 1,
+    "detail_enabled": false,
+    "detail_title": "Open Knowledge Ecosystems for the Development of Citizen Science",
+    "blocks": []
+  }
+}

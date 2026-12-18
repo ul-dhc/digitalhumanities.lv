@@ -11,17 +11,18 @@ const csv = rows => [headers, ...rows.map(row => headers.map(key => row[key] ?? 
 const sheet = rows => headers.join(',') + '\n' + csv(rows).split('\n').slice(1).join('\n');
 const row = overrides => ({ language: 'lv', translation_id: 'test', content_type: 'news', title: 'Test', slug: 'test', published_at: '2026-10-13', status: 'published', ...overrides });
 
-async function run(projects, seminars, malformed = false, firstStatus = 0) {
+async function run(projects, seminars, malformed = false, firstStatus = 0, cmsProjects = false) {
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'dh-sync-'));
   try {
     await fs.mkdir(path.join(dir, 'scripts'));
     await fs.mkdir(path.join(dir, 'src/data'), { recursive: true });
     await fs.copyFile(new URL('../src/data/institutions.json', import.meta.url), path.join(dir, 'src/data/institutions.json'));
+    if (cmsProjects) await fs.writeFile(path.join(dir, 'src/data/project-entries.json'), JSON.stringify([{ record_id: 'existing-snapshot' }]));
     const responses = { '2026101301': malformed ? '<html>Sign in</html>' : sheet(projects), '2026101302': sheet(seminars), '548994246': sheet([]), '341542364': sheet([]) };
     const mock = `let attempts = 0; globalThis.fetch = async (input, options) => { if (!options.signal) throw new Error('Missing request timeout'); const url = new URL(input); if (url.searchParams.get('gid') === '2026101301' && ${firstStatus} && attempts++ === 0) return new Response('Temporary failure', {status:${firstStatus || 503}}); if (url.hostname === 'script.google.com') return new Response(JSON.stringify({ok:true,data:[]}), {headers:{'content-type':'application/json'}}); return new Response(${JSON.stringify(responses)}[url.searchParams.get('gid')], {headers:{'content-type':'text/csv'}}); };\n`;
     const source = await fs.readFile(new URL('./sync-google-sheets.mjs', import.meta.url), 'utf8');
     await fs.writeFile(path.join(dir, 'scripts/sync.mjs'), mock + source);
-    const result = spawnSync(process.execPath, [path.join(dir, 'scripts/sync.mjs')], { encoding: 'utf8' });
+    const result = spawnSync(process.execPath, [path.join(dir, 'scripts/sync.mjs'), ...(cmsProjects ? ['--cms-projects'] : [])], { encoding: 'utf8' });
     const read = async name => JSON.parse(await fs.readFile(path.join(dir, 'src/data', name + '.json'), 'utf8'));
     return { result, projects: result.status === 0 ? await read('project-entries') : null, seminars: result.status === 0 ? await read('seminar-entries') : null, entries: result.status === 0 ? await read('new-entries') : null };
   } finally { await fs.rm(dir, { recursive: true, force: true }); }
@@ -41,6 +42,12 @@ test('imports bilingual project updates and seminar details; ignores empty check
   assert.equal(output.seminars[0].registration_url, 'https://example.com/register');
   assert.equal(output.entries[0].record_id, 'workshop-lv');
   assert.match(output.entries[0].archive_url, /\/lv\/seminari\/#workshop$/);
+});
+
+test('CMS project mode skips the Google project tab and leaves the old snapshot intact', async () => {
+  const output = await run([], [], true, 0, true);
+  assert.equal(output.result.status, 0, output.result.stderr);
+  assert.deepEqual(output.projects, [{ record_id: 'existing-snapshot' }]);
 });
 
 test('replaces em dashes in imported text with en dashes', async () => {

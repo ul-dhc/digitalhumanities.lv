@@ -1,0 +1,6 @@
+---
+import { richHtml, safeContentUrl } from '../utils/structured-content.mjs';
+import { youtubeVideoId } from '../utils/media-content.mjs';
+const { blocks = [] } = Astro.props;
+---
+{blocks.map(block => block.type === 'text' ? <Fragment set:html={richHtml(block.body)} /> : block.type === 'days' ? <div class="programme-days">{block.days.map(day => <div><h3>{day.title}</h3><Fragment set:html={richHtml(day.body)} /></div>)}</div> : block.type === 'buttons' ? <div class="event-actions">{block.links.map(link => <a class:list={['button', link.style === 'primary' ? 'primary' : 'secondary']} href={safeContentUrl(link.url)}>{link.text}</a>)}</div> : block.type === 'video' ? <div class="event-media"><iframe src={`https://www.youtube-nocookie.com/embed/${youtubeVideoId(block.video)}`} title={block.title} loading="lazy" allowfullscreen></iframe></div> : block.type === 'link' ? <a class="text-link" href={safeContentUrl(block.url)}>{block.text}</a> : null)}

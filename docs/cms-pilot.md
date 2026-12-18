@@ -35,30 +35,61 @@ vietu, tēmu, paziņojumu, ievadu un pieteikšanās saiti. Ja pieteikšanās sai
 nav aizpildīta, poga nav redzama. Datumu teksts un gada skaitlis tiek aprēķināts
 no izvēlētajiem datumiem.
 
-**Arhīvs un atskaņošanas saraksti** ļauj labot esošo vasaras skolas gadu
-pamatinformāciju un abu videosatura sadaļu YouTube sarakstus. Pilno vēsturisko
-programmu un lekciju satura rediģēšana vēl nav pieslēgta.
+**Atskaņošanas saraksti** glabā abu videosatura sadaļu YouTube sarakstus.
+
+## Projekti, konferences un pilnās vasaras skolu lapas
+
+**Projekti** satur visus astoņus esošos projektus. Var labot saraksta kartīti,
+statusu, secību un pilno aprakstu, kā arī pievienot jaunu projektu. Apraksts ir
+sadalīts virsrakstu, rindkopu, saraksta punktu un attēlu blokos. Projekta
+identifikatoru pēc publicēšanas nemainiet.
+
+**Projektu jaunumi** satur 18 esošās divvalodu ziņas. Jaunai ziņai projektu
+izvēlas no projektu saraksta. Ziņa automātiski nonāk izvēlētā projekta lapā;
+projektam jābūt ieslēgtai pilnajai lapai. Saglabāti iepriekšējie ierakstu
+identifikatori un latviešu/angļu saišu enkuri. Sheets projektu ziņu imports
+parastajā būvēšanā ir izslēgts. Vecās arhīva norises projekta aprakstu blokos
+joprojām labojamas attiecīgā projekta aprakstā.
+
+**Konferences un forumi** satur abas esošās pasākumu lapas. Var pievienot jaunas
+lapas ar atsevišķu saites nosaukumu katrā valodā. Sadaļās pieejams formatēts
+teksts, programmas dienas, pogas, YouTube video un saites. Veidne nosaka
+izkārtojumu un krāsas. Sadaļu identifikatorus pēc publicēšanas nemainiet.
+
+**Vasaras skolas · gadi un programmas** satur astoņus gadus. Septiņiem gadiem ir
+vietējā pilnā lapa; 2021. gadam saglabāta ārējā vietne. Katram gadam atsevišķi
+rediģē pārskatu, programmu, lekcijas, praktisko informāciju, reģistrāciju,
+organizatorus, atbalstītājus un galeriju. Programmas ir strukturētas rindās un
+šūnās: dienas virsraksts, laiks un nodarbības apraksts. Apvienoto šūnu skaitu
+mainiet tikai tad, ja maināt tabulas uzbūvi. Vēsturiskie organizatoru teksti
+saglabāti pārskata attiecīgajās sadaļās; 2026. gada institūcijas, dalībnieki un
+atbalstītāji ir atsevišķos laukos. Veidojot jaunu gadu, var izmantot šos laukus.
 
 Pilns sadaļu izvērtējums: [CMS satura tvērums](cms-content-audit.md).
 
 ## Saturs un Google Sheets
 
-Izmēģinājumā CMS veido **jaunus** ierakstus. Esošo ierakstu migrācija nav veikta.
-Esošie tabulu ieraksti un resursu katalogs joprojām rediģējami Google Sheets.
+Jaunumu un semināru sadaļās CMS veido **jaunus** ierakstus; agrākie šo sadaļu
+ieraksti un resursu katalogs joprojām rediģējami Google Sheets. Projektu
+ziņas, projektu apraksti, konferences, vasaras skolas un videosaturs ir CMS.
 CMS ieraksti automātiski netiek kopēti uz tabulu.
 
 - CMS jaunumi: `content/news/<identifikators>.json`.
 - CMS semināri: `content/seminars/<identifikators>.json`.
 - Abu valodu versijas glabājas vienā failā zem `lv` un `en` atslēgām.
-- Sheets imports turpina ģenerēt `src/data/*.json`.
+- Sheets imports turpina ģenerēt jaunumu, semināru un resursu momentuzņēmumus.
+- Projektu ziņas glabājas `content/project-news`, projekti `content/projects`,
+  konferences `content/conferences`, vasaras skolu gadi `content/summer-schools`.
+- Vecie `project-entries.json`, `project-details.json` un `bssdh-legacy.json`
+  vairs nav šo sadaļu aktīvais satura avots.
 - `src/data/editorial-content.ts` pievieno CMS ierakstus tikai datu lasīšanas laikā.
   Google imports tādēļ nevar tos izdzēst.
 - Saites dublēšanās ar esošo arhīvu aptur būvēšanu.
 - Nederīgs datums, semināra laiks, nedroša saite vai attēls bez apraksta aptur
   būvēšanu. Publicētā vietne saglabā iepriekšējo veiksmīgo versiju.
 
-CMS interfeisā redzami tikai šī izmēģinājuma ieraksti, nevis visi vietnes jaunumi.
-Pilna pāreja jāveic kā atsevišķa migrācija ar noteiktu galveno satura avotu.
+CMS interfeisā vēl nav visu agrāko vispārējo jaunumu un semināru. To pilnā
+pāreja jāveic atsevišķi, saglabājot vēsturiskās saites.
 
 ## Tehniskā pārbaude
 

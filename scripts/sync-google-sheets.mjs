@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 
 const projectRoot = new URL('..', import.meta.url);
+const cmsProjects = process.argv.includes('--cms-projects');
 const publicId = process.env.GOOGLE_SHEETS_PUBLIC_ID
   || '2PACX-1vRl1YogjsToSsUwlSH8v_hOKgjUEZs96Hk7mW6m3kVJ16AzmskbiGbtPF8d2mmMdGnf7f3qF0IIWwL5';
 const sheetGids = {
@@ -339,7 +340,7 @@ const [newRows, archiveRows, resourceRows, projectRows, seminarRows] = await Pro
   fetchSheet(sheetGids.newEntries, 'Jaunumi&notikumi'),
   fetchSheet(sheetGids.archive, 'Vecais arhīvs'),
   fetchResourceSheet(),
-  fetchSheet(sheetGids.projects, 'DigiLATEs jaunumi', true),
+  cmsProjects ? Promise.resolve([]) : fetchSheet(sheetGids.projects, 'DigiLATEs jaunumi', true),
   fetchSheet(sheetGids.seminars, 'Semināri', true),
 ]);
 
@@ -373,7 +374,7 @@ await Promise.all([
   fs.writeFile(new URL('src/data/new-entries.json', projectRoot), `${JSON.stringify(newEntries, null, 2)}\n`),
   fs.writeFile(new URL('src/data/archive.json', projectRoot), `${JSON.stringify(archive, null, 2)}\n`),
   fs.writeFile(new URL('src/data/resources.json', projectRoot), `${JSON.stringify(resources, null, 2)}\n`),
-  fs.writeFile(new URL('src/data/project-entries.json', projectRoot), `${JSON.stringify(projectEntries, null, 2)}\n`),
+  ...(cmsProjects ? [] : [fs.writeFile(new URL('src/data/project-entries.json', projectRoot), `${JSON.stringify(projectEntries, null, 2)}\n`)]),
   fs.writeFile(new URL('src/data/seminar-entries.json', projectRoot), `${JSON.stringify(seminars, null, 2)}\n`),
 ]);
 

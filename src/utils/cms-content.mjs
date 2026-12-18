@@ -22,7 +22,7 @@ function url(value, label, image = false) {
 
 /** Convert Sveltia single_file translations into the site's existing records. */
 export function cmsRecords(files, collection) {
-  if (!['news', 'seminars'].includes(collection)) throw new Error('Nezināma CMS sadaļa.');
+  if (!['news', 'seminars', 'project-news'].includes(collection)) throw new Error('Nezināma CMS sadaļa.');
   return Object.entries(files).flatMap(([file, document]) => {
     const id = file.split('/').pop().replace(/\.json$/, '');
     if (!/^[a-z0-9][a-z0-9-]*$/.test(id)) throw new Error(`${file}: nederīgs ieraksta identifikators.`);
@@ -36,13 +36,19 @@ export function cmsRecords(files, collection) {
       if (!['draft', 'published'].includes(status)) throw new Error(`${label}: nederīgs statuss.`);
       const image = url(entry.image_url, label, true);
       if (image && !text(entry.image_alt)) throw new Error(`${label}: attēlam vajadzīgs alternatīvais teksts.`);
-      const base = language === 'lv'
+      let base = language === 'lv'
         ? (contentType === 'seminar' ? '/lv/seminari/' : '/lv/aktualitates/')
         : (contentType === 'seminar' ? '/en/workshop-series/' : '/en/updates/');
-      const slug = id;
-      const translationId = `cms-${collection}-${id}`;
+      const slug = entry.slug || id;
+      if (!/^[a-z0-9][a-z0-9-]*$/.test(slug)) throw new Error(`${label}: nederīga ieraksta saite.`);
+      const projectId = entry.project_id;
+      if (collection === 'project-news') {
+        if (!/^[a-z0-9][a-z0-9-]*$/.test(projectId || '')) throw new Error(`${label}: jāizvēlas projekts.`);
+        base = language === 'lv' ? `/lv/projekti/${projectId}/` : `/en/projects/${projectId}/`;
+      }
+      const translationId = entry.translation_id || `cms-${collection}-${id}`;
       const record = {
-        record_id: `${translationId}-${language}`, translation_id: translationId,
+        record_id: entry.record_id || `${translationId}-${language}`, translation_id: translationId,
         language, content_type: contentType, title: text(entry.title), slug,
         published_at: date(entry.published_at, label, true),
         event_date: date(entry.event_date, label, contentType !== 'news'),
@@ -51,8 +57,9 @@ export function cmsRecords(files, collection) {
         external_url: url(entry.external_url, label),
         featured: entry.featured === true, pinned: entry.featured === true, status,
         archive_url: `${origin}${base}#${slug}`,
-        share_url: `${origin}${base}${slug}/`,
+        share_url: collection === 'project-news' ? `${origin}${base}#${slug}` : `${origin}${base}${slug}/`,
       };
+      if (collection === 'project-news') Object.assign(record, { project_id: projectId, sort_order: Number(entry.sort_order ?? 0) });
       if (collection === 'seminars') {
         const eventTime = text(entry.event_time);
         if (eventTime && !/^([01]\d|2[0-3]):[0-5]\d$/.test(eventTime)) throw new Error(`${label}: nederīgs laiks.`);

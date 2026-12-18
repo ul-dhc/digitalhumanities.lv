@@ -1,0 +1,336 @@
+{
+  "lv": {
+    "id": "digilate",
+    "acronym": "DigiLATE",
+    "years": "2025–2028",
+    "status": "active",
+    "title": "Digitālie resursi un mākslīgā intelekta tehnoloģijas latviešu valodas ilgtspējai",
+    "description": "Latviešu valodas digitālo resursu un mākslīgā intelekta tehnoloģiju attīstība pētniecībai, izglītībai un sabiedrībai.",
+    "tags": [
+      "Valodu tehnoloģijas",
+      "Mākslīgais intelekts"
+    ],
+    "image": "/assets/projects/digilate.png",
+    "imageStyle": "logo",
+    "order": 0,
+    "detail_enabled": true,
+    "detail_title": "Digitālie resursi un mākslīgā intelekta tehnoloģijas latviešu valodas ilgtspējai",
+    "blocks": [
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/digilate/01.png"
+      },
+      {
+        "type": "title",
+        "text": "Notikumi"
+      },
+      {
+        "type": "subheading",
+        "text": "14.05.2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "DigiLATEs projekta dalībniece Antra Kļavinska no RTU Rēzeknes akadēmijas piedalās 15. starptautiskajā starpdisciplinārajā zinātniskajā konferencē “Reģions: vēsture, kultūra, valoda” ar priekšlasījumu “Diskursa marķieri runātajā latgaliešu valodā”."
+      },
+      {
+        "type": "subheading",
+        "text": "11.05.2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "11.05.2026. DigiLATEs projekta dalībnieki no LU MII piedalās 12. starptautiskajā seminārā “The 12th Workshop on Challenges in the Management of Large Corpora (CMLC-12)”, kas notiek Maljorkā, Spānijā: Roberts Dargis un Baiba Valkovska – referāts “The Infrastructure Behind Latvian National Corpora Collection”."
+      },
+      {
+        "type": "subheading",
+        "text": "20.02.2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "DigiLATEs projekta dalībnieki no LU MII piedalās Jāņa Endzelīna 153. dzimšanas dienas atceres konferencē “Pētniecība valodas praksei: sociolingvistiskie aspekti, terminrade, standartizācija”: Ilze Lokmane, Gunta Nešpore-Bērzkalne un Baiba Valkovska – priekšlasījums “Stilistiski ekspresīva leksika elektroniskajā vārdnīcā “Tēzaurs”: pārdomas pēc vārdu grupēšanas talkas”; Ilze Ziņģe – priekšlasījums “Iztulkot sevi latviski. Latgaliešu mūsdienu literatūra latviešu literārajā valodā”."
+      },
+      {
+        "type": "subheading",
+        "text": "28.01.2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "DigiLATEs projekta dalībnieki no LU MII piedalās LU HZF Latvistikas un baltistikas nodaļas rīkotajā starptautiskajā zinātniskajā konferencē \"Gramatika un semantika\": Gunta Nešpore-Bērzkalne – priekšlasījums \"Vairākvārdu leksēmu varianti elektroniskajā vārdnīcā „Tēzaurs”; Baiba Valkovska un Roberts Darģis – stenda referāts \"Vārdu skices „Nacionālajā korpusu kolekcijā”\"; doktorante Agute Klints – stenda referāts \"Hierarhiskās attieksmes „Latviešu valodas leksiskajā tīklā”\"."
+      },
+      {
+        "type": "subheading",
+        "text": "22.12.2025"
+      },
+      {
+        "type": "title",
+        "text": "Informācija par projektu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekts “Digitālie resursi un mākslīgā intelekta tehnoloģijas latviešu valodas ilgtspējai” (Nr. VPP-IZM-Letonika-2025/1-0004) tiek īstenots Valsts pētījumu programmā \"Letonika latviskas un eiropeiskas sabiedrības attīstībai\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta Nr.: VPP-IZM-Letonika-2025/1-0004\nProjekta īstenošana: 2025. gada 22. decembris – 2028. gada 21. decembris\nProjekta kopējais finansējums: 1 320 600 EUR\nProjekta finansētājs: LR Izglītības un zinātnes ministrijas Latvijas Zinātnes padome"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Latvijas Universitātes Matemātikas un informātikas institūts",
+            "url": "https://www.lumii.lv/"
+          },
+          {
+            "text": "Humanitāro zinātņu fakultāte",
+            "url": "https://www.hzf.lu.lv/"
+          },
+          {
+            "text": "RTU Rēzeknes akadēmija",
+            "url": "https://www.rtu.lv/lv/rezekne"
+          }
+        ],
+        "text": "Projekta partneri: Latvijas Universitātes Matemātikas un informātikas institūts (vadošais partneris), Latvijas Universitātes Humanitāro zinātņu fakultāte, RTU Rēzeknes akadēmija\nProjekta vadītāja: Ilze Auziņa (LU MII)"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection#eb8287918ec58a9e9182858aab879e868282c5879d"
+          }
+        ],
+        "text": "Kontaktinformācija: [email protected] (LU MII)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kopsavilkums"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Tēzaurs.lv",
+            "url": "https://tezaurs.lv/"
+          }
+        ],
+        "text": "Projekta “Digitālie resursi un mākslīgā intelekta tehnoloģijas latviešu valodas ilgtspējai” (DigiLATE) mērķis ir nodrošināt latviešu valodas ilgtspēju digitālajā vidē, attīstot fundamentālus latviešu valodas resursus, pilnveidojot digitālās pētniecības infrastruktūru un izstrādājot inovatīvus, iekļaujošus mākslīgā intelekta risinājumus. Šajā projektā apvienojušās Latvijas vadošās valodniecības, datorlingvistikas un digitālo humanitāro zinātņu institūcijas, kuru mērķis ir radīt nozīmīgus digitālos latviešu un latgaliešu valodas resursus. DigiLATE plānots izveidot un analizēt runas atpazīšanas un sintēzes sistēmas, latviešu valodas lietojumiem novērtēt lielos valodas modeļus, radīt jaunus runas, teksta un zīmju valodas korpusus, kā arī pilnveidot galvenās latviešu valodas resursu platformas Tēzaurs.lv un Korpuss.lv. Lai turpinātu mūsdienīgu valodas datu attīstību, paredzēti arī lingvistiski pētījumi par spontānās runas sintaktisko un prosodisko marķēšanu, kā arī pētījumi, kas nodrošina dabiskās valodas apstrādes tehnoloģiju izstrādi latgaliešu valodai. DigiLATE inovācijas valodniecībā un mākslīgā intelekta tehnoloģijās nostiprinās Latvijas pozīcijas digitālajās humanitārajās zinātnēs, kā arī nodrošinās sabiedriskās zinātnes attīstību un iekļaujošus mākslīgā intelekta risinājumus cilvēkiem ar īpašām vajadzībām. Projekta rezultāti kā atvērtie dati būs pieejami atbilstoši FAIR principiem un tiks integrēti tādās Eiropas pētniecības infrastruktūrās kā CLARIN un DARIAH."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta uzdevumi: (a) ģeneratīvā mākslīgā intelekta pētniecība un attīstība lietošanai latviešu valodas uzdevumos; (b) latviešu valodas digitālo resursu pilnveide, nodrošinot to integrāciju Eiropas valodas resursu infrastruktūrā; (c) latviešu valodas tehnoloģiju attīstība, tostarp risinājumi cilvēkiem ar invaliditāti; (d) latviešu zīmju valodas tehnoloģiju attīstība."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta virzieni uzdevumu īstenošanai:"
+      },
+      {
+        "type": "paragraph",
+        "text": "WP1 Mākslīgā intelekta modeļu novērtēšana un pielāgošana latviešu valodai\nWP2 Latviešu valodas resursu attīstība un integrācija Eiropas daudzvalodu iniciatīvās un infrastruktūrā\nWP3 Pētījumi jaunu valodas resursu un rīku attīstībai\nWP4 Latviešu valodas digitālo resursu un rīku infrastruktūras pilnveide\nWP5 Latviešu zīmju valodas resursu attīstība un eksperimentāli risinājumi"
+      },
+      {
+        "type": "image",
+        "alt": "IMCSULlogoLV.svg",
+        "src": "/assets/project-details/lv/digilate/02.svg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/digilate/03.png"
+      },
+      {
+        "type": "image",
+        "alt": "VPP_RGB-1500x628.jpg",
+        "src": "/assets/project-details/lv/digilate/04.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "Logo | Latvijas Zinātnes padome",
+        "src": "https://www.lzp.gov.lv/lv/media/2408/download?attachment"
+      },
+      {
+        "type": "section",
+        "text": "Projekta institūcijas"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/digilate/05.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/digilate/06.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/digilate/07.png"
+      }
+    ]
+  },
+  "en": {
+    "id": "digilate",
+    "acronym": "DigiLATE",
+    "years": "2025–2028",
+    "status": "active",
+    "title": "Digital Resources and Artificial Intelligence Technologies for the Sustainability of the Latvian Language",
+    "description": "Development of Latvian-language digital resources and AI technologies for research, education and society.",
+    "tags": [
+      "Language technology",
+      "Artificial intelligence"
+    ],
+    "image": "/assets/projects/digilate.png",
+    "imageStyle": "logo",
+    "order": 0,
+    "detail_enabled": true,
+    "detail_title": "Digital Resources and Artificial Intelligence Technologies for the Sustainability of the Latvian Language",
+    "blocks": [
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/digilate/01.png"
+      },
+      {
+        "type": "section",
+        "text": "Project updates"
+      },
+      {
+        "type": "subheading",
+        "text": "14.05.2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "DigiLATE's project participant Antra Kļavinska from RTU Rēzekne Academy takes part in the 15th International Interdisciplinary Scientific Conference “The Region: History, Culture, Language” with the presentation “Discourse Markers in Spoken Latgalian.”"
+      },
+      {
+        "type": "subheading",
+        "text": "11.05.2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "11.05.2026. DigiLATEs project participants from the UL IMCS take part in the 12th Workshop on Challenges in the Management of Large Corpora (CMLC-12), held in Mallorca, Spain: Roberts Dargis and Baiba Valkovska present the paper “The Infrastructure Behind Latvian National Corpora Collection”."
+      },
+      {
+        "type": "subheading",
+        "text": "20.02.2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "DigiLATE's project participants from the Institute of Mathematics and Computer Science, University of Latvia, take part in the conference dedicated to the 153rd anniversary of Jānis Endzelīns, “Research for Language Practice: Sociolinguistic Aspects, Terminology Development, Standardization”: Ilze Lokmane, Gunta Nešpore-Bērzkalne and Baiba Valkovska – presentation “Stylistically Expressive Vocabulary in the Electronic Dictionary ‘Tēzaurs’: Reflections after the Word Grouping Workshop”; Ilze Ziņģe – presentation “Translating Oneself into Latvian: Contemporary Latgalian Literature in the Latvian Literary Language.”"
+      },
+      {
+        "type": "subheading",
+        "text": "28.01.2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "Researchers from the DigiLATE project at the University of Latvia Institute of Mathematics and Computer Science participated in the international scientific conference “Grammar and Semantics”, organised by the Department of Latvian and Baltic Studies at the Faculty of Humanities, University of Latvia. Gunta Nešpore-Bērzkalne presented the paper “Variants of Multiword Lexemes in the Electronic Dictionary ‘Tēzaurs’”; Baiba Valkovska and Roberts Darģis presented a poster “Word Sketches in the National Corpus Collection”; and doctoral student Agute Klints presented a poster “Hierarchical Relations in the Latvian Lexical Network.”"
+      },
+      {
+        "type": "subheading",
+        "text": "22.12.2025"
+      },
+      {
+        "type": "paragraph",
+        "text": "The agreement for the implementation of the DigiLATE project was signed."
+      },
+      {
+        "type": "section",
+        "text": "Project information"
+      },
+      {
+        "type": "paragraph",
+        "text": "The project \"Digital Resources and AI Technologies for the Sustainability of the Latvian Language” (DigiLATE) is implemented within the framework of the National Research Programme \"Letonika – Fostering a Latvian and European Society\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "Project No: VPP-IZM-Letonika-2025/1-0004\nImplementation period: 22.12.2025.–21.12.2028.\nProject funding: 1 320 600 EUR\nFunded by: Latvian Council of Science of the Ministry of Education and Science"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Institute of Mathematics and Computer Science of the University of Latvia",
+            "url": "https://www.lumii.lv/"
+          },
+          {
+            "text": "Faculty of Humanities",
+            "url": "https://www.hzf.lu.lv/en/"
+          },
+          {
+            "text": "Riga Technical University Rēzekne Academy",
+            "url": "https://www.rtu.lv/en/rezekne"
+          }
+        ],
+        "text": "Project partners: Institute of Mathematics and Computer Science of the University of Latvia (leading partner), University of Latvia Faculty of Humanities, Riga Technical University Rēzekne Academy"
+      },
+      {
+        "type": "paragraph",
+        "text": "Project head: Ilze Auziņa (IMCS)"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection"
+          }
+        ],
+        "text": "Contacts: [email protected] (IMCS)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Summary"
+      },
+      {
+        "type": "paragraph",
+        "text": "The \"Digital Resources and AI Technologies for the Sustainability of the Latvian Language\" (DigiLATE) project aims to ensure the long-term sustainability of the Latvian language in a digital environment. This will be achieved by developing essential language resources for Latvian, enhancing digital research infrastructure and creating innovative, inclusive artificial intelligence solutions. Bringing together Latvia's leading institutions in linguistics, computational linguistics and digital humanities, the project intends to create substantial digital resources for Latvian and Latgalian. Specifically, DigiLATE plans to create and analyse speech recognition and synthesis systems; evaluate large language models for Latvian language applications; create new speech, text, and sign language corpora; and improve the main Latvian language resource platforms, Tēzaurs.lv and Korpuss.lv."
+      },
+      {
+        "type": "paragraph",
+        "text": "To continue developing modern language data, the project also plans to conduct linguistic research on the syntactic and prosodic marking of spontaneous speech, as well as research to advance natural language processing technology for the Latgalian language. DigiLATE's innovations in linguistics and artificial intelligence technologies will strengthen Latvia's position in digital humanities and ensure the development of citizen science and inclusive artificial intelligence solutions for people with special needs. Project results will be made available as open data, in accordance with FAIR principles, and integrated into European research infrastructures, such as CLARIN and DARIAH ERIC."
+      },
+      {
+        "type": "paragraph",
+        "text": "The tasks of DigiLATE are (a) research and development of generative AI for the use in Latvian tasks; (b) development of digital resources for Latvian, ensuring their integration into European language resource repositories; (c) development of Latvian language technology solutions, including solutions for people with disabilities; (d) development of Latvian sign language technologies."
+      },
+      {
+        "type": "paragraph",
+        "text": "Research directions:"
+      },
+      {
+        "type": "paragraph",
+        "text": "WP1 Evaluation and Adaptation of AI Models for Latvian\nWP2 Development of Latvian Language Resources and Integration into European Multilingual Initiatives and Infrastructures\nWP3 Research for the Development of New Language Resources and Tools\nWP4 Infrastructure Development of Digital Resources and Tools for Latvian\nWP5 Development of Latvian Sign Language Resources and Pilot Solutions"
+      },
+      {
+        "type": "image",
+        "alt": "IMCSULlogoLV.svg",
+        "src": "/assets/project-details/en/digilate/02.svg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/digilate/03.png"
+      },
+      {
+        "type": "image",
+        "alt": "download__5_-1.jpg",
+        "src": "/assets/project-details/en/digilate/04.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "https://www.lzp.gov.lv/sites/lzp/files/logo_2_eng_0.png"
+      },
+      {
+        "type": "section",
+        "text": "Project institutions"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/digilate/05.png"
+      }
+    ]
+  }
+}

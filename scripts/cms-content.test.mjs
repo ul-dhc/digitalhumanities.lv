@@ -38,3 +38,13 @@ test('refuses CMS content that would replace an existing record or public link',
   assert.throws(() => combineRecords([{ record_id: 'other', share_url: records[0].share_url }], records), /dublē/);
   assert.throws(() => combineRecords(records, records), /dublē/);
 });
+
+test('project news preserve migrated IDs and translated public anchors and route new project entries', () => {
+  const records = cmsRecords(files(entry({ project_id: 'digilate', record_id: 'existing-lv', translation_id: 'existing', slug: 'veca-saite' }), entry({ project_id: 'digilate', record_id: 'existing-en', translation_id: 'existing', slug: 'existing-link' })), 'project-news');
+  assert.equal(records[0].record_id, 'existing-lv');
+  assert.equal(records[0].share_url, 'https://digitalhumanities.lv/lv/projekti/digilate/#veca-saite');
+  assert.equal(records[1].share_url, 'https://digitalhumanities.lv/en/projects/digilate/#existing-link');
+  const [newRecord] = cmsRecords(files(entry({ project_id: 'new-project' })), 'project-news');
+  assert.equal(newRecord.project_id, 'new-project');
+  assert.equal(newRecord.share_url, 'https://digitalhumanities.lv/lv/projekti/new-project/#test');
+});

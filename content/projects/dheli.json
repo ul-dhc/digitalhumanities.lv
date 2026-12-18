@@ -1,0 +1,2871 @@
+{
+  "lv": {
+    "id": "dheli",
+    "acronym": "DHELI",
+    "years": "2023–2025",
+    "status": "completed",
+    "title": "Atvērtas un FAIR principiem atbilstīgas digitālo humanitāro zinātņu ekosistēmas attīstība Latvijā",
+    "description": "Projekts attīstīja atvērtu, savietojamu un FAIR principiem atbilstošu digitālo humanitāro zinātņu ekosistēmu Latvijā.",
+    "tags": [
+      "FAIR dati",
+      "Infrastruktūra"
+    ],
+    "image": "/assets/projects/dheli.jpg",
+    "imageStyle": "cover",
+    "order": 4,
+    "detail_enabled": true,
+    "detail_title": "Atvērtas un FAIR principiem atbilstīgas digitālo humanitāro zinātņu ekosistēmas attīstība Latvijā",
+    "blocks": [
+      {
+        "type": "section",
+        "text": "Norises"
+      },
+      {
+        "type": "paragraph",
+        "text": "04.–08.08.2025.\nNoslēgusies 7. Baltijas digitālo humanitāro zinātņu vasaras skola"
+      },
+      {
+        "type": "image",
+        "alt": "Hor01_BSSDH2025_Atklashana_IMG_9022_2-1.jpg",
+        "src": "/assets/project-details/lv/dheli/01.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "No 4. līdz 8. augustam Latvijas Universitātes Zinātņu mājā notika 7. Baltijas digitālo humanitāro zinātņu vasaras skola “Digitālās metodes vēstures pētniecībai”. Tās dalībnieki bija vairāk nekā 50 vēsturnieki, studenti un atmiņas institūciju speciālisti – galvenokārt no Baltijas valstīm un arī no Polijas, Horvātijas, Zviedrijas, Lielbritānijas, Francijas, Vācijas, Beļģijas un Grieķijas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Šī vasaras skola sniedz iespēju pārlūkot digitālajās humanitārajās zinātnēs notiekošo, apgūt tehniskas prasmes, kā arī iegūt bagātīgu resursu krājumu un jaunus kontaktus turpmāko ieceru īstenošanai. Šogad pieredzējušu Eiropas digitālo humanitāro zinātņu pētnieku vadībā dalībnieki iepazina aktuālās diskusijas un risinājumus saistībā ar mākslīgā intelekta risinājumiem rokrakstu transkribēšanā, datormetožu pielietojumu iztrūkstošo vēstures datu interpretācijā, lielo valodu modeļu pielietojumu humanitārajās zinātnēs, kā arī tīklu analīzi un vēstures materiālu digitālo kartēšanu."
+      },
+      {
+        "type": "paragraph",
+        "text": "28.05.2025.\nIznākusi raidieraksta “Digitālās humanitārās zinātnes” 10. epizode “Datorlingvistikas aizsākumi Latvijā”"
+      },
+      {
+        "type": "image",
+        "alt": "DH_e10-1.jpg",
+        "src": "/assets/project-details/lv/dheli/02.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Iznākusi raidieraksta “Digitālās humanitārās zinātnes” 10.epizode",
+            "url": "https://www.youtube.com/watch?v=O3UnS9Fm56M&list=PLfpAVBirI9Bh3fZ_yCCMQbRENF4kKuN4V&index=10"
+          }
+        ],
+        "text": "Iznākusi raidieraksta “Digitālās humanitārās zinātnes” 10.epizode “Datorlingvistikas aizsākumi Latvijā”, kurā Haralds Matulis sarunājas ar Dr. philol., LZA goda doktori Sarmu Kļaviņu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Šajā epizodē atskatāmies uz datorlingvistikas pirmsākumiem Latvijā. Sarma Kļaviņa stāsta, kā viņa uzsāka studijas matemātiskajā lingvistikā, un kā lingvistikā ienāca datori un skaitļotāji. Runājam par agrīno mašīntulkošanu, tai skaitā bināro tulkošanu un starpniekvalodas paradigmu, kā arī vēlāk sekojošo atteikšanos no mašīntulkošanas sešdesmitajos gados. Galvenie Sarmas Kļaviņas pētījumi datorlingvistikā saistīti ar lingvistisko statistiku, kuras ietvaros tika veikts diplomdarbs par vārdšķiru analīzi, kā arī vēlāk izveidota latviešu publicistikas biežuma vārdnīca."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.05.2025.\nProjekta pētnieces piedalījās Latvijas–Igaunijas kopīgajā konferencē „500 years of Latvian and Estonian books and written languages”"
+      },
+      {
+        "type": "image",
+        "alt": "0f48ba_82befb792a054c8e99b9aa2846d5178c_mv2.jpg",
+        "src": "/assets/project-details/lv/dheli/03.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "konference",
+            "url": "https://www.gramatai500.lv/post/starptautisk%C4%81-zin%C4%81tnisk%C4%81-konference-latvie%C5%A1u-un-igau%C5%86u-gr%C4%81matas-un-rakstu-valodas-500-gadi"
+          }
+        ],
+        "text": "23.–24. maijā Latvijas Nacionālās bibliotēkas 8. stāva lasītavā norisinājās Latvijas–Igaunijas kopīgā konference, kas bija veltīta grāmatas lomai valodas vēsturē."
+      },
+      {
+        "type": "paragraph",
+        "text": "Konferencē ar referātu “The current situation and problematic issues of the historical dictionary of the Latvian language” piedalījās LU LaVi pētnieces Anta Trumpa un Anna Frīdenberga."
+      },
+      {
+        "type": "paragraph",
+        "text": "21.05.2025.\nNotika seminārs “Latvijas Valsts kinofotofonodokumentu arhīva pieredze MI rīku izmantošanā: jauna pieeja vēsturisko dokumentu pieejamības veicināšanā”"
+      },
+      {
+        "type": "image",
+        "alt": "dh-seminars-2025_05-1.jpg",
+        "src": "/assets/project-details/lv/dheli/04.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "21. maijā tiešsaistē norisinājās seminārs “Latvijas Valsts kinofotofonodokumentu arhīva pieredze MI rīku izmantošanā: jauna pieeja vēsturisko dokumentu pieejamības veicināšanā”, kuru vadīja Latvijas Valsts kinofotofonodokumentu arhīva eksperte Natālija Lāce."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seminārā tika uzsvērts, ka arhīvu nozare piedzīvo būtiskas pārmaiņas – fotogrāfijas, video un skaņas ieraksti vairs nav tikai statiski vēstures liecinieki, bet gan dinamiska informācija, kuras pārvaldībai nepieciešami inovatīvi risinājumi. Latvijas Valsts kinofotofonodokumentu arhīvs aktīvi testē un savā ikdienas darbā ievieš mākslīgā intelekta rīkus, lai uzlabotu dokumentu aprakstīšanu, meklēšanu un pieejamību, tādējādi padarot arhīva krājumu pieejamāku un vieglāk izmantojamu pētniekiem un sabiedrībai."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "šeit",
+            "url": "https://www.youtube.com/watch?v=8bZTl9z7OiI"
+          }
+        ],
+        "text": "Semināra video pieejams šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "06.–07.05.2025.\nRīgā notika PhD Jana Hajiča lekcijas un darbnīcas “Digitālā muzikoloģija un gregorisko dziedājumu datoranalīze”"
+      },
+      {
+        "type": "image",
+        "alt": "dheli-DH_workshop-1-1.jpg",
+        "src": "/assets/project-details/lv/dheli/05.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "6.–7. maijā Jāzepa Vītola Latvijas Mūzikas akadēmijā ar lekcijām un darbnīcām viesojās PhD Jans Hajičs (Jan Hajič, jr). Divās lekcijās un divās praktiskajās nodarbībās viņš iepazīstināja ar digitālo muzikoloģiju, demonstrējot tās stiprās puses un ierobežojumus."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lekcijas un darbnīcas pulcēja dažādu līmeņu muzikologus un mūziķus – no studentiem, kas domā par saviem diplomdarbiem, līdz vadošajiem pētniekiem, kas strādā pie pētniecības projektu pieteikumiem."
+      },
+      {
+        "type": "paragraph",
+        "text": "03.04.2025.\nNotika seminārs “Digitālo humanitāro zinātņu resursu un rīku piekļūstamība”"
+      },
+      {
+        "type": "paragraph",
+        "text": "3. aprīlī notika seminārs “Digitālo humanitāro zinātņu resursu un rīku piekļūstamība”, kurā tika akcentēta piekļūstamības nozīme digitālajā vidē, īpaši – digitālo humanitāro zinātņu veidoto resursu un rīku kontekstā. Seminārā tika skaidroti tīmekļvietņu piekļūstamības regulējumi un prasības, kā arī analizēti būtiskākie piekļūstamības aspekti, izmantojot piemērus no VPP DHELI projekta partneru izstrādātajiem rīkiem un resursiem."
+      },
+      {
+        "type": "image",
+        "alt": "image__7_-1.jpg",
+        "src": "/assets/project-details/lv/dheli/06.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Semināru vadīja digitālās lietojamības un piekļūstamības eksperts Pēteris Jurčenko."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“Valodas sistēma, morfēmika un derivatīvā morfoloģija”",
+            "url": "https://aok.2025.lu.lv/programma/programma/"
+          }
+        ],
+        "text": "20.03.2025.\nProjekta pētnieces piedalījās starptautiskajā zinātniskajā konferencē “Valodas sistēma, morfēmika un derivatīvā morfoloģija”\nStarptautiskajā konferencē “Valodas sistēma, morfēmika un derivatīvā morfoloģija”, kurā tika pieteikti 37 ziņojumi par dažādiem latviešu, lietuviešu, igauņu, čehu un citu valodu vārddarināšanas, morfēmikas, valodas gramatiskās sistēmas un terminoloģijas jautājumiem, piedalījās arī projekta pētnieces no LU MII un RTA. Konferencē ar referātu “Formāls morfoloģiskās analīzes un sintēzes modelis latgaliešu valodai” uzstājās Lauma Pretkalniņa, Nicole Nau, Kristīne Pokratniece un Ilze Ziņģe."
+      },
+      {
+        "type": "image",
+        "alt": "csm_20_03__konference_AO_ffbb7d36b3.jpg",
+        "src": "/assets/project-details/lv/dheli/07.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "17.03.2025.\nIznākusi raidieraksta “Digitālās humanitārās zinātnes” 9. epizode “Valodniecība digitālajā laikmetā”"
+      },
+      {
+        "type": "image",
+        "alt": "DH_e9-1.jpg",
+        "src": "/assets/project-details/lv/dheli/08.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Valodniecība digitālajā laikmetā",
+            "url": "https://www.youtube.com/watch?v=bHvM8YNXFQw"
+          }
+        ],
+        "text": "Iznākusi raidieraksta “Digitālās humanitārās zinātnes” 9. epizode “Valodniecība digitālajā laikmetā”, kurā Haralds Matulis sarunājas ar Dr. philol. Sandu Rapu, Latvijas Universitātes Latviešu valodas institūta direktori."
+      },
+      {
+        "type": "paragraph",
+        "text": "Šajā epizodē sarunājamies par to, ko dara Latviešu valodas institūts (LaVI) un kādu lomu digitālās tehnoloģijas spēlē valodniecības un latviešu valodas attīstībā. Vai valodu tehnoloģijas atņems darbu valodniekiem? Kā notiek jaunu vārdu veidošanās latviešu valodā un kurš tos iekļauj vārdnīcās? Kā sabiedrība var iesaistīties digitālajās talkās? Kā arī apspriedām, ko pagaidām vēl nav iespējams pētīt digitāli, un minam, kad būs izpētīti visi senie teksti latviešu valodā."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Digital Humanities in the Nordic and Baltic Countries\"",
+            "url": "https://dhnb.eu/conferences/dhnb2025/"
+          }
+        ],
+        "text": "03.–07.03.2025.\nProjekta pētnieki piedalās DHNB2025\nNo 3. līdz 7. martam Tartu notika ikgadējā Ziemeļvalstu un Baltijas digitālo humanitāro zinātņu konference \"Digital Humanities in the Nordic and Baltic Countries\" (DHNB2025), kurā ar pieciem priekšlasījumiem piedalījās arī projekta pētnieki."
+      },
+      {
+        "type": "image",
+        "alt": "DHNB2025_b2nner_test7__1_-1.jpg",
+        "src": "/assets/project-details/lv/dheli/09.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "DHNB konference ir lielākais digitālo humanitāro zinātņu pasākums reģionā, kas pulcē pētniekus, studentus un profesionāļus, kuri interesējas par digitālo metožu pielietojumu humanitārajās, sociālajās zinātnēs un mākslā, kā arī GLAM sektora (galerijas, bibliotēkas, arhīvi un muzeji) pārstāvjus, kuru ikdiena saistīta ar digitālo rīku un resursu veidošanu un uzturēšanu. Šogad konferences tēma bija \"Digitālie sapņi un prakses\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "19.02.2025.\nNotikusi Jāņa Endzelīna 152. dzimšanas dienas atcerei veltīto starptautisko zinātnisko konferenci"
+      },
+      {
+        "type": "image",
+        "alt": "endzelins-1.jpg",
+        "src": "/assets/project-details/lv/dheli/10.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "„No pirmās grāmatas līdz digitālajiem tekstiem: valodas attīstība 500 gados”",
+            "url": "https://lavi.lu.lv/wp-content/uploads/2025/02/JE_konferences_tezes_2025.pdf"
+          }
+        ],
+        "text": "LU LaVI organizēja akadēmiķa Jāņa Endzelīna 152. dzimšanas dienas atcerei veltīto starptautisko zinātnisko konferenci „No pirmās grāmatas līdz digitālajiem tekstiem: valodas attīstība 500 gados”, kas notika 20. un 21. februārī Konference norisinājās divās paralēlās sekcijās (kopā 10 sēdēs)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Konferencē ar 50 referātiem piedalījās 69 zinātnieki no 5 valstīm (Latvijas, Lietuvas, Igaunijas, Polijas un Zviedrijas)."
+      },
+      {
+        "type": "paragraph",
+        "text": "06.01.2025.\nPublicēta raidieraksta “Digitālās Humanitārās zinātnes” 8. epizode"
+      },
+      {
+        "type": "image",
+        "alt": "DH_e8-1.jpg",
+        "src": "/assets/project-details/lv/dheli/11.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Valodu tehnoloģijas un DH",
+            "url": "https://www.youtube.com/watch?v=9SdsVKlm_v0"
+          }
+        ],
+        "text": "Iznākusi raidieraksta “Digitālās humanitārās zinātnes” 8. epizode “Valodu tehnoloģijas un DH”, kurā Haralds Matulis sarunājas ar Latvijas Universitātes Matemātikas un informātikas institūta vadošo pētnieci un profesori, Dr. sc. comp. Ingunu Skadiņu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Šajā sērijā aplūkojam valodu tehnoloģiju vēsturi Latvijā un kas bija pirmais digitālais resurss latviešu valodā. Kā aizsākās LU MII Mākslīgā intelekta laboratorija (AiLab)? Ar ko atšķiras darbs pētnieciskā institūcijā un industrijā? Kā humanitāro jomu studenti var nokļūt valodu tehnoloģiju nozarē? Kā arī vienmēr aktuālais jautājums, vai ir jāmāk programmēt, lai strādātu šajā nozarē, un vai chatGPT ir mainījis to, kā cilvēki programmē un mācās programmēt. Epizodē arī atbildam uz jautājumu par lielo valodu modeļu attīstību latviešu valodā, noderīgiem studiju kursiem projekta Valodu tehnoloģiju iniciatīvas (VTI) ietvaros un valodas resursiem pētniecības infrastruktūras CLARIN repozitorijā."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.10.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Publicēta raidieraksta “Digitālās Humanitārās zinātnes” 7. epizode"
+      },
+      {
+        "type": "image",
+        "alt": "DH_7__1_-1.jpg",
+        "src": "/assets/project-details/lv/dheli/12.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "DH no politikas veidotāju skatpunkta",
+            "url": "https://www.youtube.com/watch?v=dW-kSr-KGmw"
+          }
+        ],
+        "text": "Iznākusi raidieraksta “Digitālās Humanitārās zinātnes” 7. epizode “DH no politikas veidotāju skatpunkta”, kurā Haralds Matulis sarunājas ar Izglītības un zinātnes ministrijas Augstākās izglītības, zinātnes un inovāciju departamenta Viedās specializācijas vienības vadītāju Edvardu Franci Kuku."
+      },
+      {
+        "type": "paragraph",
+        "text": "Raidierakstā tiek meklētas atbildes uz jautājumiem, sākot ar to, kad un kā pētniekiem vērts sazināties ar IZM par sevi interesējošajiem jautājumiem? Kā top Valsts pētījumu programmas? Kas ir RIS3 un vai nošķīrums starp humanitārajām un eksaktajām zinātnēm vēl arvien ir spēkā? Kāda ir DH saikne ar sociālajām zinātnēm un valodu tehnoloģijām? Kā arī, kas ir augstas digitālās prasmes, kas ir mikrokvalifikācijas, un Edvarda Kuka ieteikumi jauniem pētniekiem."
+      },
+      {
+        "type": "image",
+        "alt": "BSSDH_WEB_y6__1_.jpg",
+        "src": "/assets/project-details/lv/dheli/13.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "YouTube kanālā",
+            "url": "https://www.youtube.com/watch?v=9OtkIcwuaq8&list=PLfpAVBirI9BjW-Varufwe8TSXvXT9mdko&index=31"
+          }
+        ],
+        "text": "Veiksmīgi norisinājusies sestā Baltijas digitālo humanitāro zinātņu vasaras skola, pulcējot vairāk nekā 80 dalībnieku no 18 valstīm. Šī gada BSSDH fokusā – lielie valodu modeļi un mazās valodas. Vasaras skolas izglītības programmā bija iesaistīti gan ārvalstu pasniedzēji, gan arī Latvijas pētnieki un mācībspēki. Tā norisinājās gan klātienē, gan attālināti. Lekciju un praktisko nodarbību video ieraksti pieejami digitalhumanities.lv YouTube kanālā."
+      },
+      {
+        "type": "paragraph",
+        "text": "11.07.2024.\nPieejama “Digitālās pētniecības seriāls” jaunākā sērija “Latviešu seno burtveidolu digitalizācija”"
+      },
+      {
+        "type": "image",
+        "alt": "digpet-1.jpg",
+        "src": "/assets/project-details/lv/dheli/14.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pieejama “Digitālās pētniecības seriāls” jaunākā sērija “Latviešu seno burtveidolu digitalizācija”, kurā aplūkota latviešu vecās drukas – gotu burtu jeb fraktūras rakstības – vēsture un digitalizācija."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vecā druka mūsdienās tiek uztverta kā kaut kas senatnīgs un dekoratīvs, un liela daļa cilvēku to nemaz vairs neprot izlasīt. Lai vecajā drukā iespiestos tekstus padarītu lasāmus mūsdienu lasītājiem, tos iespējams digitalizēt un automatizēti pārveidot mūsdienu rakstībā. Tomēr šis process nav vienkāršs, un tas ir saistīts ar latviešu vecās drukas veidošanas vēsturi, kurā bijis daudz meklējumu un eksperimentu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sērijas satura veidotāji ir Latvijas Nacionālās bibliotēkas Pētniecības vadītājs Pauls Daija un digitālo tehnoloģiju speciālisti un pētnieki Anda Baklāne un Valdis Saulespurēns."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "šeit",
+            "url": "https://www.youtube.com/watch?v=ny2RPKbOQjA"
+          }
+        ],
+        "text": "Sērija pieejama šeit."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Livonica 3 + Minor Finnic Languages 2 = 5\"",
+            "url": "https://www.livonian.lv/en/implemented-projects/livonica-3-minor-finnic-languages-2-5/"
+          }
+        ],
+        "text": "26.06.–28.06.2024.\nKonference \"Livonica 3 + Minor Finnic Languages 2 = 5\"\nRīgā notika starptautiska konference \"Livonica 3 + Minor Finnic Languages 2 = 5\". Konference veltīta pētījumiem, kas saistīti ar lībiešiem, viņu valodu, kultūru un vēsturi. Projektu konferencē pārstāvēja LU LI pētnieks Valts Ernštreits ar priekšlasījumu \"Using AI to expand limited linguistic data \"."
+      },
+      {
+        "type": "image",
+        "alt": "lib.jpg",
+        "src": "/assets/project-details/lv/dheli/15.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "20.06.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Notika praktiskais seminārs \"Opening the Trilogy: Folklore Taxonomies & Annotated Texts for Reproducible Research\""
+      },
+      {
+        "type": "image",
+        "alt": "4u4BbS8.jpg",
+        "src": "/assets/project-details/lv/dheli/16.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Starptautiskās folkloras naratīvu pētniecības biedrības kongresa",
+            "url": "https://en.lfk.lv/isfnr2024"
+          }
+        ],
+        "text": "Šī gada 20. jūnijā Starptautiskās folkloras naratīvu pētniecības biedrības kongresa ietvaros Latvijas Universitātes Akadēmiskā centra Dabas mājā notika digitalhumanities.lv seminārs, kas top sadarbībā ar CLARIN-LV un DARIAH-EU."
+      },
+      {
+        "type": "paragraph",
+        "text": "To vadīja neatkarīgais pētnieks Džošua Hagedorns (ASV). Praktiskā semināra centrā bija darbs ar folkloras tekstu korpusiem."
+      },
+      {
+        "type": "paragraph",
+        "text": "18.06.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Publicēta raidieraksta “Digitālās Humanitārās zinātnes” 6. epizode"
+      },
+      {
+        "type": "image",
+        "alt": "Ekranuznemums_2024-06-19_112317-1.jpg",
+        "src": "/assets/project-details/lv/dheli/17.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Apdraudētās kopienas: lībieši un DH",
+            "url": "https://youtu.be/WSv3riyhrcY"
+          }
+        ],
+        "text": "Publicēta raidieraksta “Digitālās humanitārās zinātnes” 6. epizode “Apdraudētās kopienas: lībieši un DH”, kurā Haralds Matulis sarunājas ar Latvijas Universitātes Lībiešu institūta direktoru Valtu Ernštreitu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Valts Ernštreits sarunā ar Haraldu Matuli apskata kā digitālu resursu veidošana palīdz saglabāt un popularizēt lībiešu valodu un kultūru. Darbā ar mazu resursu valodām digitālie resursi atvieglo dokumentēšanu, pētniecību un standartizāciju, paātrinot piekļuvi datiem un pētījumu rezultātiem. Šāda pieeja sniedz iespēju efektīvāk izmantot resursus, nodrošināt pieejamību un radīt valodas vidi ar iespēju komunicēt lībiešu valodā, kas ir īpaši svarīgi izkliedētajai lībiešu kopienai un pētniekiem. Sarunas laikā tika ieskicēti arī nākotnes plāni un izaicinājumi – lībiešu valodas runas sintēze, digitālo resursu lietojamības un saskarnes dizaina uzlabojumi."
+      },
+      {
+        "type": "paragraph",
+        "text": "13.06.–16.06.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Baltijas studiju veicināšanas asociācijas konference ASV"
+      },
+      {
+        "type": "image",
+        "alt": "aabs-2024.jpg",
+        "src": "/assets/project-details/lv/dheli/18.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Baltijas studiju veicināšanas asociācijas (AABS) konference",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs24/"
+          }
+        ],
+        "text": "2024. gada 13.–16. jūnijā Jeilas un Ņūheivena universitāšu rīkota notika Baltijas studiju veicināšanas asociācijas (AABS) konference, kas šogad noritēja 29. reizi. Pasākums pulcēja zinātniekus, kuru fokusā ir Baltijas jūras reģiona izpēte. Konferencē piedalījās dalībnieki no dažādām humanitāro un sociālo zinātņu jomām, kā arī izglītības, tehnoloģiju, starptautiskās drošības un labklājības nozarēm. Projektu konferencē pārstāvēja LU LFMI pētnieku Sanitas Reinsones, Sanda Laimes, Ritas Grīnvaldes referāts \"A Century of Networks: Archives of Latvian Folklore\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.05.–31.05.2024.\nDHNB2024"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/19.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "8. Ziemeļvalstu un Baltijas digitālo humanitāro zinātņu konference (#DHNB2024)",
+            "url": "https://www.conftool.org/dhnb2024/sessions.php"
+          }
+        ],
+        "text": "No 27. līdz 31. maijam Reikjavīkā (Islandē) notika 8. Ziemeļvalstu un Baltijas digitālo humanitāro zinātņu konference (#DHNB2024). Tajā projekts tika pārstāvēts ar LU LFMI jauno zinātnieku Haralda Matuļa, Ilzes Ļaksas-Timinskas un Elvīras Žvartes referātu \"Representativity, Biases and Choices in Digital Corpora Curation: Latvian Diary Corpus\", kā arī LNB pārstāvju Andas Baklānes, Valda Saulespurēna referātiem \"Baltic Summer School of Digital Humanities: Towards Collaborative Learning\", \"From Experimentation to Experience: Lessons Learned from the Intersections between Digital Humanities and Cultural Heritage\" un \"LatSenRom (1879-1940): the creation and iterations of the corpus of Latvian early novels\""
+      },
+      {
+        "type": "paragraph",
+        "text": "24.05.–25.05.2024.\nNikole Naua piedalījās konferencē \"Contested Languages in the Old World\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/20.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Contested Languages in the Old World\"",
+            "url": "https://ispan.waw.pl/default/wp-content/uploads/clow4-schedule.pdf"
+          }
+        ],
+        "text": "Varšavā (Polijā) norisinājās konference \"Contested Languages in the Old World\", kurā projektu pārstāvēja RTA pētniece Nikole Naua ar referātu \"Abstand and Ausbau in Latgalian language planning: theory and practice\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "22.05.2024.\nNotika Džovanni Pjetro Vitāli vadīts seminārs"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/21.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“Izsekojot nacistu-fašistu vardarbībai, lai reinterpretētu Otrā pasaules kara vēsturi. Deportācijas un kara slaktiņi Itālijā no 1943. līdz 1945. gadam no arhīva uz digitālo formātu”",
+            "url": "https://www.youtube.com/watch?v=RJuKVIN8mBY"
+          }
+        ],
+        "text": "Tiešsaistē norisinājās jau otrais seminārs digitalhumanities.lv sadarbībā ar CLARIN-LV un DARIAH-EU veidotajā ciklā, kur uzmanības centrā – digitālās humanitārās zinātnes un vēstures pētniecība. Šajā reizē tēmu “Izsekojot nacistu-fašistu vardarbībai, lai reinterpretētu Otrā pasaules kara vēsturi. Deportācijas un kara slaktiņi Itālijā no 1943. līdz 1945. gadam no arhīva uz digitālo formātu” prezentēja asociētais profesors Džovanni Pjetro Vitāli (Giovanni Pietro Vitali). Šī semināra mērķis bija analizēt vēsturnieka darbu, saskaroties ar avotiem un digitālo rīku piedāvātajām iespējām. Izmantojot datu vizualizācijas metodes, tika prezentēts piecus gadus ilgs darbs ar arhīvu avotiem par vardarbību, kas pastrādāta pret civiliedzīvotājiem Itālijā laikā no 1943. līdz 1945. gadam."
+      },
+      {
+        "type": "paragraph",
+        "text": "10.05.–11.05.2024.\nKonference “Daudzvalodība Latgalē. Pagātne – tagadne-perspektīvas”"
+      },
+      {
+        "type": "image",
+        "alt": "multi.png",
+        "src": "/assets/project-details/lv/dheli/22.png"
+      },
+      {
+        "type": "paragraph",
+        "text": "Starptautiskajā konferencē “Daudzvalodība Latgalē. Pagātne – tagadne-perspektīvas”, kas norisinājās Rēzeknē un Varakļānos, projekts tiek pārstāvēts ar Angelikas Juško-Štekeles, Antras Kļavinskas, Sanda Laimes referātu “Valodas kodu maiņa latgaliešu tekstos LFK digitālajā arhīvā garamantas.lv”."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "šeit",
+            "url": "https://culturalcontinuity.al.uw.edu.pl/wp-content/uploads/2024/05/program3.pdf"
+          }
+        ],
+        "text": "Programma pieejama šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.03.2024.\nNotika seminārs “Pētniecības dati, datu repozitoriji un datu sagatavošana publicēšanai”"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/23.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“Pētniecības dati, datu repozitoriji un datu sagatavošana publicēšanai”",
+            "url": "https://www.youtube.com/watch?v=FoMRD00LF5U&t"
+          }
+        ],
+        "text": "Tiešsaistē norisinājās pirmais seminārs digitalhumanities.lv sadarbībā ar CLARIN-LV un DARIAH-EU veidotajā ciklā, kur uzmanības centrā bija digitālās humanitārās zinātnes un vēstures pētniecība. Semināru “Pētniecības dati, datu repozitoriji un datu sagatavošana publicēšanai” vadīja LU LFMI pētnieks Dr.sc.soc. Jānis Daugavietis. Pirmā semināra uzdevums bija pētniekiem un studentiem dot vispārīgu ieskatu pētniecības datu (research data) politikā un praksē."
+      },
+      {
+        "type": "paragraph",
+        "text": "25.04.–26.04.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Norisinājās pirmais Baltijas DH Forums"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/24.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "DHELI projektu pārstāvēja 13 prezentācijas."
+      },
+      {
+        "type": "paragraph",
+        "text": "12.04.2024.\nPublicēta raidieraksta “Digitālās Humanitārās zinātnes” 5. epizode"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/25.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Digitālo humanitāro zinātņu studijas RTU",
+            "url": "https://www.youtube.com/watch?v=0eK4JEjKUac"
+          },
+          {
+            "text": "YouTube kanālā",
+            "url": "https://www.youtube.com/@digitalhumanitieslv"
+          },
+          {
+            "text": "Spotify kanālā “Klausītava”",
+            "url": "https://open.spotify.com/episode/24hCJDKgG3zoOCw6cGfW69"
+          },
+          {
+            "text": "Soundcloud.",
+            "url": "https://soundcloud.com/nacionala-biblioteka/dh-raidieraksts-nr-5-digitalo-humanitaro-zinatnu-studijas-rtu?in=nacionala-biblioteka/sets/digital-humanities"
+          },
+          {
+            "text": "digitālo humanitāro zinātņu izglītībai Rīgas Tehniskajā universitātē",
+            "url": "https://www.rtu.lv/lv/studijas/visas-studiju-programmas/atvert/HMD?department=33000&type=A"
+          }
+        ],
+        "text": "Publicēta raidieraksta “Digitālās Humanitārās zinātnes” 5. epizode “Digitālo humanitāro zinātņu studijas RTU”, kurā Haralds Matulis sarunājas ar RTU Digitālo humanitāro zinātņu maģistra studiju programmas direktori Marinu Platonovu. Skaties ierakstu iniciatīvas “Digitālās humanitārās zinātnes Latvijā” YouTube kanālā un klausies Latvijas Nacionālās bibliotēkas Spotify kanālā “Klausītava” un Soundcloud.\nPiektā “Digitālās humanitārās zinātnes” raidieraksta epizode veltīta digitālo humanitāro zinātņu izglītībai Rīgas Tehniskajā universitātē.\nDr. philol. prof. Marina Platonova sarunā ar Haraldu Matuli raksturo maģistra studiju programmas galvenos virzienus, atskatās uz programmas aizsākšanos un pamato tās arvien nozīmīgāko vietu līdzās citām Latvijā pieejamajām studiju programmām."
+      },
+      {
+        "type": "paragraph",
+        "text": "08.03.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sanita Reinsone piedalījās seminārā Rumānijā"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/26.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Challenges in Open Science & Education\"",
+            "url": "https://elearning.upt.ro/en/event/open-education-week-workshop-2024/"
+          }
+        ],
+        "text": "2024. gada 8. martā Timišoarā (Rumānijā) notika seminārs \"Challenges in Open Science & Education\", kurā LU LFMI vadošā pētniece Sanita Reinsone prezentēja referātu \"Experiences from the Digital Humanities in Open science projects\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "04.03.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekts \"Bolsu tolka\" saņem Latgaliešu kultūras gada balvu \"Boņuks\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/27.jpeg"
+      },
+      {
+        "type": "image",
+        "alt": "Collections-as-Data-Feb2023-1240x400__1_.jpg",
+        "src": "/assets/project-details/lv/dheli/28.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "01.02.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Iznākusi raidieraksta “Digitālās Humanitārās zinātnes” 4. epizode"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/29.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Sabiedriskā zinātne un DH",
+            "url": "https://www.youtube.com/watch?v=lpz-hpCr-x4&t=1s"
+          },
+          {
+            "text": "Balsu talka",
+            "url": "https://balsutalka.lv/"
+          }
+        ],
+        "text": "Iznākusi raidieraksta “Digitālās Humanitārās zinātnes” 4. epizode “Sabiedriskā zinātne un DH”, kurā Haralds Matulis sarunājas ar LU LFMI vadošo pētnieci un digitālo humanitāro zinātņu grupas vadītāju Sanitu Reinsoni.\nCeturtā “Digitālās humanitārās zinātnes” raidieraksta epizode veltīta sabiedriskajai zinātnei – gan tās vispārīgam definējumam, gan raksturojumam Latvijas kontekstā. Raidieraksta vadītājs Haralds Matulis iztaujā digitālo humanitāro zinātņu pētnieci Sanitu Reinsoni par šobrīd aktuālo sabiedriskās zinātnes akciju “Balsu talka”, kopīgi atsedzot līdzstrādnieku un pētnieku profilus, kā arī ievākto vai interpretēto datu kvalitātes nozīmi sabiedriskajā zinātnē. Tāpat raidieraksta gaitā abi sarunu biedri pieskaras jautājumam par digitālo humanitāro zinātņu un atvērtās zinātnes saistību ar sabiedrisko zinātni un aktualizē arī vairākas citas pētnieku iniciētas sabiedriskās zinātnes akcijas, kurās iesaistīties un atrast sev piemērotāko nodarbi aicināts ikviens."
+      },
+      {
+        "type": "paragraph",
+        "text": "31.01.2024.\nDalība sekcijā \"Gramatika un valodas elektroniskie resursi\""
+      },
+      {
+        "type": "paragraph",
+        "text": "82. Latvijas Universitātes starptautiskās konferences sekcijā \"Gramatika un valodas elektroniskie resursi\" projekts tika pārstāvēts ar LU LI pētnieces Mildas Kurpnieces referētu \"Digitālās metodes valodas izmaiņu noteikšanā (lībiešu piemērs)\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "šeit",
+            "url": "https://www.hzf.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.hzf.lu.lv/zinas/zinas2024/LU_82_konfer_Gram_val_elektr_resursi_progr_2024.pdf"
+          }
+        ],
+        "text": "Programma šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "31.01.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Iespēja pieteikties studiju kursam \"Introduction to Digital Humanities\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/30.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "RTU starptautiskā maģistra studiju programma \"Digital Humanities\" piedāvā iespēju piedalīties kursā \"Introduction to Digital Humanities\", ko 2024. gada pavasara semestrī docēs pasniedzēji Ahmad Kamal un Patrick Gavin no Lineja Universitātes (Linnéuniversitetet) Zviedrijā. Šis kurss notiek jau vairākus gadus, un atsauksmes no studentiem ir lieliskas!"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://ej.uz/Intro-DH-2024",
+            "url": "https://ej.uz/Intro-DH-2024"
+          }
+        ],
+        "text": "Šajā semestrī piedāvājam 10 vietas klausītājiem no citām universitātēm vai ikvienam interesentam. Ir iespējams saņemt arī kredītpunktus – studiju kurss ir 4 KP jeb 6 ECTS apjomā.\nPieteikšanās līdz 2024. gada 14. februāra plkst. 12:00\nLekcijas sāksies 2024. gada 16. februārī, notiks angļu valodā, kopumā 16 nedēļu garumā katru piektdienu no plkst. 16.30 līdz 19.50\nDarbs kursā būs intensīvs, bet iegūtās zināšanas – neatsveramas!\nInteresentiem pieteikties, aizpildot šo veidlapu: https://ej.uz/Intro-DH-2024"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://lasijumi.du.lv/lv",
+            "url": "https://lasijumi.du.lv/lv"
+          }
+        ],
+        "text": "25.01.2024.\nLU LFMI vadošā pētniece Sanita Reinsone ar plenārreferātu piedalās Daugavpils Universitātes humanitāro zinātņu konferencē\n2024. gada 25.–26. janvārī Daugavpils Universitāte pulcēja Latvijas un ārvalstu humanitāro zinātņu pētniekus uz starptautisku konferenci, kurā ar plenārreferātu \"Digitālās humanitārās zinātnes Latvijā: jaunākās norises, tendences, perspektīvas\" piedalījās arī LU LFMI vadošā pētniece Sanita Reinsone. Vairāk par notikumu: https://lasijumi.du.lv/lv"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/31.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "12.01.2024."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/32.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "text": "2024. gada 12. janvārī notika četrpadsmitais starptautiskais seminārs „Latviešu raksti un raksti Baltijā 16.–19. gadsimtā – pētniecības aktualitātes un problēmas”, kas tika veltīts agrāko gadsimtu rakstu pētniecībai no dažādiem aspektiem. Tajā piedalījās arī LU LaVI pētnieces Anta Trumpa un Renāte Siliņa-Piņķe ar vēstījumu \"Jaunas meklēšanas iespējas korpusā SENIE: prezentācija\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://www.hzf.lu.lv/par-mums/lu-mediji/zinas/zina/t/82301/",
+            "url": "https://www.hzf.lu.lv/par-mums/lu-mediji/zinas/zina/t/82301/"
+          }
+        ],
+        "text": "https://www.hzf.lu.lv/par-mums/lu-mediji/zinas/zina/t/82301/"
+      },
+      {
+        "type": "paragraph",
+        "text": "19.12.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Baltijas Digitālo humanitāro zinātņu forums aicina pieteikt dalību"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/33.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Digitālo humanitāro zinātņu pētnieki un praktiķi tiek aicināti pieteikties dalībai Baltijas Digitālo humanitāro zinātņu forumā, kas notiks 2024. gada 25.–26. aprīlī Rīgā."
+      },
+      {
+        "type": "list_item",
+        "text": "Norises laiks: 2024. gada 25.–26. aprīlis"
+      },
+      {
+        "type": "list_item",
+        "text": "Norises vieta: Latvijas Nacionālā bibliotēka, Rīga"
+      },
+      {
+        "type": "list_item",
+        "text": "Dalības maksa: Nav"
+      },
+      {
+        "type": "list_item",
+        "text": "Pieteikšanās termiņš: 2024. gada 25. janvāris"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "http://www.digitalhumanities.lv/baltic-dh-forum-2024",
+            "url": "https://www.digitalhumanities.lv/baltic-dh-forum-2024"
+          }
+        ],
+        "text": "Pasākuma tīmekļa vietne: http://www.digitalhumanities.lv/baltic-dh-forum-2024"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "šeit",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0zYSJbl6bQVj7ybi4GnTHfk_2NUhVgFHj-6upj7UTNRZt-w/viewform?usp=send_form"
+          },
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection#0d69654d6178616b606423617b"
+          }
+        ],
+        "text": "Digitālās humanitārās zinātnes (DH) ir kļuvušas par neatņemamu daļu Baltijas humanitārajās un ar tām saistītajās zinātņu jomās. Pēdējo desmitgažu laikā, pateicoties aktīvām un entuziastiskām DH kopienām, jaunām pētniecības grupām un centriem, kā arī DH studiju kursu un programmu pieaugošai klātbūtnei augstākas izglītības programmās – digitālās humanitārās zinātnes ir piedzīvojušas spēju uzplaukumu. Tādēļ šis ir īstais brīdis, lai trīs Baltijas valstu DH kopienas sanāktu kopā, aplūkotu, kā un kādos virzienos DH attīstās, pārdomātu, kas ir aktuāls šodien, un prognozētu, kas mūs sagaida tuvākajā nākotnē. Baltijas DH forums ilgs divas dienas – pirmajā dienā notiks Baltijas DH kopienu un Eiropas infrastruktūru pārstāvju organizētas priekšlasījumu un diskusiju sesijas. Savukārt otrajā dienā galvenā uzmanība tiks pievērsta sadarbības tīklu veidošanai, DH projektu, digitālo rīku un izglītības iniciatīvu prezentēšanai, ko papildinās semināri par sadarbības projektiem un finansējuma piesaistes stratēģijām.\nPieteikties dalībai Baltijas DH foruma \"Demonstrāciju un sadarbības tīklu veidošanas” sesijai otrajā dienā var šeit, iesniedzot 200–250 vārdu garu anotāciju vienā no 3 kategorijām – DH resursi un rīki, pētniecības projekti vai izglītības iniciatīvas. Aicinām pieteikt prezentācijas dažādās ar DH saistītās jomās!\nSaziņai: [email protected]"
+      },
+      {
+        "type": "paragraph",
+        "text": "07.12.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "LU Lībiešu institūta pētnieki Valts Ernštreits un Milda Kurpniece dodas uz Minheni"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/34.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://www.symp.gwi.uni-muenchen.de/",
+            "url": "https://www.symp.gwi.uni-muenchen.de/"
+          }
+        ],
+        "text": "No 2023. gada 7. līdz 10. decembrim Minhenē norisinājās 29. LIPP simpozijs “Small Languages on the Big Stage”, kur DHELI projektu pārstāvēja arī LU LI institūta pētnieki Valts Ernštreits un Milda Kurpniece ar referātu \"A balanced vocabulary without a balanced corpus: the Livonian case\". Vairāk par notikumu: https://www.symp.gwi.uni-muenchen.de/\n06.12.2024.\nTrešais digitalhumanities.lv seminārs"
+      },
+      {
+        "type": "image",
+        "alt": "dariah-campus-digitalhumanitiesLV-2-2.jpg",
+        "src": "/assets/project-details/lv/dheli/35.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "13. decembrī plkst. 12.00 notika Zoom platformā notika trešais digitalhumanities.lv seminārs \"DARIAH Campus: What's in it for You!\", kuru vadīja dr. Vicky Garnett. Seminārs tiek organizēts sadarbībā ar ClarinLV un DARIAH EU.\nPasākumu vadīja Haralds Matulis, LFMI digitālo humanitāro zinātņu pētnieks.\nŠajā prezentācijā Vicky Garnett, DARIAH-EU mācību un izglītības speciāliste, apsprieda plašo tiešsaistes mācību un apmācības piedāvājumu digitālo humanitāro zinātņu jomā. Viņa īpaši pievērsās DARIAH Campus un tam, kā tas atbilst dažādu lietotāju tipu vajadzībām Eiropas digitālās mākslas un humanitāro zinātņu kopienā."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.11.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Stjuarta Dana tiešsaistes seminārs par metodoloģisko plurālismu"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/36.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "RTU piedāvā iespēju apmeklēt divus prof. Stjuarta Dana (Stuart Dunn, King’s College London) tiešsaistes seminārus."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "vecu bloga ierakstu",
+            "url": "https://stuartdunn.blog/2016/09/21/quantitative-qualitative-digital-research-methods-and-dh/"
+          },
+          {
+            "text": "Routledge International Handbook of Research Methods in Digital Humanities",
+            "url": "https://www.routledge.com/Routledge-International-Handbook-of-Research-Methods-in-Digital-Humanities/Schuster-Dunn/p/book/9781138363021"
+          }
+        ],
+        "text": "Pirmais seminārs notika 27. novembrī plkst. 14:30 un bija veltīts metodoloģiskajam plurālismam: pētījumu plānošanai un īstenošanai no sociālajām zinātnēm līdz DH.\nKā izstrādāt pētījumu projektu digitālajās humanitārajās zinātnēs (DH)? Tas ir daudz plašāks un abstraktāks jautājums nekā tas, ar ko varētu sastapties \"tradicionālajās\" humanitāro zinātņu nozarēs, un, protams, daudz plašāks nekā tas, ar ko varētu sastapties sociālajās zinātnēs, kur pētījumu dizaina prakse ir vairāk vai mazāk patstāvīga disciplīna. Seminārā tika aplūkotas dažas no šīm praksēm un apsvērts, kā tās var (un nevar) pārnest uz DH jomu. Kā mēs varam izmantot citu jomu pieredzi, lai piešķirtu nianses un lielāku racionalizāciju atšķirībai starp kvalitatīviem un kvantitatīviem datiem (vai pat zināšanām)? Kā sākumpunktu profesors izmantoja vecu bloga ierakstu, ko viņš rakstījis, pievēršoties šim jautājumam, un turpinājumā ilustrēja dažas iespējamās atbildes no jaunākās Routledge International Handbook of Research Methods in Digital Humanities (2020, līdzredaktors – prof. Dans)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://vards.liepu.lv/lv",
+            "url": "https://vards.liepu.lv/lv"
+          }
+        ],
+        "text": "23.11.2023.\nPētnieces Sanita Martena un Nicole Nau uzstājas Liepājas Universitātes rīkotajā konferencē \"Vārds un tā pētīšanas aspekti\"\n2023. gada 23. un 24. novembrī Liepājas Universitātē norisinājās 28. starptautiskā zinātniskā konference \"Vārds un tā pētīšanas aspekti\", kurā piedalījās arī divas \"DHELI\" projekta pētnieces – RTA profesore Sanita Martena ar referātu \"Lingvistiskā ainava valodniecībā un valodu izglītībā: Vērēmu pagasta mājvārdi\" un valodniece Nicole Nau ar referātu \"Valodas daudzveidība kā izaicinājums leksikogrāfijā: latgaliešu tezaurs\". Vairāk par notikumu: https://vards.liepu.lv/lv"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/37.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "21.11.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Raidieraksta “Digitālās humanitārās zinātnes” trešā epizode"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/38.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "YouTube kanālā “Digitālās humanitārās zinātnes Latvijā”",
+            "url": "https://www.youtube.com/watch?v=8ajEssYdL-g"
+          }
+        ],
+        "text": "Iznākusi trešā raidieraksta “Digitālās humanitārās zinātnes” epizode “Latgaliešu valoda un digitālā vide”, kurā Haralds Matulis sarunājas ar RTA lietišķās valodniecības profesori Sanitu Martenu. Ieraksts pieejams YouTube kanālā “Digitālās humanitārās zinātnes Latvijā”."
+      },
+      {
+        "type": "paragraph",
+        "text": "09.10.–10.10.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "CERN Baltijas konference"
+      },
+      {
+        "type": "image",
+        "alt": "Ekranuznemums_2024-07-11_143305-1.jpg",
+        "src": "/assets/project-details/lv/dheli/39.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CERN Baltijas konference",
+            "url": "https://indico.cern.ch/event/1288731/timetable/#20231009"
+          }
+        ],
+        "text": "CERN Baltijas konference (CBC) ir ikgadējs pasākums, ko rīko kāda no CERN Baltijas grupas (CBG) augstākās izglītības vai pētniecības iestādēm ar mērķi apvienot un paplašināt Baltijas valstu zinātnieku kopienu, kas strādā ar CERN saistītajās pētniecības jomās."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tajā projektu pārstāvēja LU LI pētnieks Valts Ernštreits ar prezentāciju \"Building the Future Diversity: the University of Latvia Livonian Institute\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "05.10.–06.10.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Konference \"Finnic Contacts\""
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Finnic Contacts\"",
+            "url": "https://www.agl.ut.ee/uudis/rahvusvaheline-konverents-laanemere-kontaktid/"
+          }
+        ],
+        "text": "Tartu notika starptautiska konference \"Finnic Contacts\", kas pulcēja dažādu nozaru pārstāvjus no Igaunijas un ārvalstīm. Tajā piedalījās LU LI pārstāve Milda Kurpniece ar priekšlasījumu \"Livonian jussive in an areal context\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "26.–27.09.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "#DigitalBio2023: Life Narrative and the Digital"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/40.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Septembra izskaņā LU LFMI vadošā pētniece Sanita Reinsone kopā ar pētnieci Ilzi Ļaksu-Timinsku un zinātnisko asistentu Haraldu Matuli piedalījās Austrijas digitālo humanitāro zinātņu un kultūras mantojuma centra organizētajā seminārā un konferencē, kas veltīta dzīves naratīviem tehnoloģiju kontekstā, sniedzot priekšlasījumu \"Navigating the Methodological Complexities: Building a Diary Text Corpus\" un daloties pieredzē ar LFK Autobiogrāfiju krājuma izveidošanu."
+      },
+      {
+        "type": "paragraph",
+        "text": "19.–22.09.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seminārs par mantojuma institūciju sadarbību ar virtuālo brīvprātīgo kopienām"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/41.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "LU LFMI vadošās pētnieces Sanita Reinsone, Rita Grīnvalde un vadošais programmētājs Uldis Ķirsis piedalījās Norvēģijas Kultūrvēstures muzeja (Norsk Folkemuseum) Etnoloģijas pētniecības centra organizētajā pieredzes apmaiņas seminārā par digitālās iesaistes (crowdsourcing) rīkiem, virtuālo brīvprātīgo kopienu veidošanu un sadarbību ar tām."
+      },
+      {
+        "type": "paragraph",
+        "text": "12.08.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aizvadīta konference \"Jaunākie valodas resursi un rīki digitālajām humanitārajām zinātnēm\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/42.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "šeit",
+            "url": "https://www.clarin.lv/lv/clarin-latvija-seminari/99-konferencei-jaunakie-valodas-resursi-un-riki-digitalajam-humanitarajam-zinatnem"
+          }
+        ],
+        "text": "2023. gada 12. septembrī LU MII sadarbībā ar digitalhumanities.lv un DHELI projektu rīkoja ikgadējo CLARIN-LV konferenci \"Jaunākie valodas resursi un rīki digitālajām humanitārajām zinātnēm\", kurā ar savām zināšanām dalījās Kaspars Bērziņš (VPC), Maciej Ogrodniczuk (CLARIN ERIC), Edward Gray (DARIAH EU), Inguna Skadiņa (LU MII), Anta Trumpa un Sanda Rapa (LU LaVI), Anda Baklāne (LNB), Antra Kļavinska (RTA), Sanita Reinsone un Sandis Laime (LU LFMI), Valts Ernštreits (LU Lībiešu institūts), Baiba Saulīte un Ilze Auziņa (LU MII).\nVisi konferences materiāli apkopoti šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.08.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Reģistrācija konferencei \"Jaunākie valodas resursi un rīki digitālajām humanitārajām zinātnēm\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/43.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Aicinām piedalīties konferencē \"Jaunākie valodas resursi un rīki digitālajām humanitārajām zinātnēm\", kas notiks 2023. gada 12. septembrī plkst. 13.00-17.00 Latvijas Universitātes Matemātikas un informātikas institūtā, Raiņa bulvārī 29."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://ej.uz/CLARINLV-registracija",
+            "url": "https://ej.uz/CLARINLV-registracija"
+          }
+        ],
+        "text": "Reģistrācija dalībai konferencē: https://ej.uz/CLARINLV-registracija"
+      },
+      {
+        "type": "paragraph",
+        "text": "Plašāk par konferences programmu:"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://clarin.lv/lv/jaunumi/98-regstracija-konferencei",
+            "url": "https://clarin.lv/lv/jaunumi/98-regstracija-konferencei"
+          }
+        ],
+        "text": "https://clarin.lv/lv/jaunumi/98-regstracija-konferencei"
+      },
+      {
+        "type": "paragraph",
+        "text": "23.06.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Raidieraksta “Digitālās humanitārās zinātnes” otrā epizode"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/44.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "YouTube kanālā “Digitālās humanitārās zinātnes Latvijā”",
+            "url": "https://www.youtube.com/watch?v=8ajEssYdL-g"
+          }
+        ],
+        "text": "Iznākusi otrā raidieraksta “Digitālās humanitārās zinātnes” epizode “Ko darīt DH iesācējiem”, kurā Haralds Matulis sarunājas ar LNB Digitālās pētniecības pakalpojumu vadītāju Andu Baklāni. Ieraksts pieejams YouTube kanālā “Digitālās humanitārās zinātnes Latvijā”."
+      },
+      {
+        "type": "paragraph",
+        "text": "20.06.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Līdz 10. jūlijam turpinās pieteikšanās Baltijas digitālo humanitāro zinātņu vasaras skolai"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/45.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "No 25. līdz 28. jūlijam DHELI projekta ietvaros Rīgā notiks Baltijas digitālo humanitāro zinātņu vasaras skola (BSSDH2023). Rosinām pieteikties studentus un pētniekus, kurus varētu interesēt šādas tēmas:"
+      },
+      {
+        "type": "paragraph",
+        "text": "23.05.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Digitālo humanitāro zinātņu hakatons Helsinkos #DH­H23"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/46.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "hakatons",
+            "url": "https://www.helsinki.fi/en/digital-humanities/dhh23-hackathon/dhh23-themes"
+          },
+          {
+            "text": "šeit",
+            "url": "https://www.helsinki.fi/en/digital-humanities/dhh23-hackathon/dhh23-themes"
+          }
+        ],
+        "text": "No 23. maija līdz 3. jūnijam Helsinkos norisinājās digitālo humanitāro zinātņu hakatons, kurā piedalījās arī LU LFMI vadītā DHELI projekta norišu koordinators Haralds Matulis. Par Helsinkos pieredzēto Haralds vēsta: \"Hakatonā kopumā piedalījās ap 50 cilvēku no dažādām valstīm, kas bija sadalīti četrās pētnieciskajās grupās. Piedalījos grupā “Interactional Dynamics of Online Discussions”. Pētījuma izejas dati bija datu kopa no “incel” foruma. Pētījuma mērķis: noskaidrot, kādā veidā foruma dalībnieki komunicē, kas veido konstruktīvu un kas nekonstruktīvu diskusiju, kādas ir izpratnes par savu grupu un par ārējām grupām, kādas valodiskas struktūras tiek lietotas diskusiju mērķu sasniegšanai. Pētījuma gaitā tika aprobētas un pārbaudītas dažādas digitālo humanitāro zinātņu metodes pielietošanai uz interneta foruma datiem. Dalība hakatonā man deva iespēju pārbaudīt vairākas digitālo humanitārzinātņu metodes praksē, kā arī praktiski piedalīties datu apstrādes darbplūsmās, ko īstenoja pētnieciskās grupas locekļi – izmantojot tādas metodes kā sentimentu analīzi, topiku modelēšanu, reģistru pētniecību, korpusu lingvistiku, kā arī darbu ar lielām datu kopām.\" Vairāk par hakatonu šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "18.05.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Iznākusi raidieraksta “Digitālās humanitārās zinātnes” pirmā epizode"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/47.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“Runas korpusi”",
+            "url": "https://www.youtube.com/watch?v=9vAdw9o5vRE&t=335s"
+          },
+          {
+            "text": "YouTube kanālā “Digitālās humanitārās zinātnes Latvijā”",
+            "url": "https://www.youtube.com/watch?v=9vAdw9o5vRE"
+          },
+          {
+            "text": "“Klausītava”",
+            "url": "https://open.spotify.com/show/0NM33nUrAV4GVUAKP45pvl"
+          },
+          {
+            "text": "SoundCloud",
+            "url": "https://soundcloud.com/nacionala-biblioteka"
+          }
+        ],
+        "text": "Iznākusi pirmā raidieraksta “Digitālās humanitārās zinātnes” epizode “Runas korpusi”, kurā Haralds Matulis sarunājas ar LU MII vadošo pētnieci Ilzi Auziņu.\nIeraksts pieejamsYouTube kanālā “Digitālās humanitārās zinātnes Latvijā”, Spotify kanālā“Klausītava”un Latvijas Nacionālās bibliotēkas digitālajā skaņu ierakstu krātuvēSoundCloud.\nPirmais raidījums veltīts runas korpusu izpētei mūsdienās, tekstu un runas korpusu vēsturei, dzīvās valodas pētīšanas specifikai un mākslīgā intelekta apmācīšanai latviešu valodā. Raidieraksta vadītājs Haralds Matulis izjautā LU MII vadošo pētnieci Ilzi Auziņu par latviešu valodas runas atpazīšanas, kā arī par to kā filologi un citi humanitāri izglītoti pētnieki var iekļūt datorlingvistikas un valodu tehnoloģiju jomā.\nRaidierakstā “Digitālās humanitārās zinātnes” piedāvājam sarunas ar interesantām DH jomas personībām par jaunākajiem DH pētījumiem Latvijā. Raidierakstu kopīgi organizē LU LFMI un LNB."
+      },
+      {
+        "type": "paragraph",
+        "text": "18.05.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "18. maijā notika seminārs par runas korpusu izveidi un izmantojumu"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/48.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "2023. gada 18. maijā plkst. 14.00 notika otrais seminārs digitalhumanities.lv semināru ciklā sadarbībā ar ClarinLV un DARIAH-EU. Seminārs notiks gan klātienē – LNB 5. stāvā Latviešu folkloras krātuves lasītavā, gan attālināti – Zoom platformā. Semināra \"Runas korpusu izveide un to izmantojums\" programma:"
+      },
+      {
+        "type": "list_item",
+        "text": "\"Runas korpusu nozīme valodu tehnoloģiju izstrādē\" (Ilze Auziņa, LU Matemātikas un informātikas institūts);"
+      },
+      {
+        "type": "list_item",
+        "text": "\"Mūsdienu latgaliešu runas korpusa izveide mazāk lietoto valodu dokumentēšanas kontekstā\" (Antra Kļavinska, Rēzeknes Tehnoloģiju akadēmija);"
+      },
+      {
+        "type": "list_item",
+        "text": "\"Runas datu apstrāde programmā ELAN\" (Ilze Auziņa, Guna Rābante-Buša, LU Matemātikas un informātikas institūts)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CLARIN-EU",
+            "url": "https://www.clarin.lv/lv/"
+          },
+          {
+            "text": "DARIAH-ERIC",
+            "url": "http://dariah.eu/"
+          }
+        ],
+        "text": "Semināru cikls tiek organizēts sadarbībā ar valodas tehnoloģiju un digitālo humanitāro zinātņu Eiropas pētniecības infrastruktūrāmCLARIN-EUunDARIAH-ERIC."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.05.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dalība starptautiskā seminārā \"Documentation for Education of Lesser Used Languages\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/49.png"
+      },
+      {
+        "type": "paragraph",
+        "text": "DHELI projekta dalībnieces Antra Kļavinska un Angelika Juško-Štekele 2. maijā Rēzeknē piedalījās starptautiskā seminārā \"Documentation for Education of Lesser Used Languages\", kurā priekšlasījuma \"Developing Corpus Literacy: A Perspective of Latgalian Language and Culture Studies\" ietvaros interesentus iepazīstināja ar latgaliešu tekstu korpusiem."
+      },
+      {
+        "type": "paragraph",
+        "text": "18.04.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Digitālo humanitāro zinātņu seminārs Eiropas Parlamentā"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/50.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "26. aprīlī 14.30 Eiropas Parlamenta Zinātnes un tehnoloģiju nākotnes darba grupa (STOA) sadarbībā ar DARIAH-EU un CLARIN ERIC rīkoja semināru \"Humanities in the Digital Age: Securing Innovation and Empowering Democracy\". No Latvijas tajā piedalījās LU MII vadošais pētnieks Normunds Grūzītis, savukārt paneli \"Digital Humanities: Navigating New Frontiers in Education and Science\" vadīja LU LFMI vadošā pētniece Sanita Reinsone. Seminārā uzmanība tika vērsta uz digitālajām humanitārajām zinātnēm, to nepieciešamību un attīstību."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pasākums tika arī straumēts."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "šeit",
+            "url": "https://www.europarl.europa.eu/stoa/en/events/details/humanities-in-the-digital-age-securing-i/20230412WKS05201"
+          }
+        ],
+        "text": "Programma pieejama šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "12.04.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "12. aprīlī notika pirmais seminārs digitalhumanities.lv semināru ciklā"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/51.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "2023. gada 12. aprīlī notika pirmais seminārs digitalhumanities.lv semināru ciklā sadarbībā ar ClarinLV un DARIAH-EU. Semināros uzstāsies gan Latvijas, gan ārvalstu digitālo humanitāro zinātņu pētnieki un praktiķi, iepazīstinot ar saviem pētījumiem, izstrādātajiem rīkiem un resursiem un diskutējot par metodoloģiskiem jautājumiem."
+      },
+      {
+        "type": "paragraph",
+        "text": "Semināri notiks gan klātienē – LNB 5. stāvā Latviešu folkloras krātuves lasītavā, gan attālināti – Zoom platformā."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CLARIN-EU",
+            "url": "https://www.clarin.lv/lv/"
+          },
+          {
+            "text": "DARIAH-ERIC",
+            "url": "http://dariah.eu/"
+          }
+        ],
+        "text": "Projekts veidots sadarbībā ar valodas tehnoloģiju un digitālo humanitāro zinātņu Eiropas pētniecības infrastruktūrām CLARIN-EU un DARIAH-ERIC."
+      },
+      {
+        "type": "paragraph",
+        "text": "04.04.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seminārs par Eiropas reģionālo valodu digitālajiem resursiem"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/52.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "4. aprīlī projekta “Atvērtas un FAIR principiem atbilstošas digitālo humanitāro zinātņu ekosistēmas attīstība Latvijā (DHELI)” (Nr. VPP-IZM-DH-2022/1-0002) RTA darba grupa Rēzeknē rīkoja starptautisku semināru, kura mērķis bija dalīties pieredzē par reģionālo un mazāk lietoto valodu (tostarp latgaliešu valodas) digitālo resursu izveidi. Daļēji klātienē, daļēji attālināti seminārā piedalījās kolēģi no Veru institūta (Igaunija), Frīzu akadēmijas (Nīderlande) un Helsinku Universitātes (Somija). Semināra dalībnieki prezentēja savus izveidotos digitālos resursus, diskutēja par izaicinājumiem un iespējām."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.–06.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lekciju kurss \"Ievads digitālajās humanitārajās zinātnēs\""
+      },
+      {
+        "type": "paragraph",
+        "text": "RTU ETHZF maģistra studiju programma \"Digitālā humanitārās zinātnes\" jau trešo gadu piedāvā iespēju no 2023. gada februārim līdz jūnijam piedalīties kursā \"Introduction to Digital Humanities\", kuru pavasara semestrī pasniegs pasniedzēji no Lineja universitātes Zviedrijā."
+      },
+      {
+        "type": "paragraph",
+        "text": "Studēt gribētājiem vēl ir pieejamas vairākas brīvas vietas! Kursa laikā būs iespēja iegūt arī kredītpunktus. Lekcijas notiks angļu valodā 16 nedēļu garumā. Darbs būs intensīvs, bet iegūtās zināšanas to pilnībā atsvērs."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection"
+          }
+        ],
+        "text": "Dalībniekiem pieteikties, sūtot e-pastu uz [email protected]; uzrakstiet īsu informāciju par sevi (pētniecība, interešu joma, studiju programma); norādiet, vai būs nepieciešami kredītpunkti."
+      },
+      {
+        "type": "section",
+        "text": "08.02.2023\nDH seminārs LU LFMI"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ikmēneša seminārā \"DH vēlās brokastis\", kas notiek LU LFMI, viesojas LNB digitālās pētniecības attīstības projektu vadītāja un LU HZF zinātniskā grāda pretendente Anda Baklāne. Seminārā diskusijas par BSSDH 2023 vasaras skolu un LNB jaunumiem digitālo resursu jomā."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.02.2023"
+      },
+      {
+        "type": "paragraph",
+        "text": "Publicēta pirmā DHELI preses relīze"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/53.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ar mērķi stiprināt un attīstīt humanitārās zinātnes Latvijā šī gada sākumā tiek uzsākts jauns Valsts pētījumu programmas “Digitālās humanitārās zinātnes” projekts ar nosaukumu “Atvērtas un FAIR principiem atbilstīgas digitālo humanitāro zinātņu ekosistēmas attīstība Latvijā” jeb DHELI, ko finansē Latvijas Zinātnes padome. Projektu koordinē LU Literatūras, folkloras un mākslas institūts Dr. philol. Sanitas Reinsones vadībā, un tajā piedalās pārstāvji no Latvijas Nacionālās bibliotēkas, LU Matemātikas un informātikas institūta, LU Latviešu valodas institūta, LU Lībiešu institūta, Rēzeknes Tehnoloģiju akadēmijas, Rīgas Tehniskās Universitātes. Turpināt lasīt šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "19.01.2023"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/54.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "DH VPP",
+            "url": "https://dhlv.mozello.com/projects/DHVPP-en/"
+          }
+        ],
+        "text": "Kaut arī darbs DHELI projektā rit jau kādu laiku, šodien notiek pirmā koordinējošās grupas sanāksme. Diskutējam par projekta pieteikuma vērtētāju rekomendācijām un plānojam, kā tās iestrādāt darba plānā, apspriežam darba organizēšanu un plānojam tuvākos pasākumus. Esam arī tikko saņēmuši starptautisko ekspertu izvērtējumu iepriekšējam DH VPP projektam. Tas ir ļoti pozitīvs un iedvesmojošs!"
+      },
+      {
+        "type": "paragraph",
+        "text": "15.12.2023"
+      },
+      {
+        "type": "paragraph",
+        "text": "DHELI projekta īstenošanas oficiālais sākums! 🎉"
+      },
+      {
+        "type": "section",
+        "text": "Informācija par projektu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekts “Atvērtas un FAIR principiem atbilstīgas digitālo humanitāro zinātņu ekosistēmas attīstība Latvijā” jeb DHELI tiek īstenots Valsts pētījumu programmas “Digitālās humanitārās zinātnes” ietvaros."
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta Nr.: VPP-IZM-DH-2022/1-0002"
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta īstenošanas periods: 15.12.2022.– 14.12.2025."
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta kopējais finansējums: 1 217 700 EUR"
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta finansētājs: LR Izglītības un zinātnes ministrijas Latvijas Zinātnes padome"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Latvijas Universitātes Literatūras, folkloras un mākslas institūts",
+            "url": "http://lulfmi.lv"
+          },
+          {
+            "text": "Latvijas Universitātes Matemātikas un informātikas institūts",
+            "url": "https://www.lumii.lv/"
+          },
+          {
+            "text": "Latvijas Universitātes Lībiešu institūts",
+            "url": "http://www.livones.net/lili/lv"
+          },
+          {
+            "text": "Latviešu valodas institūts",
+            "url": "https://lavi.lu.lv/"
+          },
+          {
+            "text": "Rēzeknes Tehnoloģiju akadēmija",
+            "url": "https://www.ru.lv/"
+          },
+          {
+            "text": "Rīgas Tehniskā universitāte",
+            "url": "https://www.rtu.lv/"
+          },
+          {
+            "text": "Latvijas Nacionālā bibliotēka",
+            "url": "https://www.lnb.lv/"
+          }
+        ],
+        "text": "Projekta partneri: Latvijas Universitātes Literatūras, folkloras un mākslas institūts (LU LFMI), Latvijas Universitātes Matemātikas un informātikas institūts (LU MII), Latvijas Universitātes Lībiešu institūts (LU LI) un Latviešu valodas institūts (LU LaVi), Rēzeknes Tehnoloģiju akadēmija (RTA), Rīgas Tehniskā universitāte (RTU), Latvijas Nacionālā bibliotēka (LNB)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta vadītāji:\nSanita Reinsone (2022–2024)\nSandis Laime (2024–2025)"
+      },
+      {
+        "type": "subheading",
+        "text": "Kopsavilkums"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta mērķis ir veicināt digitālo humanitāro zinātņu pētniecību Latvijā, nodrošinot līdzsvarotu programmu, lai (1) atbalstītu esošo humanitārajām zinātnēm paredzēto digitālo resursu un rīku attīstību, izvairoties no nevienmērīgas attīstības un veicinot to izmantošanu pētniecībā un izglītībā; (2) novērstu DH resursu un rīku sadrumstalotību un nevajadzīgu dublēšanos, veidojot partnerības un produktīvas alianses starp iestādēm, kas apkopo līdzīgus datus; (3) nodrošinātu plašāku atpazīstamību, atbalstīt atvērto zinātni un ievērot FAIR principus, kā arī veicinātu humanitāro zinātņu digitālo resursu sadarbspēju un to iekļaušanu starptautiskajās pētniecības infrastruktūrās; (4) veicinātu DH pētniecību un izglītību Latvijā, tostarp veicinātu un stiprinātu DH pētnieku kopienu Latvijā, un (5) sniegtu nepieciešamās vadlīnijas humanitāro zinātņu digitālo resursu un rīku izstrādātājiem, politikas veidotājiem un lēmumu pieņēmējiem, pētniekiem un citām mērķa grupām par efektīvu atbalstu digitālo humanitāro zinātņu attīstībai un sadarbībai."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/55.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "LULFMI",
+        "src": "/assets/project-details/lv/dheli/56.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "LUMII",
+        "src": "/assets/project-details/lv/dheli/57.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "LU",
+        "src": "/assets/project-details/lv/dheli/58.png"
+      },
+      {
+        "type": "image",
+        "alt": "LULAVI",
+        "src": "/assets/project-details/lv/dheli/59.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/60.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "LNB",
+        "src": "/assets/project-details/lv/dheli/61.png"
+      },
+      {
+        "type": "image",
+        "alt": "RTU",
+        "src": "https://upload.wikimedia.org/wikipedia/lv/thumb/f/fd/RTU_logo_2017.svg/1232px-RTU_logo_2017.svg.png"
+      },
+      {
+        "type": "image",
+        "alt": "463617989_959920162844786_4397562006334612812_n.jpg",
+        "src": "/assets/project-details/lv/dheli/62.jpg"
+      },
+      {
+        "type": "section",
+        "text": "Projekta institūcijas"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/63.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/64.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dheli/65.png"
+      }
+    ]
+  },
+  "en": {
+    "id": "dheli",
+    "acronym": "DHELI",
+    "years": "2023–2025",
+    "status": "completed",
+    "title": "Towards Development of an Open and FAIR Digital Humanities Ecosystem in Latvia",
+    "description": "The project developed an open, interoperable and FAIR-aligned digital humanities ecosystem in Latvia.",
+    "tags": [
+      "FAIR data",
+      "Infrastructure"
+    ],
+    "image": "/assets/projects/dheli.jpg",
+    "imageStyle": "cover",
+    "order": 4,
+    "detail_enabled": true,
+    "detail_title": "Towards Development of an Open and FAIR Digital Humanities Ecosystem in Latvia",
+    "blocks": [
+      {
+        "type": "section",
+        "text": "Events"
+      },
+      {
+        "type": "paragraph",
+        "text": "04.–08.08.2025.\nThe 7th Baltic Summer School of Digital Humanities Has Concluded"
+      },
+      {
+        "type": "image",
+        "alt": "Hor01_BSSDH2025_Atklashana_IMG_9022_2.jpg",
+        "src": "/assets/project-details/en/dheli/01.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "From 4 to 8 August, the 7th Baltic Summer School of Digital Humanities “Digital Methods for Historical Research” took place at the House of Science, University of Latvia. The school brought together more than 50 participants – historians, students, and memory institution specialists – primarily from the Baltic states, as well as from Poland, Croatia, Sweden, the United Kingdom, France, Germany, Belgium, and Greece."
+      },
+      {
+        "type": "paragraph",
+        "text": "The summer school offered an opportunity to explore current developments in digital humanities, acquire technical skills, and gain access to a wealth of resources and new contacts for future projects. This year, under the guidance of experienced European digital humanities researchers, participants explored topical debates and solutions related to the use of artificial intelligence for manuscript transcription, computational methods for interpreting missing historical data, the application of large language models in the humanities, as well as network analysis and the digital mapping of historical materials."
+      },
+      {
+        "type": "paragraph",
+        "text": "28.05.2025.\nNew episode of the podcast “Digital Humanities”: Episode 10 – “The Beginnings of Computational Linguistics in Latvia”"
+      },
+      {
+        "type": "image",
+        "alt": "DH_e10-2.jpg",
+        "src": "/assets/project-details/en/dheli/02.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“The Beginnings of Computational Linguistics in Latvia”",
+            "url": "https://www.youtube.com/watch?v=O3UnS9Fm56M&list=PLfpAVBirI9Bh3fZ_yCCMQbRENF4kKuN4V&index=10"
+          }
+        ],
+        "text": "The 10th episode of the podcast “Digital Humanities”, titled “The Beginnings of Computational Linguistics in Latvia”, has been released. In this episode, Haralds Matulis talks with Dr. philol., Honorary Doctor of the Latvian Academy of Sciences, Sarma Kļaviņa."
+      },
+      {
+        "type": "paragraph",
+        "text": "The conversation looks back at the origins of computational linguistics in Latvia. Sarma Kļaviņa shares how she began her studies in mathematical linguistics and how computers and calculators entered the field of linguistics. The discussion covers early machine translation, including binary translation and the interlingua paradigm, as well as the subsequent abandonment of machine translation in the 1960s. Kļaviņa’s main research in computational linguistics is connected with linguistic statistics, which included her thesis on parts-of-speech analysis and later the creation of a frequency dictionary of Latvian journalism."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.05.2025\nProject Researchers Participated in the Latvian–Estonian Joint Conference “500 years of Latvian and Estonian Books and Written Languages”"
+      },
+      {
+        "type": "image",
+        "alt": "0f48ba_82befb792a054c8e99b9aa2846d5178c_mv2-1.jpg",
+        "src": "/assets/project-details/en/dheli/03.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "conference ",
+            "url": "https://www.gramatai500.lv/post/starptautisk%C4%81-zin%C4%81tnisk%C4%81-konference-latvie%C5%A1u-un-igau%C5%86u-gr%C4%81matas-un-rakstu-valodas-500-gadi"
+          }
+        ],
+        "text": "On 23–24 May, the Latvian–Estonian joint conference dedicated to the role of the book in the history of language took place in the 8th-floor reading room of the National Library of Latvia."
+      },
+      {
+        "type": "paragraph",
+        "text": "At the conference, researchers from the LU LaVi, Anta Trumpa and Anna Frīdenberga, presented the paper “The current situation and problematic issues of the historical dictionary of the Latvian language”."
+      },
+      {
+        "type": "paragraph",
+        "text": "21.05.2025.\nSeminar “The Experience of the Latvian State Archive of Audiovisual Documents in Using AI Tools: A New Approach to Enhancing Access to Historical Documents” Held"
+      },
+      {
+        "type": "image",
+        "alt": "dh-seminars-2025_05-2.jpg",
+        "src": "/assets/project-details/en/dheli/04.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "On 21 May, an online seminar “The Experience of the Latvian State Archive of Audiovisual Documents in Using AI Tools: A New Approach to Enhancing Access to Historical Documents” took place, led by Natālija Lāce, expert at the Latvian State Archive of Audiovisual Documents."
+      },
+      {
+        "type": "paragraph",
+        "text": "The seminar emphasized that the archival sector is undergoing significant changes – photographs, videos, and sound recordings are no longer just static witnesses of history but dynamic information that requires innovative solutions for its management. The Latvian State Archive of Audiovisual Documents is actively testing and implementing artificial intelligence tools in its daily work to improve the description, search, and accessibility of documents, thus making the archive’s collections more accessible and easier to use for researchers and the public."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "https://www.youtube.com/watch?v=8bZTl9z7OiI"
+          }
+        ],
+        "text": "The seminar video is available here."
+      },
+      {
+        "type": "paragraph",
+        "text": "06–07.05.2025.\nPhD Jan Hajič’s Lectures and Workshops “Digital Musicology and Computer Analysis of Gregorian Chants” Held in Riga"
+      },
+      {
+        "type": "image",
+        "alt": "dheli-DH_workshop-1-2.jpg",
+        "src": "/assets/project-details/en/dheli/05.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "On 6–7 May, PhD Jan Hajič (Jan Hajič, jr) visited the Jāzeps Vītols Latvian Academy of Music with a series of lectures and workshops. In two lectures and two practical sessions, he introduced digital musicology, demonstrating its strengths and limitations."
+      },
+      {
+        "type": "paragraph",
+        "text": "The lectures and workshops brought together musicologists and musicians of various levels – from students preparing their theses to leading researchers working on research project proposals."
+      },
+      {
+        "type": "paragraph",
+        "text": "03.04.2025.\nSeminar “Accessibility of Digital Humanities Resources and Tools” Held"
+      },
+      {
+        "type": "image",
+        "alt": "image__7_-2.jpg",
+        "src": "/assets/project-details/en/dheli/06.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "On 3 April, the seminar “Accessibility of Digital Humanities Resources and Tools” took place, highlighting the importance of accessibility in the digital environment, particularly in the context of resources and tools developed within digital humanities. The seminar explained web accessibility regulations and requirements, as well as analyzed key aspects of accessibility, using examples from tools and resources created by the VPP DHELI project partners."
+      },
+      {
+        "type": "paragraph",
+        "text": "The seminar was led by digital usability and accessibility expert Pēteris Jurčenko."
+      },
+      {
+        "type": "paragraph",
+        "text": "20.03.2025\nProject Researchers Participated in the International Scientific Conference “The Language System, Morphemics and Derivational Morphology”"
+      },
+      {
+        "type": "image",
+        "alt": "csm_20_03__konference_AO_ffbb7d36b3-1.jpg",
+        "src": "/assets/project-details/en/dheli/07.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“The Language System, Morphemics and Derivational Morphology”",
+            "url": "https://aok.2025.lu.lv/programma/programma/"
+          }
+        ],
+        "text": "At the international conference “The Language System, Morphemics and Derivational Morphology”, which featured 37 presentations on various topics related to word formation, morphemics, grammatical systems, and terminology in Latvian, Lithuanian, Estonian, Czech, and other languages, project researchers from the LU MII and RTA also took part."
+      },
+      {
+        "type": "paragraph",
+        "text": "They presented the paper “A Formal Model of Morphological Analysis and Synthesis for the Latgalian Language”, authored by Lauma Pretkalniņa, Nicole Nau, Kristīne Pokratniece, and Ilze Ziņģe."
+      },
+      {
+        "type": "paragraph",
+        "text": "17.03.2025\nNew episode of the podcast “Digital Humanities”: Episode 9 – “Linguistics in the Digital Age”"
+      },
+      {
+        "type": "image",
+        "alt": "DH_e9-2.jpg",
+        "src": "/assets/project-details/en/dheli/08.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“Linguistics in the Digital Age”",
+            "url": "https://www.youtube.com/watch?v=bHvM8YNXFQw"
+          }
+        ],
+        "text": "The ninth episode of the podcast “Digital Humanities”, titled “Linguistics in the Digital Age”, has been released. In this episode, Haralds Matulis speaks with Dr. philol. Sanda Rapa, Director of the Institute of the Latvian Language at the University of Latvia."
+      },
+      {
+        "type": "paragraph",
+        "text": "The conversation explores the work of the Institute of the Latvian Language (LaVI) and the role digital technologies play in linguistics and the development of the Latvian language. Questions discussed include: Will language technologies replace linguists? How are new words created in Latvian, and who decides which ones are included in dictionaries? How can the public participate in digital crowdsourcing projects? The episode also touches upon what cannot yet be researched digitally and speculates on when all ancient Latvian texts might finally be studied."
+      },
+      {
+        "type": "paragraph",
+        "text": "03.–07.03.2025.\nProject Researchers Participate in DHNB2025"
+      },
+      {
+        "type": "image",
+        "alt": "DHNB2025_b2nner_test7__1_.jpg",
+        "src": "/assets/project-details/en/dheli/09.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Digital Humanities in the Nordic and Baltic Countries",
+            "url": "https://dhnb.eu/conferences/dhnb2025/"
+          }
+        ],
+        "text": "From 3 to 7 March, the annual conference Digital Humanities in the Nordic and Baltic Countries (DHNB2025) took place in Tartu, where the project’s researchers also participated with five presentations."
+      },
+      {
+        "type": "paragraph",
+        "text": "The DHNB conference is the largest digital humanities event in the region, bringing together researchers, students, and professionals interested in applying digital methods in the humanities, social sciences, and arts, as well as representatives of the GLAM sector (galleries, libraries, archives, and museums), whose daily work involves the development and maintenance of digital tools and resources. This year’s conference theme was “Digital Dreams and Practices.”"
+      },
+      {
+        "type": "paragraph",
+        "text": "19.02.2025."
+      },
+      {
+        "type": "paragraph",
+        "text": "An international scientific conference dedicated to the 152nd anniversary of Jānis Endzelīns took place"
+      },
+      {
+        "type": "image",
+        "alt": "endzelins-2.jpg",
+        "src": "/assets/project-details/en/dheli/10.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“From the First Book to Digital Texts: Language Development over 500 Years”",
+            "url": "https://lavi.lu.lv/wp-content/uploads/2025/02/JE_konferences_tezes_2025.pdf"
+          }
+        ],
+        "text": "LU LaVI organized the international scientific conference dedicated to the 152nd anniversary of academician Jānis Endzelīns, “From the First Book to Digital Texts: Language Development over 500 Years”, which was held on 20–21 February. The conference took place in two parallel sections (a total of 10 sessions)."
+      },
+      {
+        "type": "paragraph",
+        "text": "The conference featured 50 presentations delivered by 69 scholars from five countries (Latvia, Lithuania, Estonia, Poland, and Sweden)."
+      },
+      {
+        "type": "paragraph",
+        "text": "06.01.2025.\nEpisode 8 of the Digital Humanities podcast is now available"
+      },
+      {
+        "type": "image",
+        "alt": "DH_e8-2.jpg",
+        "src": "/assets/project-details/en/dheli/11.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Language Technologies and DH\"",
+            "url": "https://www.youtube.com/watch?v=9SdsVKlm_v0"
+          }
+        ],
+        "text": "Episode 8 of the \"Digital Humanities\" podcast \"Language Technologies and DH\" is out, in which Haralds Matulis talks to Dr. sc. comp. Ingunu Skadiņš."
+      },
+      {
+        "type": "paragraph",
+        "text": "In this series we look at the history of language technology in Latvia and what was the first digital resource in Latvian. How did the Artificial Intelligence Laboratory (AiLab) at the LU MII start? What are the differences between working in a research institution and working in industry? How can students in the humanities get into the language technology industry? As well as the ever-present question of whether you need to know how to code to work in the industry, and whether chatGPT has changed the way people code and learn to code. In the episode, we also answer a question about the development of large language models in Latvian, useful study courses within the Language Technology Initiative (LTI) project and language resources in the CLARIN repository of the research infrastructure."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.10.2024.\nEpisode 7 of the Digital Humanities podcast is now available"
+      },
+      {
+        "type": "image",
+        "alt": "DH_7__1_-2.jpg",
+        "src": "/assets/project-details/en/dheli/12.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Episode 7",
+            "url": "https://www.youtube.com/watch?v=dW-kSr-KGmw "
+          }
+        ],
+        "text": "Episode 7 of Digital Humanities, \"DH from a policy maker's perspective\", is out, in which Haralds Matulis talks to Edvards Francis Kuks, Head of Smart Specialisation Unit (RIS3) at the Ministry of Education and Science of Latvia."
+      },
+      {
+        "type": "paragraph",
+        "text": "The recording seeks answers to questions ranging from when and how should researchers contact the Ministry of Education and Science about issues of interest to them? How are National Research Programmes developed? What is RIS3 and is the distinction between humanities and sciences still valid? What is the DH link with social sciences and language technologies? What are high digital skills, what are micro-skills, and Edward Cook's recommendations for young researchers."
+      },
+      {
+        "type": "paragraph",
+        "text": "22.–26.07.2024.\n6th Baltic Summer School of Digital Humanities"
+      },
+      {
+        "type": "image",
+        "alt": "JK__1020-1.JPG",
+        "src": "/assets/project-details/en/dheli/13.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "BSSDH_WEB_y6__1_.jpg",
+        "src": "/assets/project-details/en/dheli/14.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "YouTube channel",
+            "url": "https://www.youtube.com/watch?v=9OtkIcwuaq8&list=PLfpAVBirI9BjW-Varufwe8TSXvXT9mdko&index=31"
+          }
+        ],
+        "text": "The sixth Baltic Digital Humanities Summer School was successfully held, attracting over 80 participants from 18 countries. The focus for this year's BSSDH was on large language models and minority languages. The educational program featured contributions from both international instructors and Latvian scholars and academics. The majority of participants attended in person, while others were able to join remotely. Recordings of lectures and workshops are available on the digitalhumanities.lv YouTube channel."
+      },
+      {
+        "type": "paragraph",
+        "text": "11.07.2024.\nThe latest episode of the Digital Research Series \"Digitisation of Latvian Old Typefaces\" is now available"
+      },
+      {
+        "type": "image",
+        "alt": "digpet-2.jpg",
+        "src": "/assets/project-details/en/dheli/15.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "The latest episode of the Digital Research Series \"Digitisation of Latvian Old Typefaces\" is now available, which explores the history and digitisation of the Latvian old typeface - the Gothic script or fraktur script."
+      },
+      {
+        "type": "paragraph",
+        "text": "Old typeface is nowadays perceived as something ancient and decorative, and many people do not even know how to read it anymore. To make texts printed in old typeface readable for modern readers, they can be digitised and automatically converted into modern writing. However, this process is not easy and is linked to the history of the Latvian typeface, which has been one of exploration and experimentation."
+      },
+      {
+        "type": "paragraph",
+        "text": "The content of the series is created by Pauls Daija, Head of Research at the LNB, and Anda Baklāne and Valdis Saulespurēns, digital technology specialists and researchers."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "https://www.youtube.com/watch?v=ny2RPKbOQjA"
+          }
+        ],
+        "text": "The series is available here."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Livonica 3 + Minor Finnic Languages 2 = 5\"",
+            "url": "https://www.livonian.lv/en/implemented-projects/livonica-3-minor-finnic-languages-2-5/"
+          }
+        ],
+        "text": "26.06.-28.06.2024.\nConference \"Livonica 3 + Minor Finnic Languages 2 = 5\"\nThe international conference \"Livonica 3 + Minor Finnic Languages 2 = 5\" was held in Riga. The conference was dedicated to research on the Livonians, their language, culture and history. The project was represented at the conference by Valts Ernštreits, researcher at LU LI, who presented a paper \" Using AI to expand limited linguistic data\"."
+      },
+      {
+        "type": "image",
+        "alt": "lib-1.jpg",
+        "src": "/assets/project-details/en/dheli/16.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "20.06.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Workshop \"Opening the Trilogy: Folklore Taxonomies & Annotated Texts for Reproducible Research\""
+      },
+      {
+        "type": "image",
+        "alt": "4u4BbS8-1.jpg",
+        "src": "/assets/project-details/en/dheli/17.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://en.lfk.lv/isfnr2024",
+            "url": "https://en.lfk.lv/isfnr2024"
+          }
+        ],
+        "text": "On June 20, within the framework of the Congress of the International Society for Research on Folklore Narratives (https://en.lfk.lv/isfnr2024), a digitalhumanities.lv workshop took place at the House of Nature of the Academic Centre of the University of Latvia, in collaboration with CLARIN-LV and DARIAH-EU."
+      },
+      {
+        "type": "paragraph",
+        "text": "It was moderated by independent researcher Joshua Hagedorn (USA). The hands-on workshop was particularly useful for folklore researchers and was focused on working with text corpora."
+      },
+      {
+        "type": "paragraph",
+        "text": "18.06.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Episode 6 of the Digital Humanities podcast is now available"
+      },
+      {
+        "type": "image",
+        "alt": "Ekranuznemums_2024-06-19_112317-2.jpg",
+        "src": "/assets/project-details/en/dheli/18.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Endangered Communities: the Livonian and DH\"",
+            "url": "https://youtu.be/WSv3riyhrcY"
+          }
+        ],
+        "text": "Episode 6 of the \"Digital Humanities\" podcast \"Endangered Communities: the Livonian and DH\" is published. Haralds Matulis speaks with Valts Ernštreits, Director of the LU LI."
+      },
+      {
+        "type": "paragraph",
+        "text": "Valts Ernštreits talks to Haralds Matulis about how the creation of digital resources helps to preserve and promote the Livonian language and culture. In working with low-resource languages, digital resources facilitate documentation, research and standardisation, speeding up access to data and research results. This approach enables more efficient use of resources, accessibility and the creation of a language environment with the possibility to communicate in Livonian, which is particularly important for the dispersed Livonian community and researchers. Future plans and challenges were also outlined during the discussion - speech synthesis, usability and interface design improvements of the digital resources."
+      },
+      {
+        "type": "paragraph",
+        "text": "13.06.-16.06.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "AABS conference"
+      },
+      {
+        "type": "image",
+        "alt": "aabs-2024-1.jpg",
+        "src": "/assets/project-details/en/dheli/19.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "The Association for the Advancement of Baltic Studies (AABS) Conference",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs24/"
+          }
+        ],
+        "text": "The Association for the Advancement of Baltic Studies (AABS) Conference, hosted by Yale and New Haven Universities, took place on 13-16 June 2024, for the 29th time. The event brought together scholars focusing on the Baltic Sea region. The conference brought together participants from various fields in the humanities and social sciences, as well as education, technology, international security and welfare. The project was represented at the conference by Sanita Reinsone, Sanda Laime, Rita Grīnvaldes' paper \"A Century of Networks: Archives of Latvian Folklore\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.05.-31.05.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "DHNB2024"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/20.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "8th Nordic-Baltic Digital Humanities Conference (#DHNB2024)",
+            "url": "https://www.conftool.org/dhnb2024/sessions.php"
+          }
+        ],
+        "text": "The 8th Nordic-Baltic Digital Humanities Conference (#DHNB2024) took place in Reykjavik, Iceland, from 27 to 31 May. The project was represented by the presentation \"Representativity, Biases and Choices in Digital Corpora Curation: the Latvian Diary Corpus\" by the young researchers from LU LFMI Haralds Matulis, Ilze Ļaksa-Timinska and Elvīra Žvarte, as well as presentations by LNB representatives Anda Baklāne, Valdis Saulespurēns \"Baltic Summer School of Digital Humanities: Towards Collaborative Learning\", \"From Experimentation to Experience: Lessons Learned from the Intersections between Digital Humanities and Cultural Heritage\" and \"LatSenRom (1879-1940): the creation and iterations of the corpus of Latvian early novels\""
+      },
+      {
+        "type": "paragraph",
+        "text": "24.05.-25.05.2024.\nNicole Nau participated in the conference \"Contested Languages in the Old World\""
+      },
+      {
+        "type": "image",
+        "alt": "images-1.jpg",
+        "src": "/assets/project-details/en/dheli/21.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "The conference \"Contested Languages in the Old World\" took place in Warsaw (Poland), where RTA researcher Nicole Nau represented the project with her paper \"Abstand and Ausbau in Latgalian language planning: theory and practice\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "22.05.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Workshop on modelling and visualizing historical data"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/22.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Tracing Nazi-Fascist violence to reinterpret World War II history. Deportation and war massacres in Italy between 1943 and 1945 from the archive to digital\"",
+            "url": "https://www.youtube.com/watch?v=RJuKVIN8mBY"
+          }
+        ],
+        "text": "digitalhumanities.lv workshop, organised in collaboration with CLARIN-LV and DARIAH-EU, took place on May 22, 2024 focusing on intersection of DH and historical research. The theme \"Tracing Nazi-Fascist violence to reinterpret World War II history. Deportation and war massacres in Italy between 1943 and 1945 from the archive to digital\" was presented by Associate Professor Giovanni Pietro Vitali. The aim of this workshop was to analyse the work of the historian in the face of the sources and the possibilities offered by digital tools. Using data visualisation techniques, a five-year work with archival sources on the violence committed against civilians in Italy between 1943 and 1945 was presented."
+      },
+      {
+        "type": "paragraph",
+        "text": "10.05-11.05.2024.\nConference \"Multilingualism in Latgale. Past - Present - Prospects for the Future\""
+      },
+      {
+        "type": "image",
+        "alt": "multi-1.png",
+        "src": "/assets/project-details/en/dheli/23.png"
+      },
+      {
+        "type": "paragraph",
+        "text": "The international conference \"Multilingualism in Latgale. Past - Present - Prospects for the Future\", which took place in Rēzekne and Varakļāni, the project was represented by Angelika Juško-Štekele, Antra Kļavinska, Sandis Laime paper \"Changing language codes in Latgalian texts in the LFC digital archive garamantas.lv\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "https://culturalcontinuity.al.uw.edu.pl/wp-content/uploads/2024/05/program3.pdf"
+          }
+        ],
+        "text": "Programme available here."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.04.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Workshop on research data, data repositories and preparing data for publication"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/24.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Research Data, Data Repositories and Preparing Data for Publication\"",
+            "url": "https://www.youtube.com/watch?v=FoMRD00LF5U&t"
+          }
+        ],
+        "text": "On March 27, the workshop \"Research Data, Data Repositories and Preparing Data for Publication\" of LU LFMI researcher Dr.sc.soc. Jānis Daugavietis took place in the digitalhumanities.lv workshop series implemented in collaboration with CLARIN-LV and DARIAH-EU. The workshop aimed to give researchers and students a deep overview of research data policy and practice."
+      },
+      {
+        "type": "paragraph",
+        "text": "25.04.-26.04.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "The first Baltic DH Forum takes place"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/25.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Baltic Digital Humanities Forum",
+            "url": "https://www.digitalhumanities.lv/baltic-dh-forum-2024"
+          }
+        ],
+        "text": "The Baltic Digital Humanities Forum, initiated and organised by the project, took place at the new Academic Centre of the University of Latvia. This was a major event in the digital humanities (DH), which continues to develop rapidly in the Baltic research area. The first day of the Baltic DH Forum featured presentations by prominent Baltic representatives of digital humanities, ministries and European research infrastructures in the humanities – CLARIN ERIC and DARIAH-EU. On the second day, 45 research groups from the three Baltic States and several other countries presented their work on DH projects, showcased the digital resources and tools they have developed, and presented a range of educational initiatives, from online learning platforms to summer schools and higher education modules."
+      },
+      {
+        "type": "paragraph",
+        "text": "The DHELI project was represented by 13 presentations."
+      },
+      {
+        "type": "paragraph",
+        "text": "12.04.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Episode 5 of the Digital Humanities podcast is now available"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/26.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Digital Humanities Studies at RTU",
+            "url": "https://www.youtube.com/watch?v=0eK4JEjKUac"
+          },
+          {
+            "text": "Digital Humanities in Latvia YouTube channel",
+            "url": "https://www.youtube.com/@digitalhumanitieslv"
+          },
+          {
+            "text": "Spotify channel \"Klausītava\"",
+            "url": "https://open.spotify.com/episode/24hCJDKgG3zoOCw6cGfW69"
+          },
+          {
+            "text": "Soundcloud",
+            "url": "https://soundcloud.com/nacionala-biblioteka/dh-raidieraksts-nr-5-digitalo-humanitaro-zinatnu-studijas-rtu?in=nacionala-biblioteka/sets/digital-humanities"
+          }
+        ],
+        "text": "Episode 5 of the \"Digital Humanities\" podcast \"Digital Humanities Studies at RTU\" has been published, in which Haralds Matulis talks to Marina Platonova, Director of the Master's Degree Programme in Digital Humanities at RTU. Watch the recording on the Digital Humanities in Latvia YouTube channel and listen on the National Library of Latvia Spotify channel \"Klausītava\" and Soundcloud."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Digital Humanities education at Riga Technical University",
+            "url": "https://www.rtu.lv/lv/studijas/visas-studiju-programmas/atvert/HMD?department=33000&type=A"
+          }
+        ],
+        "text": "The fifth episode of the \"Digital Humanities\" programme is dedicated to Digital Humanities education at Riga Technical University."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dr. philol. prof. Marina Platonova in conversation with Haralds Matulis describes the main directions of the Master's degree programme, looks back to the beginning of the programme and justifies its increasingly important place alongside other study programmes available in Latvia."
+      },
+      {
+        "type": "paragraph",
+        "text": "08.03.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sanita Reinsone attended a seminar in Romania"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/27.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Challenges in Open Science & Education\"",
+            "url": "https://elearning.upt.ro/en/event/open-education-week-workshop-2024/"
+          }
+        ],
+        "text": "On 8 March 2024, the seminar \"Challenges in Open Science & Education\" took place in Timisoara (Romania), where Sanita Reinsone, Senior Researcher at LU LFMI, presented her paper \"Experiences from the Digital Humanities in Open science projects\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "04.03.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "The project \"Bolsu Tolka\" receives the Latgalian Culture Award \"Boņuks\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/28.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "text": "On March 2, the Embassy of Latgale \"Gors\" hosted the award ceremony of the Latgalian Culture Award \"Boņuks 2023\", which honoured the 10 most outstanding and significant events and personalities of the past year in Latgalian culture, including the project \"Bolsu tolka\", The authors of the project are RTA, but the LU MII, LU LFMI, the Latvian Open Technology Association and the Latgalian cultural movement \"Volūda\" are also involved in its development and promotion."
+      },
+      {
+        "type": "paragraph",
+        "text": "19.02.-20.02.2024.\nConference \"Collections as Data: collaborating across data spaces for cultural heritage and open science\""
+      },
+      {
+        "type": "image",
+        "alt": "Collections-as-Data-Feb2023-1240x400__1_-1.jpg",
+        "src": "/assets/project-details/en/dheli/29.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Collections as Data: collaborating across data spaces for cultural heritage and open science\"",
+            "url": "https://pro.europeana.eu/event/collections-as-data-collaborating-across-data-spaces-for-cultural-heritage-and-open-science"
+          }
+        ],
+        "text": "The conference \"Collections as Data: collaborating across data spaces for cultural heritage and open science\", organised by the Royal Library of Belgium and the Europeana Foundation, offered a unique opportunity for European national libraries to explore and discuss their role in a common European data space for cultural heritage, European Open Science clouds and more. The project was represented by Anda Baklāne, LNB researcher, who presented \"LatSenRom (1879-1940): Latvian Early Novels\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "01.02.2024.\nEpisode No.4 of the Digital Humanities podcast"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/30.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Balsu talka",
+            "url": "https://balsutalka.lv"
+          }
+        ],
+        "text": "Episode 4 of the \"Digital Humanities\" podcast \"Citizen Science and DH\", in which Haralds Matulis talks to Sanita Reinsone, senior researcher at LU LFMI and head of the institute's digital humanities research group.\nThe fourth episode of \"Digital Humanities\" is dedicated to citizen science – both its general definition and its characteristics in the Latvian context. The host Haralds Matulis interviews digital humanities researcher Sanita Reinsone about the current citizen science campaign \"Balsu talka\", together revealing the profiles of collaborators and researchers, as well as the importance of the quality of data collected or interpreted in citizen science. in this episode Sanita and Haralds also touch upon the relationship between digital humanities, open science and citizen science, as well as highlight several other research-initiated citizen science campaigns, where everyone is invited to get involved and find their favourite activity."
+      },
+      {
+        "type": "paragraph",
+        "text": "31.01.2024.\nParticipation in the session \"Grammar and Electronic Language Resources\""
+      },
+      {
+        "type": "paragraph",
+        "text": "In the 82nd International Conference of the University of Latvia \"Grammar and Electronic Resources of Language\" the project was represented by a presentation \"Digital Methods for Detecting Language Changes (example of Livonian)\" by Milda Kurpniece, researcher at the LU LI."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "https://www.hzf.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.hzf.lu.lv/zinas/zinas2024/LU_82_konfer_Gram_val_elektr_resursi_progr_2024.pdf"
+          }
+        ],
+        "text": "Programme here."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://ej.uz/Intro-DH-2024",
+            "url": "https://ej.uz/Intro-DH-2024"
+          }
+        ],
+        "text": "31.01.2024.\nApply for a study course \"Introduction to Digital Humanities\"\nRiga Technical University international master's degree programme \"Digital Humanities\" offers the opportunity to participate in the course \"Introduction to Digital Humanities\", which will be taught in the spring semester 2024 by lecturers Ahmad Kamal and Patrick Gavin from Linnaeus University (Linnéuniversitetet) in Sweden. This course has been running for several years and the feedback from students has been excellent!\nThis semester we are offering 10 places for students from other universities or anyone interested. It is also possible to get credit points – the course is 4 CP or 6 ECTS.\nApplication deadline 14 February 2024 at 12:00\nOnline lectures will start on 16 February 2024, in English, for a total of 16 weeks, every Friday from 16.30 to 19.50\nIf you are interested, please apply by filling in this form: https://ej.uz/Intro-DH-2024"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/31.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "25.01.2024.\nILFA UA senior researcher Sanita Reinsone participates as keynote speaker at humanities conference organised by Daugavpils University"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/32.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://lasijumi.du.lv/en",
+            "url": "https://lasijumi.du.lv/en"
+          }
+        ],
+        "text": "On 25-26 January 2024 Daugavpils University gathered Latvian and foreign researchers in the humanities for an international conference, where as the keynote speaker with lecture \"Digital Humanities in Latvia: Recent Developments, Trends, Perspectives\" participated Sanita Reinsone, senior researcher at LU LFMI. More about the event: https://lasijumi.du.lv/en"
+      },
+      {
+        "type": "paragraph",
+        "text": "12.01.2024.\nAnta Trumpa and Renāte Siliņa-Piņķe, researchers of the Latvian Language Institute, participate in the seminar \"Latvian Articles and Writings in the Baltics in the 16th-19th Centuries – Research Topics and Problems\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/33.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://www.hzf.lu.lv/par-mums/lu-mediji/zinas/zina/t/82301/",
+            "url": "https://www.hzf.lu.lv/par-mums/lu-mediji/zinas/zina/t/82301/"
+          }
+        ],
+        "text": "On 12 January 2024, the fourteenth international seminar \"Latvian Writings and Writings in the Baltics in the 16th-19th Centuries – Research Topics and Problems\" was held, which was devoted to the research of writings of the earlier centuries from various aspects. Anta Trumpa and Renāte Siliņa-Piņķe, researchers at LU LaVI, also took part in the event with their presentation \"New search possibilities in the SENIE corpus: a presentation\".\nThis year, as last year, the seminar was organised by the Faculty of Humanities of the University of Latvia in cooperation with the LU LaVi and the LNB. Linguists and literary scholars from universities and research institutions in Latvia, Lithuania and Sweden took part in the interdisciplinary seminar. The presentations focused on newly discovered and lesser-known early Latvian manuscripts, the contribution of G. Mancelis and several other personalities to the development of Latvian language and literature, as well as on some issues of the history of the Latvian lexicon. Several papers were also devoted to Latin and Greek texts of the 16th-18th centuries, as well as to the reception of Middle High German texts. Researchers also presented the corpus of ancient Latvian and Lithuanian texts and innovations in their use. More about the event: https://www.hzf.lu.lv/par-mums/lu-mediji/zinas/zina/t/82301/"
+      },
+      {
+        "type": "paragraph",
+        "text": "19.12.2023.\nBaltic DH Forum Calls for Participation"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/34.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Digital humanities researchers, practitioners and developers are invited to participate in the Baltic DH Forum scheduled for April 25–26, 2024 in Riga!"
+      },
+      {
+        "type": "paragraph",
+        "text": "🗓️ When? – April 25–26, 2024"
+      },
+      {
+        "type": "paragraph",
+        "text": "📍 Where? – In Riga"
+      },
+      {
+        "type": "paragraph",
+        "text": "🆓 Participation Fee? – Absolutely None"
+      },
+      {
+        "type": "paragraph",
+        "text": "⌛ Deadline? – January 25, 2024"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "http://www.digitalhumanities.lv/baltic-dh-forum-2024",
+            "url": "https://www.digitalhumanities.lv/baltic-dh-forum-2024"
+          }
+        ],
+        "text": "🌐 http://www.digitalhumanities.lv/baltic-dh-forum-2024"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0zYSJbl6bQVj7ybi4GnTHfk_2NUhVgFHj-6upj7UTNRZt-w/viewform?usp=send_form"
+          },
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection#1c78745c7069707a717532706a"
+          }
+        ],
+        "text": "Digital humanities have become a solid part of the research landscapes in the Baltic countries. Over the recent decades, this transformation has been evident through the vibrant and enthusiastic DH communities, the emergence of new research groups and centers, and the increasing presence of digital humanities courses and programs in higher education. This marks the right time for the digital humanities communities of the three Baltic States to come together, to look at how and in what directions DH has developed in our countries, to reflect on what is relevant today and to project what lies ahead in the near future.\nThe Baltic DH Forum spans two days, with the first day hosting sessions by speakers from Baltic DH communities and European infrastructures. The second day focuses on networking, presenting DH projects, digital tools, and educational initiatives, complemented by workshops on collaborative projects and fundraising strategies.\nApply now for participation in the Baltic DH Forum's \"Demonstration and Networking Session\" on the second day here by submitting a 200–250-word abstract in one of 3 categories – DH resource or tool, a Research Project, or an Educational initiative. Submissions across diverse areas related to digital humanities are encouraged!\nContact information: [email protected]"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://www.symp.gwi.uni-muenchen.de/",
+            "url": "https://www.symp.gwi.uni-muenchen.de/"
+          }
+        ],
+        "text": "07.12.2023.\nResearchers Valts Ernštreits and Milda Kurpniece from UL Livonian Institute participates in a small languages' symposium in Munich\nThe 29th LIPP Symposium \"Small Languages on the Big Stage\" took place in Munich from 7 to 10 December 2023, where the \"DHELI\" project was also represented by researchers from the LU LI, Valts Ernštreits and Milda Kurpniece, with their paper \"A balanced vocabulary without a balanced corpus: the Livonian case\". More about the event: https://www.symp.gwi.uni-muenchen.de/"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/35.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "06.12.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Third digitalhumanities.lv seminar"
+      },
+      {
+        "type": "image",
+        "alt": "dariah-campus-digitalhumanitiesLV-2-1.jpg",
+        "src": "/assets/project-details/en/dheli/36.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "ClarinLV",
+            "url": "https://www.clarin.lv/lv/"
+          },
+          {
+            "text": "DARIAH EU",
+            "url": "https://www.dariah.eu/"
+          }
+        ],
+        "text": "On 13 December at 12.00 the third digitalhumanities.lv seminar \"DARIAH Campus: What's in it for You!\" by dr. Vicky Garnett was be held on the Zoom platform. The seminar is organised in cooperation with ClarinLV and DARIAH EU."
+      },
+      {
+        "type": "paragraph",
+        "text": "The event was moderated by Haralds Matulis, Digital Humanities Researcher at ILFA."
+      },
+      {
+        "type": "paragraph",
+        "text": "In this presentation, Vicky Garnett, DARIAH-EU's Training and Education Officer, discussed the broad landscape of online learning and training provision for Digital Humanities. She focused specifically on DARIAH Campus, and how this meets the needs of various user-types across the European Digital Arts and Humanities community."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Stuart Dunn's online seminar on methodological pluralism",
+            "url": "https://www.google.com/search?client=safari&rls=en&q=Stuart+Dunn%27s+online+seminar+on+methodological+pluralism&ie=UTF-8&oe=UTF-8"
+          }
+        ],
+        "text": "27.11.2023.\nStuart Dunn's online seminar on methodological pluralism"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/37.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Riga Technical University announces series of online seminars organized by RTU Faculty of E-Learning Technologies and Humanities in collaboration with King’s College London."
+      },
+      {
+        "type": "paragraph",
+        "text": "Seminars will be hosted by Stuart Dunn, Professor of Spatial Humanities, Department of Digital Humanities, King’s College London."
+      },
+      {
+        "type": "paragraph",
+        "text": "The first seminar took place on 27 November at 14:30 and was dedicated to methodological pluralism: study design and implementation from the social sciences to DH."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "old blog post",
+            "url": "https://stuartdunn.blog/2016/09/21/quantitative-qualitative-digital-research-methods-and-dh/"
+          },
+          {
+            "text": "Routledge International Handbook of Research Methods in Digital Humanities (2020",
+            "url": "https://www.routledge.com/Routledge-International-Handbook-of-Research-Methods-in-Digital-Humanities/Schuster-Dunn/p/book/9781138363021"
+          }
+        ],
+        "text": "How do you design a research project in the Digital Humanities (DH)? This is a far more diffuse and abstract question than one might encounter in more “conventional” branches of the humanities, and certainly more so than would come across in the social sciences, where study design practice is, more or less, a discipline in its own right. In this seminar participants looked at some of these practices, and considered how they can (and can’t) translate to the domain of DH. How can we use the lessons of other domains to bring nuance and greater rationalization to the distinction between qualitative and quantitative data (or indeed knowledge)? Professor used as his starting point an old blog post that he wrote addressing this question, and went further to illustrate some possible answers from the more recent Routledge International Handbook of Research Methods in Digital Humanities (2020, co-editor – prof. Dunn)."
+      },
+      {
+        "type": "paragraph",
+        "text": "23.11.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Researchers Sanita Martena and Nicole Nau participate at the conference \"The Word: Aspects of Research\" organised by the Liepaja University"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/38.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://vards.liepu.lv/",
+            "url": "https://vards.liepu.lv/"
+          }
+        ],
+        "text": "On 23 and 24 November 2023, the 28th international scientific conference \"The Word: Aspects of Research\" (Vārds un tā pētīšanas aspekti) was held at the Liepaja University, with the participation of two \"DHELI\" project researchers – professor Sanita Martena from the RTA with the paper \"Linguistic Landscape in Linguistics and Language Education: household names of Vērēmi parish\" and linguist Nicole Nau with the paper \"Language diversity as a challenge in lexicography: the Latgalian thesaurus\". More information about the event: https://vards.liepu.lv/"
+      },
+      {
+        "type": "paragraph",
+        "text": "21.11.2023.\nEpisode No.3 of the Digital Humanities podcast"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/39.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Digital Humanities in Latvia\"",
+            "url": "https://www.youtube.com/watch?v=8ajEssYdL-g"
+          }
+        ],
+        "text": "The third episode of the \"Digital Humanities\" podcast \"Latgalian language and the digital environment\" is out, in which Haralds Matulis talks to Sanita Martena, professor of Applied Linguistics from RTA. The recording is available on the YouTube channel \"Digital Humanities in Latvia\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "09.10.-10.10.2023"
+      },
+      {
+        "type": "paragraph",
+        "text": "CERN Baltic Conference"
+      },
+      {
+        "type": "image",
+        "alt": "Ekranuznemums_2024-07-11_143305.jpg",
+        "src": "/assets/project-details/en/dheli/40.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CERN Baltic Conference (CBC)",
+            "url": "https://indico.cern.ch/event/1288731/timetable/#20231009"
+          }
+        ],
+        "text": "The CERN Baltic Conference (CBC) is an annual event hosted by one of the higher education or research institutions from the CERN Baltic Group (CBG), with the aim of connecting and growing the scientific community in the Baltic states, working on CERN-related research topics."
+      },
+      {
+        "type": "paragraph",
+        "text": "The project was represented by Valts Ernštreits, researcher at LU LI, with his presentation \"Building the Future Diversity: the University of Latvia Livonian Institute\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "05.10.-06.10.2023"
+      },
+      {
+        "type": "paragraph",
+        "text": "Conference \"Finnic Contacts\""
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Finnic Contacts\"",
+            "url": "https://www.agl.ut.ee/uudis/rahvusvaheline-konverents-laanemere-kontaktid/"
+          }
+        ],
+        "text": "The international conference \"Finnic Contacts\" took place in Tartu, bringing together representatives from various sectors from Estonia and abroad. Milda Kurpniece from the LU LI participated in the conference with her presentation \"Livonian jussive in an areal context\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "workshop and conference",
+            "url": "https://digital-bio-2023.acdh.oeaw.ac.at/index.html"
+          }
+        ],
+        "text": "26–27.09.2023\n#DigitalBio2023: Life Narrative and the Digital\nAt the end of September, senior researcher Sanita Reinsone, along with researcher Ilze Ļaksa-Timinska and research assistant Haralds Matulis from LU LFMI, participated in a workshop and conference organized by the Austrian Center for Digital Humanities and Cultural Heritage. The event was dedicated to life narratives in the context of technology, and they presented a prelude titled \"Navigating the Methodological Complexities: Building a Diary Text Corpus\" and shared their experience in creating the ALF Autobiography Collection."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/41.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "19–22.09.2023\nLU LFMI senior researchers Sanita Reinsone and Rita Grīnvalde, and the lead developer Uldis Ķirsis, participated in an experience exchange seminar organized by the Ethnological Research Center of the Norwegian Museum of Cultural History (Norsk Folkemuseum). The seminar focused on digital engagement tools, the formation of virtual volunteer communities, and collaboration with them."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/42.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "12.09.2023\nConference \"Recent Language Resources and Tools for Digital Humanities\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/43.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "12 September 2023 LU MII, in collaboration with digitalhumanities.lv and DHELI project organised the annual CLARIN-LV conference \"Recent Language Resources and Tools for Digital Humanities\", where Kaspars Bērziņš (VPC), Maciej Ogrodniczuk (CLARIN ERIC), Edward Gray (DARIAH EU), Inguna Skadiņa (LU MII), Anta Trumpa and Sanda Rapa (LU LaVI), Anda Baklāne (LNB), Antra Kļavinska (RTA), Sanita Reinsone and Sandis Laime (LU LFMI), Valts Ernštreits (LU Liv Institute), Baiba Saulīte and Ilze Auziņa (LU MII) shared their knowledge."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "https://www.clarin.lv/lv/clarin-latvija-seminari/99-konferencei-jaunakie-valodas-resursi-un-riki-digitalajam-humanitarajam-zinatnem"
+          }
+        ],
+        "text": "All conference materials are available here."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.08.2023.\nRegistration for the conference \"Recent Language Resources and Tools for Digital Humanities\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/44.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://ej.uz/CLARINLV-registracija",
+            "url": "https://ej.uz/CLARINLV-registracija"
+          },
+          {
+            "text": "https://clarin.lv/lv/jaunumi/98-regstracija-konferencei",
+            "url": "https://clarin.lv/lv/jaunumi/98-regstracija-konferencei"
+          }
+        ],
+        "text": "We invite you to participate in the conference \"Recent Language Resources and Tools for Digital Humanities\", which will take place on 12 September 2023, 13.00-17.00, at the LU MII, 29 Raiņa Boulevard. Conference registration: https://ej.uz/CLARINLV-registracija\nMore about the conference programme: https://clarin.lv/lv/jaunumi/98-regstracija-konferencei"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Digital Humanities in Latvia\"",
+            "url": "https://www.youtube.com/watch?v=8ajEssYdL-g"
+          }
+        ],
+        "text": "23.06.2023.\nEpisode No.2 of the Digital Humanities podcast\nThe second episode of the \"Digital Humanities\" podcast \"First steps for DH newbies\" is out, in which Haralds Matulis talks to Anda Baklane, Head of Digital Research Services at the LNB. The recording is available on the YouTube channel \"Digital Humanities in Latvia\"."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/45.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "20.06.2023.\nApplications for the Baltic Summer School of Digital Humanities open until 10 July"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/46.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "From 25 to 28 July, the DHELI project will host the Baltic Summer School of Digital Humanities (BSSDH2023) in Riga. We encourage applications from students and researchers who might be interested in the following topics:\n- Data visualisation with Tableau and Gephi;\n- Data mining from web humanities research with Scrapy and Beautiful Soup;\n- programming basics with Python for humanities researchers.\nFull summer school programme: http://www.digitalhumanities.lv/.../lectures-and-workshops/\nRegistration information (deadline for applications is 10 July, but we will close earlier if all places are filled): http://www.digitalhumanities.lv/bssdh/2023/about/"
+      },
+      {
+        "type": "paragraph",
+        "text": "23.05.2023.\nHelsinki Di­gital Hu­man­it­ies Hack­a­thon #DH­H23"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/47.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "hackathon",
+            "url": "https://www.helsinki.fi/en/digital-humanities/helsinki-digital-humanities-hackathon-2023-dhh23"
+          },
+          {
+            "text": "https://www.helsinki.fi/en/digital-humanities/dhh23-hackathon/dhh23-themes",
+            "url": "https://www.helsinki.fi/en/digital-humanities/dhh23-hackathon/dhh23-themes"
+          }
+        ],
+        "text": "From May 23 to June 3, a hackathon on digital humanities was held in Helsinki, which was attended by Haralds Matulis, the coordinator of the DHELI project.\nHaralds reports on his experience in Helsinki: \"Around 50 people from different countries participated in the hackathon, divided into four research groups. I participated in the 'Interactional Dynamics of Online Discussions' group. The research data came from an 'incel' forum. The aim of the study was to investigate how forum participants communicate, what makes for constructive and non-constructive discussions, what understandings there are of their own group and external groups, what language structures are used to achieve discussion goals. During the study, various methods of digital humanities were tested and applied to internet forum data. Participating in the hackathon gave me the opportunity to test several digital humanities methods in practice and to take part in data processing workflows carried out by research group members - using methods such as sentiment analysis, topic modeling, registry research, corpus linguistics, and working with large data sets.\"\nMore information about the hackathon: https://www.helsinki.fi/en/digital-humanities/dhh23-hackathon/dhh23-themes"
+      },
+      {
+        "type": "paragraph",
+        "text": "18.05.2023.\nEpisode No.1 of the Digital Humanities podcast"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/48.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Speech Corpora\"",
+            "url": "https://www.youtube.com/watch?v=9vAdw9o5vRE&t=335s"
+          },
+          {
+            "text": "YouTube channel \"Digital Humanities in Latvia\"",
+            "url": "https://www.youtube.com/watch?v=9vAdw9o5vRE"
+          },
+          {
+            "text": "\"Klausītava\"",
+            "url": "https://open.spotify.com/show/0NM33nUrAV4GVUAKP45pvl"
+          },
+          {
+            "text": "SoundCloud",
+            "url": "https://soundcloud.com/nacionala-biblioteka"
+          }
+        ],
+        "text": "The first episode of the Digital Humanities podcast \"Speech Corpora\" has been released, in which Haralds Matulis talks to Ilze Auziņa, a senior researcher at the LU MII. The recording is available on the YouTube channel \"Digital Humanities in Latvia\", the Spotify channel \"Klausītava\" and the LNB SoundCloud digital repository. The first programme is devoted to the study of speech corpora today, the history of text and speech corpora, the specifics of live language research and artificial intelligence training in Latvian. The host Haralds Matulis interviews Ilze Auziņa, a senior researcher at the LU MII, about speech recognition in Latvian, and how philologists and other humanities-trained researchers can enter the field of computational linguistics and language technologies. In the \"Digital Humanities\" podcast, we talk to interesting DH personalities about the latest DH research in Latvia. The podcast is jointly organised by the Institute of Literature, Folklore and Art of the University of Latvia and the National Library of Latvia."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.05.2023.\nWorkshop on the development and use of speech corpora on 18 May"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/49.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "On 18 May 2023 at 14.00, the second seminar in the digitalhumanities.lv seminar series will take place. The seminar will take place both in person - on the 5th floor of the Nationan Library of Latvia at the Archives of Latvian Folklore, and remotely - on the Zoom platform. The programme of the workshop \"Creating and using speech corpora\":\n\"The role of speech corpora in the development of language technologies\" (Ilze Auziņa, Institute of Mathematics and Informatics, University of Latvia);\n\"Development of a modern Latgalian speech corpus in the context of documenting less used languages\" (Antra Kļavinska, Rezekne Academy of Technologies);\n\"Speech data processing in ELAN\" (Ilze Auziņa, Guna Rābante-Buša, Institute of Mathematics and Informatics, University of Latvia).\nThe workshop series is organised in collaboration with the European research infrastructures for language technologies and digital humanities CLARIN-EU and DARIAH-ERIC."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.05.2023.\nParticipation in the international seminar \"Documentation for Education of Lesser Used Languages\"\nOn May 2, DHELI project participants Antra Kļavinska and Angelika Juško-Štekele participate in the international seminar \"Documentation for Education of Lesser Used Languages\" in Rēzekne, where they present a lecture \"Developing Corpus Literacy: A Perspective of Latgalian Language and Culture Studies\" on corpora of Latgalian texts."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/50.png"
+      },
+      {
+        "type": "paragraph",
+        "text": "18.04.2023.\nHumanities in the digital age: Securing innovation and empowering democracy"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/51.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://www.europarl.europa.eu/stoa/en/events/details/humanities-in-the-digital-age-securing-i/20230412WKS05201",
+            "url": "https://www.europarl.europa.eu/stoa/en/events/details/humanities-in-the-digital-age-securing-i/20230412WKS05201"
+          }
+        ],
+        "text": "On 26 April at 14.30, the European Parliament's working group on the Future of Science and Technology (STOA), in partnership with DARIAH-EU and CLARIN ERIC, is organising a seminar on \"Humanities in the Digital Age: Securing Innovation and Empowering Democracy\". From Latvia there will be two participants: Normunds Grūzītis, Senior Research Fellow at the LU MII and the panel \"Digital Humanities: Navigating New Frontiers in Education and Science\" will be moderated by Sanita Reinsone, Senior Research at the LU LFMI. The seminar will focus on digital humanities, their necessity and development. Programme of the event: https://www.europarl.europa.eu/stoa/en/events/details/humanities-in-the-digital-age-securing-i/20230412WKS05201"
+      },
+      {
+        "type": "paragraph",
+        "text": "12.04.2023.\nFirst seminar in the digitalhumanities.lv seminar series"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/52.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "On 12 April 2023, the first seminar in the digitalhumanities.lv seminar series took place in partnership with ClarinLV and DARIAH-EU. The seminars will feature presentations by both Latvian and international digital humanities researchers and practitioners, presenting their research, tools and resources developed and discussing methodological issues. The seminars will take place both in person - on the 5th floor of the National Library of Latvia at the Archives of Latvian Folklore, and remotely - on the Zoom platform. The project is developed in cooperation with the European research infrastructures CLARIN-EU and DARIAH-ERIC for language technologies and digital humanities."
+      },
+      {
+        "type": "paragraph",
+        "text": "04.04.2023.\nWorkshop on digital resources for European regional languages"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/53.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "On 4 April, the DHELI project working group of the RTA organised an international workshop in Rēzekne, with the aim to share experiences on the development of digital resources for regional and less spoken languages (including Latgalian). The seminar was partly in person and partly remotely attended by colleagues from Estonia, Netherlands and Finland. Participants presented the digital resources they had created, discussed challenges and opportunities."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.–06.2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Course \"Introduction to Digital Humanities\""
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection"
+          }
+        ],
+        "text": "For the third year, the RTU ETHZF Master's degree programme \"Digital Humanities\" offers the opportunity to participate in the course \"Introduction to Digital Humanities\" from February to June 2023, which will be taught in the spring semester by lecturers from Lineja University in Sweden. There are still several places available for potential students! There will also be an opportunity to gain credit points during the course. The lectures will be held in English over 16 weeks. The work will be intensive, but the knowledge gained will be worth it! To apply, send an e-mail to [email protected]; give a brief description of yourself (research, field of interest, study programme); indicate whether CP will be required."
+      },
+      {
+        "type": "paragraph",
+        "text": "08.02.29023"
+      },
+      {
+        "type": "paragraph",
+        "text": "Monthly \"DH Brunch\" seminar at the LU LFMI. The guest speaker for the event was Anda Baklāne, the Digital Research Development Project Manager at the LNB and a PhD candidate at the LU. During the seminar, the topic of discussion was the BSSDH 2023 Summer School and the latest digital advancements at the LNB."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.02.2023"
+      },
+      {
+        "type": "paragraph",
+        "text": "The first press release of the DHELI project published. Read it here."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/54.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "text": "19.01.2023"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kick-off meeting of the DHELI project"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/55.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Although the DHELI project has been ongoing for some time, the first meeting of the Coordination Group took place today. We discussed the recommendations provided by the evaluators of the project's application and developed strategies to implement them into the work plan. We also discussed the organization of the project's work and planned the next steps. Furthermore, the Coordination Group was delighted to have recently obtained an outstanding evaluation of the final report of the previous DH VPP project. This high appraisal serves as a source of encouragement and inspiration as we progress with the current project."
+      },
+      {
+        "type": "paragraph",
+        "text": "2022.12.15"
+      },
+      {
+        "type": "paragraph",
+        "text": "The DHELI project has officially begun, and it promises to be an exciting and fulfilling journey that will last for three years! 🎉"
+      },
+      {
+        "type": "section",
+        "text": "Information about the project"
+      },
+      {
+        "type": "paragraph",
+        "text": "The project “Towards Development of Open and FAIR Digital Humanities Ecosystem in Latvia” is implemented within the framework of the National Research Programme “Digital Humanities”"
+      },
+      {
+        "type": "list_item",
+        "text": "Project No: VPP-IZM-DH-2022/1-0002"
+      },
+      {
+        "type": "list_item",
+        "text": "Implementation period: 15.12.2022.– 14.12.2025."
+      },
+      {
+        "type": "list_item",
+        "text": "Project funding: EUR 1 217 700"
+      },
+      {
+        "type": "list_item",
+        "text": "Funded by: Latvian Council of Science of the Ministry of Education and Science"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Institute of Mathematics and Computer Science of the University of Latvia",
+            "url": "https://www.lumii.lv/"
+          },
+          {
+            "text": "Latvian Language Institute of the University of Latvia ",
+            "url": "http://www.lulavi.lv/"
+          },
+          {
+            "text": "Rēzekne Academy of Technologies",
+            "url": "https://www.ru.lv/"
+          }
+        ],
+        "text": "Project partners: Institute of Literature, Folklore and Art of the University of Latvia (LU LFMI), Institute of Mathematics and Computer Science of the University of Latvia (LU MII), University of Latvia (UL Livonian Institute (LU LI) and Latvian Language Institute of the University of Latvia (LU LaVi)) , Rēzekne Academy of Technologies (RTA), Riga Technical University (RTU), National Library of Latvia (LNB)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection#7f1b173f130a13191216511309"
+          }
+        ],
+        "text": "Contacts: [email protected]\nProject leader: Sanita Reinsone"
+      },
+      {
+        "type": "subheading",
+        "text": "Summary"
+      },
+      {
+        "type": "paragraph",
+        "text": "The aim of the project is to advance digital humanities scholarship in Latvia providing a balanced programme in order to (1) support the development of the existing digital resources and tools intended for humanities avoiding uneven development and enhancing their usage in research and education; (2) prevent fragmentation and unnecessary duplication of DH resources and tools by establishing partnerships and productive alliances between institutions that aggregate similar data; (3) ensure wider visibility, support Open Science and follow FAIR principles, as well as facilitate interoperability of digital resources for humanities and their inclusion in international research infrastructures; (4) promote DH research and education in Latvia, including promoting and strengthening of DH research community in Latvia, and (5) provide necessary guidance for developers of digital resources and tools for humanities, policymakers and decisionmakers, researchers, and other target groups on effective support of digital humanities, development and cooperation."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/56.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/57.png"
+      },
+      {
+        "type": "image",
+        "alt": "LUMII",
+        "src": "/assets/project-details/en/dheli/58.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "LU",
+        "src": "/assets/project-details/en/dheli/59.png"
+      },
+      {
+        "type": "image",
+        "alt": "LULAVI",
+        "src": "/assets/project-details/en/dheli/60.png"
+      },
+      {
+        "type": "image",
+        "alt": "RTA_logo-1.jpg",
+        "src": "/assets/project-details/en/dheli/61.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "LNB",
+        "src": "/assets/project-details/en/dheli/62.png"
+      },
+      {
+        "type": "image",
+        "alt": "RTU",
+        "src": "https://upload.wikimedia.org/wikipedia/lv/thumb/f/fd/RTU_logo_2017.svg/1232px-RTU_logo_2017.svg.png"
+      },
+      {
+        "type": "image",
+        "alt": "463617989_959920162844786_4397562006334612812_n-1.jpg",
+        "src": "/assets/project-details/en/dheli/63.jpg"
+      },
+      {
+        "type": "section",
+        "text": "Project institutions"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dheli/64.png"
+      }
+    ]
+  }
+}

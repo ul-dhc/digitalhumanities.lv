@@ -7,16 +7,17 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "predev": "node scripts/sync-google-sheets.mjs",
+    "predev": "node scripts/sync-google-sheets.mjs --cms-projects",
     "dev": "astro dev",
-    "sync:data": "node scripts/sync-google-sheets.mjs",
-    "prebuild": "node scripts/sync-google-sheets.mjs",
+    "sync:data": "node scripts/sync-google-sheets.mjs --cms-projects",
+    "prebuild": "node scripts/sync-google-sheets.mjs --cms-projects",
     "build": "astro build",
     "postbuild": "node scripts/generate-redirect-pages.mjs && node scripts/apply-base-path.mjs && node scripts/write-deployment-version.mjs",
     "preview": "astro preview"
   },
   "dependencies": {
     "@lucide/astro": "1.28.0",
-    "astro": "7.1.6"
+    "astro": "7.1.6",
+    "parse5": "7.3.0"
   }
 }

@@ -1,0 +1,2316 @@
+{
+  "lv": {
+    "year": "2019",
+    "edition": "2nd",
+    "dates": "23–26 July 2019",
+    "place": "Riga",
+    "theme": "Essentials of Coding and Encoding",
+    "image": "/assets/bssdh/2019.png",
+    "topics": [
+      "Python",
+      "Text encoding",
+      "Topic modelling",
+      "Palladio",
+      "Digital newspapers"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b>Baltic Summer School of Digital Humanities<br></b><i>Essentials of Coding and Encoding</i>",
+        "level": "h1",
+        "body": "\n            \n\n                    <b>When</b>: 23 July - 26 July 2019<b>Where</b>: Riga, Latvia<b>Language</b>: English<b>Duration</b>: 4 days<b>Credits</b>: 3 ECTS<b>Fee</b>: 60 EUR<p></p><hr><p></p>Welcome to the Second Baltic Summer School of Digital Humanities (BSSDH 2019)!This year’s programme offers must-have introductory courses for digital humanists and digital social scientists who wish to come to grips with programming and text encoding. The course is co-taught by an international team of researchers and practitioners of digital humanities and digital social sciences coming from Germany, Belgium, Bosnia and Herzegovina, Estonia, Lithuania, and Latvia. As always, this will be a great opportunity to meet colleagues and mentors from other countries and explore different perspectives!<br><p></p><p><b>The programme includes workshops and lectures in:</b><br></p><p></p><ul><li>programming with Python</li><li>text encoding and digital scholarly editions</li><li>topic modeling</li><li>metadata analysis and visualisation with Palladio</li><li>digitized newspapers in Europe</li><li>neural machine translation</li><li>eye-tracking in researching reading behavior</li><li>digital sociolinguistics.</li></ul><p></p><p><b>PARTICIPANTS</b><br></p><p>The Baltic Summer School of Digital Humanities is aimed at students and researchers of humanities and social sciences, library and archives professionals. There are no prerequisites for participation, as the course does not require any background in DH computing. The working language of the summer school is English.</p><p>After successful completion of the summer course, students will be awarded 3 ECTS by the University of Latvia.<br></p><p><b>REGISTRATION FEE</b><br></p><p>Registration fee for all participants is 60 EUR. It should be paid during the registration from May 1 to June 30. Registration fee includes access to all workshops, lectures, receptions, and refreshments according to the programme. Participants will need to cover their own travel, accommodation, and lunch expenses.</p><p><b>ORGANIZERS</b><br></p><p>BSSDH 2019 is organized by joint effort of the <a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\">&nbsp;National Library of Latvia</a>, <a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">&nbsp;Institute of Literature, Folklore and Art </a>&nbsp;(University of Latvia), <a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Social Sciences</a>&nbsp;and <a href=\"http://hzf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities</a> of the University of Latvia. </p><p><b>SUPPORTERS</b><br></p><p><b>CLARIN ERIC </b>(Common Language Resources and Technology Infrastructure)<b><br></b></p><p><b>NordPlus</b></p><p><b>State Culture Capital Foundation</b><b><br></b></p><p><b><br></b></p><p><b>CONTACT US</b></p>Coordinator Anda Baklāne<a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><br>+371 29 143 299<br><p></p><p></p><p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<h1>PROGRAMME&nbsp;</h1>"
+      },
+      {
+        "type": "text",
+        "body": "<p>22–26 JULY&nbsp;</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location</b>: National Library of Latvia, Virtaka lecture room (ground floor)</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;July 22</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.00 – 18.00 &nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration, technical support&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 23</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "8.30 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.30 – 09.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Opening",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.50 – 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Clemens Neudecker</i><b>The many uses of digitized newspape</b><b>rs (open lecture)</b><b>&nbsp;</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "10.50 – 11.50<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Lars G B Johnsen <br></i><b>The entire library as your data set: doing analysis with sets of textual features using API (open lecture)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Uldis Bojārs, Valdis Saulespurēns</i><b>Language processing and data science with Pyth</b><b>on</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "12.10 – 13.40&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Theory",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 40 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "14.20 – 15.50&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.10 – 17.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "18.00&nbsp;– 20.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Reception",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 24</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "8.45 – 9.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Wout Dillen</i><b>Text encoding for digital scholarly editions&nbsp;</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.15 – 10.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Theory<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.15 – 14.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2&nbsp;<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 25 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.00 – 16.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Arūnas Gudinavičius</i><b>Using eye-tracking on researching reading behavior on paper and screen</b><b>&nbsp;(open lecture)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 25</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "8.45 – 9.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 3</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Christof Schöch</i><i>&nbsp;</i><b>Distributional semantics and topic modeling: theory and application</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.15 – 10.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Theory<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.15 – 14.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.00 – 16.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Peeter Tinits</i><b>A digital humanities approach to historical sociolinguistics of Estonia</b><b>n (open lecture)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.30 – 18.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Mārcis Pinnis</i><b>Understanding neural machine translati</b><b>on (open lecture)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 26</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "9.00 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Meliha Handzic</i><b>Metadata analysis and visualisation with Palladi</b><b>o</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.30 – 11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Theory",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.15 – 12.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "12.45 – 14.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "14.20&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee and Summer school closing<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "Please note that this is a provisional schedule and may be subject to&nbsp;change."
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "<b>Workshop 1. Language processing and data science with Python</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Uldis Bojārs<br>Valdis Saulespurēns",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 23, 11.40 - 16.50",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;The course assumes no previous knowledge of Python programming language.<br>Python has grown to being the 3rd most popular programming language in the world according to the renowned TIOBE language index. Most of the popularity and growth has been due to Python’s ease of use and accessibility to professionals across various fields unrelated to computer science.<br>Python has been called the \"glue language\" that holds together various components of IT systems. It also comes with a variety of built-in libraries (\"batteries included\") and has many external libraries for tasks such as Natural Language Processing (NLP), machine learning and data visualization.<br>As an introduction to Python the following will be discussed:</p><p></p><ul><li>setting up a working Python environment with Jupyter notebooks</li><li>Python Data Structures</li><li>Program Flow</li><li>basic Functions.</li></ul><p></p><p>As we progress in the course, we will overview popular text processing and machine learning algorithms related to NLP.&nbsp; We will discuss:<br></p><p></p><ul><li>important Python libraries for analyzing textual content</li><li>importing and wrangling data</li><li>analyzing data</li><li>data export and visualization.</li></ul><p></p><p>The participants will be able to follow the course interactively on their own computers.<br></p><p></p><p><b>Valdis Saulespurēns</b><b> </b>is a programming instructor at Riga Coding School. He teaches adult professionals new to programming Python and Javascript among other skills. Valdis specializes in Data Analysis and Web Scraping. He enjoys wrangling unruly data into structured knowledge. Valdis has over 20 years programming experience. He wrote his first professional programs for quantum scientists at University of California at Santa Barbara. Prior to teaching he wrote software for a radio broadcast equipment manufacturer. He holds a Master's degree in Computer Science from University of Latvia. When not spending time with his family Valdis likes to bike and play chess, sometimes at the same time.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 2.&nbsp;</b><b>Text encoding for digital scholarly editions</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Wout Dillen",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 24, 09.15 - 14.45&nbsp;",
+        "level": "h3",
+        "body": "\n            \n\n                    <p></p><p><b>SUMMARY:</b>&nbsp;This workshop aims to introduce the theories and practices of digital scholarly editing to newcomers to the field of Digital Humanities. After setting up a theoretical framework that places scholarly editing in the larger field of textual scholarship, participants will learn how to use the Text Encoding Initiative’s guidelines to transcribe and encode cultural heritage materials such as literary and historical documents in TEI-XML. To do so, participants will be taught the basics of the XML markup, and briefly introduced to a series of related technologies that will help prepare these encoded transcriptions for the web – such as XSLT (passive reading skills), HTML, and more generic XML publication solutions such as the TEI Publisher.</p><p></p><p><b>Wout Dillen </b>is the coordinator of the University of Antwerp (Belgium)’s division of CLARIAH-VL – the Flemish contribution to DARIAH-EU (the European Digital Research Infrastructure for the Arts and Humanities). He completed his PhD on Digital Scholarly Editing for the Genetic Orientation at the University of Antwerp in 2015, and was the experienced researcher in the Marie-Curie ITN DiXiT (Digital Scholarly Editing Initial Training Network) at the University of Borås, Sweden (2016-2017). He is the secretary of the European Society for Textual Scholarship (ESTS) and the general editor of its journal Variants from issue 15 onwards; as well as a board member of DH Benelux and co-editor of its upcoming Journal of DH Benelux. He is also on the editorial board of RIDE – a review journal for digital scholarly editions and resources. <b>\n</b></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 3.&nbsp;</b><b>Distributional semantics and topic modeling: theory and application</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Christof Schöch",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 25, 09.15 - 14.45",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;In recent years, methods of text analysis based on the paradigm of Distributional Semantics have become hugely popular not only in the Digital Humanities. This workshop will first introduce the participants to the fundamentals of Distributional Semantics as well as to several methods based on this paradigm, particularly Topic Modeling and Word Embeddings. The workshop will then focus on how to practically implement the workflow required to perform Topic Modeling, including data preprocessing, the actual modeling of the data, postprocessing and visualization of results. We will work with several sample datasets, mostly using libraries from the Python programming language. Ultimately, the workshop aims to enable participants to use Topic Modeling to pursue their own research interests and analyze their own collections of textual data. </p><p><b>Christof Schöch</b> is Full Professor of Digital Humanities at the University of Trier, Germany, and Co-Director of the Trier Center for Digital Humanities (TCDH). Also, he is mentor of the early-career research group Computational Literary Genre Stylistics (CLiGS) at the University of Würzburg, chair of the COST Action Distant Reading for European Literary History, and president of the Association for German-speaking Digital Humanities (DHd). Christof’s interests in research and teaching are located at the confluence of French literary studies and the Digital Humanities. His methodological focus is on quantitative methods of text analysis and on building digital textual resources. He is also interested in new forms of scholarly writing and collaboration and pleads for Open Access to publications and research data. Find out more at<a href=\"https://christof-schoech.de/en\" target=\"_blank\" rel=\"noopener\"> https://christof-schoech.de/en</a> </p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 4.&nbsp;</b><b>Metadata analysis and visualisation with Palladio</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Meliha Handzic",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 26, 09.30 - 14.15",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;The purpose of this practical exercise is to learn how to use the Palladio tool - a web-based platform for the visualization of complex, multi-dimensional data. Palladio will be used to perform metadata analysis and visualisation of interest and interpret their results. Firstly, the participants will be given a short introduction to the tool, its features and capabilities. This will be followed by a brief description of a set of metadata selected for the analysis. Then, the participants will perform a series of analytical and visualisation tasks with Palladio. These will involve spatial, temporal and network analyses and visualisations of a given set of metadata. Finally, the participants will interpret the resulting maps and graphs to gain insights and improve their understanding of the data investigated.</p><p><b>Meliha Handzic</b> is Professor of Management and Information Systems at International Burch University, Sarajevo. Her PhD in Information Systems is from the University of New South Wales, Sydney. Handzic’s main teaching and research interests lie in the area of knowledge management. She has published widely on this topic in books, journals and conference proceedings. Presently, Handzic is an active member of several professional societies and serves on editorial boards, executive and program committees for numerous international and national journals and conferences. Prior to joining academia, Handzic was International Expert in Information Systems for the United Nations Development Programme in Asia and Africa. She also had a wide-ranging industrial experience in Europe.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Understanding neural machine translation</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Mārcis Pinnis",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 25, 16.30 - 18.00",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;The lecture will be structured in three parts – introduction, understanding, and development. The first part will explain the different purposes of machine translation systems and their application areas. It will also discuss the main generations of machine translation systems and provide details on their differences. The second part will explain how neural machine translation systems work. That is, how does a mathematical model that operates with numbers translate words and whole sentences. The final part of the lecture will dig deeper into the neural machine translation system development process. It will show what processes are involved in the development workflow and provide examples to showcase why the different processes are important in order to achieve high-quality machine translation results.</p><p><b>Mārcis Pinnis</b> is a researcher working on natural language processing in Tilde. Mārcis received his master’s degree from the University of Cambridge (St. Edmund’s College) in 2009 and his PhD degree from the University of Latvia in 2015. The topic of his thesis was “Terminology Integration in Statistical Machine Translation”. His current research interests are neural machine translation, terminology integration, domain adaptation, and hybrid methods. Mārcis has been the lead researcher behind the work on Tilde’s neural machine translation systems for English-Latvian-English and English-Estonian-English that achieved the best results at the international shared task on news translation at the Conference on Machine Translation in 2017 and 2018. The work has been named by the Latvian Academy of Sciences as one of the main achievements of Latvian science in 2018.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Using eye-tracking on researching reading behavior on paper and screen</b><br>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Arūnas Gudinavičius",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 24, 15.00 - 16.30&nbsp;",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;Paper and screens each afford their own types of processing. In today's reading environment of paper and screens, we will need to find the best ways to utilize the advantages of both paper and digital technologies across age groups and purposes. Current research shows that paper remains the preferred reading medium for longer single texts, especially when reading for deeper comprehension and retention, and that paper best supports long-form reading of informational texts. Eye tracking is one of many powerful tools we can use for researching reading behavior. Using eye tracking could add new ways of getting data for further research in digital humanities.</p><b>Arūnas Gudinavičius </b>is currently associate professor and researcher at the Digital Media Lab in Faculty of Communication, Vilnius University. Since 1999 he has been working in one of Lithuania's leading digital publishing houses. Now he is managing director at Vilnius University Press. In 2012 he completed his PhD in Information and Communication Sciences. He is also working as a consultant to e-book publishers in Lithuania. His research interests are digital books, digital publishing, e-reading, human-computer interaction. In the past years he participated in initiating and implementing some of the national scientific projects based on eye-tracking research methodology. Member of E-READ and Distant Reading COST Actions. He can be contacted at <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>.<b>&nbsp;</b>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>The many uses of digitized newspapers</b><br>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Clemens Neudecker",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 23, 09.50 - 11.20",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;The talk will provide an overview of the landscape of digitized newspapers throughout Europe, showcasing various large collections with their main features, availability and collection characteristics. Following up from there, it will trace some exemplary digital humanities research efforts that work with digitized newspaper collections, introducing the context and setup of the investigation, with the chosen methodologies as well as the challenges and successes encountered.</p><p><b>Clemens Neudecker</b> works as Research Advisor in the Directorate General of the Berlin State Library (Staatsbibliothek zu Berlin - Preussischer Kulturbesitz). Formerly he worked at the Bavarian State Library and the National Library of the Netherlands as coordinator of the Europeana Newspapers project (2012-2015), Technical Manager of the IMPACT project (2008-2012), Work Package Leader of the projects SUCCEED and SCAPE and the Early Modern OCR Project. He is a founder of the KB Research Lab. His main interests are OCR, Machine Learning and Digital Humanities.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>A digital humanities approach to historical sociolinguistics of Estonian<br></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Peeter Tinits",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 25, 15.00 - 16.30",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:&nbsp;</b>A sociolinguistic approach to language history suggests that in order to understand why languages now are the way they are, we need to look at the details of how the language was used by whom and why in the past communities. These practices can be quite diverse and a good overview is difficult to establish. I will talk about how well-formed digital collections can help greatly with this endeavor. Specifically, I will describe how I studied the mechanisms of spelling standardization around 1870-1930 by combining a number of different data sources with various degrees of structure at the start. I combined and assembled a large collection of digitized texts, bibliographic metadata, biographic metadata, demographic data as well as data on language prescription and education to better understand the general trends in the community. I will talk through the process of assembling these databases and show the results that can be achieved when such databases are combined. I will underline the benefits that making such public datasets can give to the scholarly community as well as our understanding of the past, whether on language use or some other topic.</p><p><b>Peeter Tinits</b> currently works on text mining techniques to study the history of technology based on newspaper texts in University of Tartu, Estonia. His PhD work in Tallinn University has been on the spelling standardization of Estonian in around 1870-1930, looking at the sociolinguistic factors involved and the influence of language prescription. He has worked on various different digital humanities research projects ranging from the history of Wikipedia to the cultural evolution of films with both computational and experimental tools. He has a special interest in the use of open research practices in humanities.</p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1>THE VENUE</h1><p>The Summer School will take place in the building of the&nbsp;<a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>&nbsp;(Mūkusalas street 3, Riga) where the&nbsp;<a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia) is also located.<br></p><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as congresses, conferences, workshops, concerts, presentations, receptions, and exhibitions. All reading rooms and event spaces are accessible to people with reduced mobility. Visually impaired visitors may be accompanied by guide dogs.<br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.15 EUR (single journey), 2.30 EUR (1h ticket) and 5.00 EUR (24h ticket).</p>\n            ",
+    "registration": "\n                    <p><b>The workshops are fully booked, registration is closed at this time.</b> You can sign up for the waiting list by writing an e-mail to&nbsp;<a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>. Information regarding additional tickets availability will follow after July 2.</p><p>The participation for the full course is EUR 60. The fee includes access to all workshops, lectures and coffee breaks according to the programme.</p><p></p><p>Open lectures are available free of charge without registration.</p><p><br></p>\n            ",
+    "gallery": [
+      {
+        "src": "/assets/bssdh/legacy/6cfa22b178-DH-5567-02360dca.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "https://site-512948.mozfiles.com/files/512948/galleries/19797448/large/DH-5644.jpg?4048453",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "https://site-512948.mozfiles.com/files/512948/galleries/19797448/large/DH-6232.jpg?4048452",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/e426bc1282-DH-5635-c65e734f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "https://site-512948.mozfiles.com/files/512948/galleries/19797448/large/DH-6266.jpg?4048459",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/964f330cba-DH-6400-c541cd57.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "https://site-512948.mozfiles.com/files/512948/galleries/19797448/large/DH-6410.jpg?4048456",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/7490921be5-DH-6510-8972faa6.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      }
+    ],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  },
+  "en": {
+    "year": "2019",
+    "edition": "2nd",
+    "dates": "23–26 July 2019",
+    "place": "Riga",
+    "theme": "Essentials of Coding and Encoding",
+    "image": "/assets/bssdh/2019.png",
+    "topics": [
+      "Python",
+      "Text encoding",
+      "Topic modelling",
+      "Palladio",
+      "Digital newspapers"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b>Baltic Summer School of Digital Humanities<br></b><i>Essentials of Coding and Encoding</i>",
+        "level": "h1",
+        "body": "\n            \n\n                    <b>When</b>: 23 July - 26 July 2019<b>Where</b>: Riga, Latvia<b>Language</b>: English<b>Duration</b>: 4 days<b>Credits</b>: 3 ECTS<b>Fee</b>: 60 EUR<p></p><hr><p></p>Welcome to the Second Baltic Summer School of Digital Humanities (BSSDH 2019)!This year’s programme offers must-have introductory courses for digital humanists and digital social scientists who wish to come to grips with programming and text encoding. The course is co-taught by an international team of researchers and practitioners of digital humanities and digital social sciences coming from Germany, Belgium, Bosnia and Herzegovina, Estonia, Lithuania, and Latvia. As always, this will be a great opportunity to meet colleagues and mentors from other countries and explore different perspectives!<br><p></p><p><b>The programme includes workshops and lectures in:</b><br></p><p></p><ul><li>programming with Python</li><li>text encoding and digital scholarly editions</li><li>topic modeling</li><li>metadata analysis and visualisation with Palladio</li><li>digitized newspapers in Europe</li><li>neural machine translation</li><li>eye-tracking in researching reading behavior</li><li>digital sociolinguistics.</li></ul><p></p><p><b>PARTICIPANTS</b><br></p><p>The Baltic Summer School of Digital Humanities is aimed at students and researchers of humanities and social sciences, library and archives professionals. There are no prerequisites for participation, as the course does not require any background in DH computing. The working language of the summer school is English.</p><p>After successful completion of the summer course, students will be awarded 3 ECTS by the University of Latvia.<br></p><p><b>REGISTRATION FEE</b><br></p><p>Registration fee for all participants is 60 EUR. It should be paid during the registration from May 1 to June 30. Registration fee includes access to all workshops, lectures, receptions, and refreshments according to the programme. Participants will need to cover their own travel, accommodation, and lunch expenses.</p><p><b>ORGANIZERS</b><br></p><p>BSSDH 2019 is organized by joint effort of the <a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\">&nbsp;National Library of Latvia</a>, <a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">&nbsp;Institute of Literature, Folklore and Art </a>&nbsp;(University of Latvia), <a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Social Sciences</a>&nbsp;and <a href=\"http://hzf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities</a> of the University of Latvia. </p><p><b>SUPPORTERS</b><br></p><p><b>CLARIN ERIC </b>(Common Language Resources and Technology Infrastructure)<b><br></b></p><p><b>NordPlus</b></p><p><b>State Culture Capital Foundation</b><b><br></b></p><p><b><br></b></p><p><b>CONTACT US</b></p>Coordinator Anda Baklāne<a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><br>+371 29 143 299<br><p></p><p></p><p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<h1>PROGRAMME&nbsp;</h1>"
+      },
+      {
+        "type": "text",
+        "body": "<p>22–26 JULY&nbsp;</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location</b>: National Library of Latvia, Virtaka lecture room (ground floor)</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;July 22</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.00 – 18.00 &nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration, technical support&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 23</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "8.30 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.30 – 09.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Opening",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.50 – 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Clemens Neudecker</i><b>The many uses of digitized newspape</b><b>rs (open lecture)</b><b>&nbsp;</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "10.50 – 11.50<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Lars G B Johnsen <br></i><b>The entire library as your data set: doing analysis with sets of textual features using API (open lecture)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Uldis Bojārs, Valdis Saulespurēns</i><b>Language processing and data science with Pyth</b><b>on</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "12.10 – 13.40&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Theory",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 40 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "14.20 – 15.50&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.10 – 17.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "18.00&nbsp;– 20.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Reception",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 24</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "8.45 – 9.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Wout Dillen</i><b>Text encoding for digital scholarly editions&nbsp;</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.15 – 10.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Theory<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.15 – 14.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2&nbsp;<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 25 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.00 – 16.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Arūnas Gudinavičius</i><b>Using eye-tracking on researching reading behavior on paper and screen</b><b>&nbsp;(open lecture)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 25</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "8.45 – 9.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 3</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Christof Schöch</i><i>&nbsp;</i><b>Distributional semantics and topic modeling: theory and application</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.15 – 10.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Theory<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.15 – 14.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.00 – 16.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Peeter Tinits</i><b>A digital humanities approach to historical sociolinguistics of Estonia</b><b>n (open lecture)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.30 – 18.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Mārcis Pinnis</i><b>Understanding neural machine translati</b><b>on (open lecture)</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 26</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "9.00 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Meliha Handzic</i><b>Metadata analysis and visualisation with Palladi</b><b>o</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.30 – 11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Theory",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.15 – 12.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "12.45 – 14.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "14.20&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee and Summer school closing<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "Please note that this is a provisional schedule and may be subject to&nbsp;change."
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "<b>Workshop 1. Language processing and data science with Python</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Uldis Bojārs<br>Valdis Saulespurēns",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 23, 11.40 - 16.50",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;The course assumes no previous knowledge of Python programming language.<br>Python has grown to being the 3rd most popular programming language in the world according to the renowned TIOBE language index. Most of the popularity and growth has been due to Python’s ease of use and accessibility to professionals across various fields unrelated to computer science.<br>Python has been called the \"glue language\" that holds together various components of IT systems. It also comes with a variety of built-in libraries (\"batteries included\") and has many external libraries for tasks such as Natural Language Processing (NLP), machine learning and data visualization.<br>As an introduction to Python the following will be discussed:</p><p></p><ul><li>setting up a working Python environment with Jupyter notebooks</li><li>Python Data Structures</li><li>Program Flow</li><li>basic Functions.</li></ul><p></p><p>As we progress in the course, we will overview popular text processing and machine learning algorithms related to NLP.&nbsp; We will discuss:<br></p><p></p><ul><li>important Python libraries for analyzing textual content</li><li>importing and wrangling data</li><li>analyzing data</li><li>data export and visualization.</li></ul><p></p><p>The participants will be able to follow the course interactively on their own computers.<br></p><p></p><p><b>Valdis Saulespurēns</b><b> </b>is a programming instructor at Riga Coding School. He teaches adult professionals new to programming Python and Javascript among other skills. Valdis specializes in Data Analysis and Web Scraping. He enjoys wrangling unruly data into structured knowledge. Valdis has over 20 years programming experience. He wrote his first professional programs for quantum scientists at University of California at Santa Barbara. Prior to teaching he wrote software for a radio broadcast equipment manufacturer. He holds a Master's degree in Computer Science from University of Latvia. When not spending time with his family Valdis likes to bike and play chess, sometimes at the same time.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 2.&nbsp;</b><b>Text encoding for digital scholarly editions</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Wout Dillen",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 24, 09.15 - 14.45&nbsp;",
+        "level": "h3",
+        "body": "\n            \n\n                    <p></p><p><b>SUMMARY:</b>&nbsp;This workshop aims to introduce the theories and practices of digital scholarly editing to newcomers to the field of Digital Humanities. After setting up a theoretical framework that places scholarly editing in the larger field of textual scholarship, participants will learn how to use the Text Encoding Initiative’s guidelines to transcribe and encode cultural heritage materials such as literary and historical documents in TEI-XML. To do so, participants will be taught the basics of the XML markup, and briefly introduced to a series of related technologies that will help prepare these encoded transcriptions for the web – such as XSLT (passive reading skills), HTML, and more generic XML publication solutions such as the TEI Publisher.</p><p></p><p><b>Wout Dillen </b>is the coordinator of the University of Antwerp (Belgium)’s division of CLARIAH-VL – the Flemish contribution to DARIAH-EU (the European Digital Research Infrastructure for the Arts and Humanities). He completed his PhD on Digital Scholarly Editing for the Genetic Orientation at the University of Antwerp in 2015, and was the experienced researcher in the Marie-Curie ITN DiXiT (Digital Scholarly Editing Initial Training Network) at the University of Borås, Sweden (2016-2017). He is the secretary of the European Society for Textual Scholarship (ESTS) and the general editor of its journal Variants from issue 15 onwards; as well as a board member of DH Benelux and co-editor of its upcoming Journal of DH Benelux. He is also on the editorial board of RIDE – a review journal for digital scholarly editions and resources. <b>\n</b></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 3.&nbsp;</b><b>Distributional semantics and topic modeling: theory and application</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Christof Schöch",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 25, 09.15 - 14.45",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;In recent years, methods of text analysis based on the paradigm of Distributional Semantics have become hugely popular not only in the Digital Humanities. This workshop will first introduce the participants to the fundamentals of Distributional Semantics as well as to several methods based on this paradigm, particularly Topic Modeling and Word Embeddings. The workshop will then focus on how to practically implement the workflow required to perform Topic Modeling, including data preprocessing, the actual modeling of the data, postprocessing and visualization of results. We will work with several sample datasets, mostly using libraries from the Python programming language. Ultimately, the workshop aims to enable participants to use Topic Modeling to pursue their own research interests and analyze their own collections of textual data. </p><p><b>Christof Schöch</b> is Full Professor of Digital Humanities at the University of Trier, Germany, and Co-Director of the Trier Center for Digital Humanities (TCDH). Also, he is mentor of the early-career research group Computational Literary Genre Stylistics (CLiGS) at the University of Würzburg, chair of the COST Action Distant Reading for European Literary History, and president of the Association for German-speaking Digital Humanities (DHd). Christof’s interests in research and teaching are located at the confluence of French literary studies and the Digital Humanities. His methodological focus is on quantitative methods of text analysis and on building digital textual resources. He is also interested in new forms of scholarly writing and collaboration and pleads for Open Access to publications and research data. Find out more at<a href=\"https://christof-schoech.de/en\" target=\"_blank\" rel=\"noopener\"> https://christof-schoech.de/en</a> </p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 4.&nbsp;</b><b>Metadata analysis and visualisation with Palladio</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Meliha Handzic",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 26, 09.30 - 14.15",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;The purpose of this practical exercise is to learn how to use the Palladio tool - a web-based platform for the visualization of complex, multi-dimensional data. Palladio will be used to perform metadata analysis and visualisation of interest and interpret their results. Firstly, the participants will be given a short introduction to the tool, its features and capabilities. This will be followed by a brief description of a set of metadata selected for the analysis. Then, the participants will perform a series of analytical and visualisation tasks with Palladio. These will involve spatial, temporal and network analyses and visualisations of a given set of metadata. Finally, the participants will interpret the resulting maps and graphs to gain insights and improve their understanding of the data investigated.</p><p><b>Meliha Handzic</b> is Professor of Management and Information Systems at International Burch University, Sarajevo. Her PhD in Information Systems is from the University of New South Wales, Sydney. Handzic’s main teaching and research interests lie in the area of knowledge management. She has published widely on this topic in books, journals and conference proceedings. Presently, Handzic is an active member of several professional societies and serves on editorial boards, executive and program committees for numerous international and national journals and conferences. Prior to joining academia, Handzic was International Expert in Information Systems for the United Nations Development Programme in Asia and Africa. She also had a wide-ranging industrial experience in Europe.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Understanding neural machine translation</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Mārcis Pinnis",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 25, 16.30 - 18.00",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;The lecture will be structured in three parts – introduction, understanding, and development. The first part will explain the different purposes of machine translation systems and their application areas. It will also discuss the main generations of machine translation systems and provide details on their differences. The second part will explain how neural machine translation systems work. That is, how does a mathematical model that operates with numbers translate words and whole sentences. The final part of the lecture will dig deeper into the neural machine translation system development process. It will show what processes are involved in the development workflow and provide examples to showcase why the different processes are important in order to achieve high-quality machine translation results.</p><p><b>Mārcis Pinnis</b> is a researcher working on natural language processing in Tilde. Mārcis received his master’s degree from the University of Cambridge (St. Edmund’s College) in 2009 and his PhD degree from the University of Latvia in 2015. The topic of his thesis was “Terminology Integration in Statistical Machine Translation”. His current research interests are neural machine translation, terminology integration, domain adaptation, and hybrid methods. Mārcis has been the lead researcher behind the work on Tilde’s neural machine translation systems for English-Latvian-English and English-Estonian-English that achieved the best results at the international shared task on news translation at the Conference on Machine Translation in 2017 and 2018. The work has been named by the Latvian Academy of Sciences as one of the main achievements of Latvian science in 2018.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Using eye-tracking on researching reading behavior on paper and screen</b><br>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Arūnas Gudinavičius",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 24, 15.00 - 16.30&nbsp;",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;Paper and screens each afford their own types of processing. In today's reading environment of paper and screens, we will need to find the best ways to utilize the advantages of both paper and digital technologies across age groups and purposes. Current research shows that paper remains the preferred reading medium for longer single texts, especially when reading for deeper comprehension and retention, and that paper best supports long-form reading of informational texts. Eye tracking is one of many powerful tools we can use for researching reading behavior. Using eye tracking could add new ways of getting data for further research in digital humanities.</p><b>Arūnas Gudinavičius </b>is currently associate professor and researcher at the Digital Media Lab in Faculty of Communication, Vilnius University. Since 1999 he has been working in one of Lithuania's leading digital publishing houses. Now he is managing director at Vilnius University Press. In 2012 he completed his PhD in Information and Communication Sciences. He is also working as a consultant to e-book publishers in Lithuania. His research interests are digital books, digital publishing, e-reading, human-computer interaction. In the past years he participated in initiating and implementing some of the national scientific projects based on eye-tracking research methodology. Member of E-READ and Distant Reading COST Actions. He can be contacted at <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>.<b>&nbsp;</b>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>The many uses of digitized newspapers</b><br>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Clemens Neudecker",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 23, 09.50 - 11.20",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:</b>&nbsp;The talk will provide an overview of the landscape of digitized newspapers throughout Europe, showcasing various large collections with their main features, availability and collection characteristics. Following up from there, it will trace some exemplary digital humanities research efforts that work with digitized newspaper collections, introducing the context and setup of the investigation, with the chosen methodologies as well as the challenges and successes encountered.</p><p><b>Clemens Neudecker</b> works as Research Advisor in the Directorate General of the Berlin State Library (Staatsbibliothek zu Berlin - Preussischer Kulturbesitz). Formerly he worked at the Bavarian State Library and the National Library of the Netherlands as coordinator of the Europeana Newspapers project (2012-2015), Technical Manager of the IMPACT project (2008-2012), Work Package Leader of the projects SUCCEED and SCAPE and the Early Modern OCR Project. He is a founder of the KB Research Lab. His main interests are OCR, Machine Learning and Digital Humanities.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>A digital humanities approach to historical sociolinguistics of Estonian<br></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Peeter Tinits",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 25, 15.00 - 16.30",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b>SUMMARY:&nbsp;</b>A sociolinguistic approach to language history suggests that in order to understand why languages now are the way they are, we need to look at the details of how the language was used by whom and why in the past communities. These practices can be quite diverse and a good overview is difficult to establish. I will talk about how well-formed digital collections can help greatly with this endeavor. Specifically, I will describe how I studied the mechanisms of spelling standardization around 1870-1930 by combining a number of different data sources with various degrees of structure at the start. I combined and assembled a large collection of digitized texts, bibliographic metadata, biographic metadata, demographic data as well as data on language prescription and education to better understand the general trends in the community. I will talk through the process of assembling these databases and show the results that can be achieved when such databases are combined. I will underline the benefits that making such public datasets can give to the scholarly community as well as our understanding of the past, whether on language use or some other topic.</p><p><b>Peeter Tinits</b> currently works on text mining techniques to study the history of technology based on newspaper texts in University of Tartu, Estonia. His PhD work in Tallinn University has been on the spelling standardization of Estonian in around 1870-1930, looking at the sociolinguistic factors involved and the influence of language prescription. He has worked on various different digital humanities research projects ranging from the history of Wikipedia to the cultural evolution of films with both computational and experimental tools. He has a special interest in the use of open research practices in humanities.</p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1>THE VENUE</h1><p>The Summer School will take place in the building of the&nbsp;<a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>&nbsp;(Mūkusalas street 3, Riga) where the&nbsp;<a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia) is also located.<br></p><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as congresses, conferences, workshops, concerts, presentations, receptions, and exhibitions. All reading rooms and event spaces are accessible to people with reduced mobility. Visually impaired visitors may be accompanied by guide dogs.<br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.15 EUR (single journey), 2.30 EUR (1h ticket) and 5.00 EUR (24h ticket).</p>\n            ",
+    "registration": "\n                    <p><b>The workshops are fully booked, registration is closed at this time.</b> You can sign up for the waiting list by writing an e-mail to&nbsp;<a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>. Information regarding additional tickets availability will follow after July 2.</p><p>The participation for the full course is EUR 60. The fee includes access to all workshops, lectures and coffee breaks according to the programme.</p><p></p><p>Open lectures are available free of charge without registration.</p><p><br></p>\n            ",
+    "gallery": [
+      {
+        "src": "/assets/bssdh/legacy/6cfa22b178-DH-5567-02360dca.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "https://site-512948.mozfiles.com/files/512948/galleries/19797448/large/DH-5644.jpg?4048453",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "https://site-512948.mozfiles.com/files/512948/galleries/19797448/large/DH-6232.jpg?4048452",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/e426bc1282-DH-5635-c65e734f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "https://site-512948.mozfiles.com/files/512948/galleries/19797448/large/DH-6266.jpg?4048459",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/964f330cba-DH-6400-c541cd57.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "https://site-512948.mozfiles.com/files/512948/galleries/19797448/large/DH-6410.jpg?4048456",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/7490921be5-DH-6510-8972faa6.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      }
+    ],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  }
+}

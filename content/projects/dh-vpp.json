@@ -1,0 +1,2936 @@
+{
+  "lv": {
+    "id": "dh-vpp",
+    "acronym": "DH VPP",
+    "years": "2020–2022",
+    "status": "completed",
+    "title": "Humanitāro zinātņu digitālie resursi: integrācija un attīstība",
+    "description": "Valsts pētījumu programma digitālo resursu integrācijai, pētniecības infrastruktūras stiprināšanai un jaunu rīku attīstībai.",
+    "tags": [
+      "Digitālie resursi",
+      "Infrastruktūra"
+    ],
+    "image": "/assets/projects/dh-vpp.jpg",
+    "imageStyle": "logo",
+    "order": 6,
+    "detail_enabled": true,
+    "detail_title": "Humanitāro zinātņu digitālie resursi: integrācija un attīstība",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "DH VPP"
+      },
+      {
+        "type": "section",
+        "text": "Notikumu hronika"
+      },
+      {
+        "type": "paragraph",
+        "text": "15.10.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LETONICA",
+            "url": "http://lulfmi.lv/files/letonica/Letonica_47.pdf"
+          }
+        ],
+        "text": "Publicēts žurnāla LETONICA numurs, kas veltīts digitālajām humanitārajām zinātnēm. Redaktori: Sandis Laime (LUMII) un Anda Baklāne (LNB)"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/01.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "text": "15.10.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Shifts in language and culture: computational approaches to variation and change",
+            "url": "https://dh.org.ee/events/dhe2022/"
+          }
+        ],
+        "text": "Anda Baklāne (LNB) piedalās 8. Igaunijas digitālo humanitāro zinātņu konferencē \"Shifts in language and culture: computational approaches to variation and change\", sniedzot priekšlasījumu \"Semantic Domains of Fire and Ice in Latvian 20th-Century Poetry: Comparison of Manual Annotation of Metaphors and word2vec Word Associations\""
+      },
+      {
+        "type": "paragraph",
+        "text": "06.-07.10.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Human Language Technologies - the Baltic Perspective",
+            "url": "https://hlt2022.tilde.eu/conference"
+          }
+        ],
+        "text": "Norisinās 10. starptautiskā konference \"Human Language Technologies - the Baltic Perspective\""
+      },
+      {
+        "type": "paragraph",
+        "text": "05.10.2022"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta \"Humanitāro zinātņu digitālie resursi\" noslēguma seminārs. Preses relīze."
+      },
+      {
+        "type": "paragraph",
+        "text": "04.10.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "Notiek projekta ietvaros organizēts seminārs \"Digitālie resursi valodniekiem\". To organizēt LU Latviešu valodas institūts un Matemātikas un informātikas institūts."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.09.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ieva Ančevska (LiepU) piedalās Zinātnieku nakts 2022 pasākumā \"Atvērtā Humanitāro un mākslas zinātņu fakultāte."
+      },
+      {
+        "type": "paragraph",
+        "text": "29.09.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Laikmeta izaicinājumi: vide, drošība, iekļautība",
+            "url": "https://www.lu.lv/notikumi/diena/notikums/e/lu-jubilejas-konference-laikmeta-izaicinajumi-vide-drosiba-ieklautiba/"
+          }
+        ],
+        "text": "Inguna Skadiņa (MII) piedalās Latvijas Universitātes jubilejas konferencē “Laikmeta izaicinājumi: vide, drošība, iekļautība”, sniedzot priekšlasījumu \"Latviešu valoda digitālajā laikmetā\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "21.09.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Prehistoric, ancient and medieval medicine: new perspectives and challenges for the twenty first century\"",
+            "url": "https://udl.lf1.cuni.cz/en/prehistoric-ancient-and-medieval-medicine-new-perspectives-and-challenges-for-the-twenty-first-century-21st-23rd-september-2022-copy"
+          },
+          {
+            "text": "šeit",
+            "url": "https://www.google.com/url?q=https://udl.lf1.cuni.cz/file/6303/conference-on-prehist-to-mediev-medicine-conference-programme-final-19-9-2022-web.docx&sa=D&source=editors&ust=1664365910017956&usg=AOvVaw0v3nX4ct6icYVYzVg67AaS"
+          }
+        ],
+        "text": "Ieva Ančevska (LiepU) piedalījās konferencē \"Prehistoric, ancient and medieval medicine: new perspectives and challenges for the twenty first century\" (Aizvēsturiskā, antīkā un viduslaiku medicīna: jaunas perspektīvas un izaicinājumi divdesmit pirmajā gadsimtā) ar priekšlasījumu \"Healing places in Latvian healing tradition – throughout history and nowadays\" (Ārstniecības vietas latviešu dziedniecības tradīcijās – vēsturē un mūsdienās). Konferences programma pieejama šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "25.-29.07.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          },
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "LNB, LU LFMI un LU MII organizēja 4. Baltijas digitālās humanitāro zinātņu vasaras skolu, kuras tēma bija \"Essentials of News Data Mining\".\nVasaras skolas programma pieejama šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "28.-30.06.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "LiepU Ievas Ančevskas vadībā organizēja folkloras un etnogrāfijas datu vākšanas lauka darbus un vasaras skolu Pāvilostā."
+      },
+      {
+        "type": "paragraph",
+        "text": "23.06.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          },
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          },
+          {
+            "text": "13. Valodas resursu novērtēšanas konferencē",
+            "url": "https://lrec2022.lrec-conf.org/en/"
+          },
+          {
+            "text": "šeit",
+            "url": "https://lrec2020.lrec-conf.org/media/filer_public/85/25/8525e46e-fa71-4b94-9142-e6876ff99f83/day3.htm"
+          }
+        ],
+        "text": "LU MII un LNB pārstāvji ( Baiba Saulīte, Roberts Darģis, Normunds Grūzītis, Ilze Auziņa, Kristīne Levāne-Petrova, Lauma Pretkalniņa, Laura Rituma, Pēteris Paikens, Artūrs Znotiņš, Laine Strankale, Kristīne Pokratniece, Ilmārs Poikāns, Guntis Barzdins, Anda Baklāne, Valdis Saulespurēns) piedalījās 13. Valodas resursu novērtēšanas konferencē (13th Edition of its Language Resources and Evaluation Conference) Marseļā (Francijā) ar plakāta prezentāciju \"Latvian National Corpora Collection – Korpuss.lv\".\nKonferences programma pieejama šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "16.-17.06.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Reģionālās valodas izglītībā: no teksta līdz tekstpratībai\"",
+            "url": "https://ltg.korpuss.rta.lv/en/conference-on-literacy-of-regional-languages/"
+          },
+          {
+            "text": "šeit",
+            "url": "https://ltg.korpuss.rta.lv/en/conference-program/"
+          }
+        ],
+        "text": "RTA rīkoja straptautisko zinātnisko konferenci \"Reģionālās valodas izglītībā: no teksta līdz tekstpratībai\" (\"Regional Languages in Education: from Literature towards Literacy\"). Konferences programma pieejama šeit.\nSesijā piedalījās DH VPP dalībnieki:"
+      },
+      {
+        "type": "list_item",
+        "text": "Antra Kļavinska (RTA) \"Korpuspratība latgaliešu valodas mācību procesā: īpašvārdu apguves iespējas\";"
+      },
+      {
+        "type": "list_item",
+        "text": "Angelika Juško-Štekele (RTA) \"Korpuspratības iespējas folkloras izpratnes diagnostikā Latgales kultūrtelpā\""
+      },
+      {
+        "type": "list_item",
+        "text": "Sanita Martena (RTA) \"Place-based education: kod pogosts kliust par vuiceibu klasi i korpuss – par pogostu\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "14.06.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "RTU",
+            "url": "https://dhlv.mozello.com/institucijas/rtu/"
+          },
+          {
+            "text": "šeit",
+            "url": "http://lulfmi.lv/en/public-spaces-stuart-dunn"
+          }
+        ],
+        "text": "LU LFMI sadarbībā ar RTU organizēja semināru \"Public spaces: new forms of digital discourse(?)\" (\"Publiskās telpas: jaunas digitālā diskursa formas(?)\"), kuru vadīja Stjuarts Danns (Stuart Dunn).\nVairāk par priekšlasījumu šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.-28.05.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "AABS 28. biennāles konference “Baltic Studies at a Crossroads”",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs22/"
+          },
+          {
+            "text": "\"Digital Humanities and Language Technology\" ",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs22/index.php?cmd=Online+Program+View+Session&selected_session_id=1988912&PHPSESSID=rf304bn9jdkd3q2jelv6fktl5k"
+          }
+        ],
+        "text": "Sietlā (ASV) norisinājās AABS 28. biennāles konference “Baltic Studies at a Crossroads”. Sesijā \"Digital Humanities and Language Technology\" piedalījās:"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Valts Ernštreits (LU Lībiešu institūts ) \"Digital Resources in the Service of the Livonians – an Indigenous People of the Baltics\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Normunds Grūzītis (LU MII) \"Latvian Language Resources for Cross-Lingual Language Technology and Digital Humanities\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sanita Reinsone, Sandis Laime (LU LFMI) \"On History and Development Perspectives of the Digital Archive of Latvian Folklore 'garamantas.lv'\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Jānis Daugavietis, Ilona Kunda, Ance Kristāla, Agnese Karlsone (LU LFMI)\"Who created the Latvian DH tools and resources and why?\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Activizing heritage through digitalization, exhibition, and interdisciplinary research\"",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs22/index.php?cmd=Online+Program+View+Session&selected_session_id=1964138&PHPSESSID=rf304bn9jdkd3q2jelv6fktl5k"
+          },
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          }
+        ],
+        "text": "Sesijā \"Activizing heritage through digitalization, exhibition, and interdisciplinary research\" piedalījās Anda Baklāne (LNB) ar priekšlasījumu \" Digital research services at the National Library of Latvia: from digital collections to data mining \"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Digital Resources and Tools for Humanities and Social Sciences: Latvia\"",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs22/index.php?program_focus=view_session&selected_session_id=1924345&cmd=online_program_direct_link&sub_action=online_program"
+          }
+        ],
+        "text": "Sesijā \"Digital Resources and Tools for Humanities and Social Sciences: Latvia\" piedalījās:"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Normunds Grūzītis (LU MII) \"Language resources & processing tools: korpuss.lv, tezaurs.lv, nlp.ailab.lv, ruta.ailab.lv\";"
+      },
+      {
+        "type": "list_item",
+        "text": "Sanita Martena (RTA) \"Latgalian corpora: MuLa.lv, MuLaR.rta.lv\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Valts Ernštreits, Gunta Kļava (LU Lībiešu institūts) \"Cluster of digital resources for Livonian language and culture: livonian.tech\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          }
+        ],
+        "text": "Anda Baklāne (LNB) \"Latvian Prose Counter: proza.lnb.lv\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sandis Laime (LU LFMI) \"Digital Archive of Latvian Folklore: garamantas.lv\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sanita Reinsone (LU LFMI) \"Citizen science and crowdsourcing platform: iesaisties.lv\";"
+      },
+      {
+        "type": "list_item",
+        "text": "Sanda Rapa (LU LaVI) \"Digital platform for a collaborative collection of regional words: apvidvardi.lu.lv\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.03.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "Konferences video",
+            "url": "https://www.youtube.com/playlist?list=PLfpAVBirI9Bi6P_EWzfDFrACayVP8GE3U"
+          }
+        ],
+        "text": "LU LFMI un LU Lībiešu institūts rīkoja Latvijas Universitātes 80. starptautiskās konferences sesiju \"Language and Culture in the Digital Age / Valoda un kultūra digitālajā laikmetā\". Konferences video. Sesijā piedalījās DH VPP dalībnieki:"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Inguna Skadiņa ( LU MII ) \"Latvian language in digital age: recent steps towards digital language equality\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Valts Ernštreits ( LU Lībiešu institūts ) \"What digital technologies does the Livonian need?\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Everita Andronova, Anna Frīdenberga, Lauma Pretkalniņa, Renāte Siliņa-Piņķe, Elga Skrūzmane, Anta Trumpa, Pēteris Vanags (LU MII un LU LaVI) \" The pains and gains of modernization of the Corpus of early written Latvian ‘SENIE’ \";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Milda Ona Dailidėnaitė (LU Lībiešu institūts) \"Livonian jussive and concession\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Haralds Matulis (LU LFMI) \"Categorization of diaries by their length: number of years, entries count, entries length\";"
+      },
+      {
+        "type": "list_item",
+        "text": "Ieva Kaija Ozola (LiepU) \"From handwriting to digital media: the maze of students' works\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.-25.03.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "video",
+            "url": "https://literatura.liepu.lv/video/92/geografiska-telpa-digitala-kartesana-un-sieviesu-rakstniecibasvesture#video-title"
+          },
+          {
+            "text": "video",
+            "url": "https://literatura.liepu.lv/video/112/izdzivosanas-speks-un-dzives-vertibas-liepajas-universitatesfolkloras-arhiva-dzivesstastos#video-title"
+          },
+          {
+            "text": "Programma",
+            "url": "https://www.liepu.lv/uploads/dokumenti/konferences/APLKP%202022%20programma_08.03.2022.pdf"
+          }
+        ],
+        "text": "Norisinājās Liepājas Universitātes veidotais publicitātes pasākums: 28. starptautiskā akadēmiskā konference \"Current issues in research of literature and culture\". Konferencē ar priekšlasījumu \"Ģeogrāfiskā telpa, digitālā kartēšana un sieviešu rakstniecības vēsture\" piedalījās Eva Eglāja-Kristsone, Zita Kārkla (LU LFMI) (video) un Ieva Ančevska (LiepU) \"Izdzīvošanas spēks un dzīves vērtības Liepājas Universitātes folkloras arhīva dzīvesstāstos\" (video). Programma."
+      },
+      {
+        "type": "paragraph",
+        "text": "21.03.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "iesaisties.lv",
+            "url": "http://iesaisties.lv/"
+          },
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "šeit",
+            "url": "https://fb.watch/dzaIVtb_vO/"
+          }
+        ],
+        "text": "Diskusijā “Atvērtā zinātne Latvijā” par iesaisties.lv iniciatīvu stāstīja Sanita Reinsone (LU LFMI). Diskusijas video šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "17.-18.03.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zviedrijā konferencē The 6th Digital Humanities in the Nordic and Baltic Countries Conference piedalījās 17 DH VPP dalībnieki:"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          }
+        ],
+        "text": "Anda Baklāne, Valdis Saulespurēns (LNB) ar priekšlasījumu \"Detection of the target domain of conceptual metaphors in Latvian poetry: exploring the effectiveness of Word2vec and BERT models\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Haralds Matulis, Sanita Reinsone, Ilze Ļaksa- Timinska (LU LFMI) ar priekšlasījumu \"Automatic Detection of Dates in the Corpus of Diaries\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Jānis Daugavietis (LU LFMI) ar priekšlasījumu \"Building Latvian DH tools and resources: Rationale and typical practices\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Everita Andronova, Anna Frīdenberga, Lauma Pretkalniņa, Renāte Siliņa-Piņķe, Elga Skrūzmane, Anta Trumpa, Pēteris Vanags (LU MII un LU LaVI) ar priekšlasījumu \"User-friendly search possibilities for the early Latvian texts: challenges posed by automatic conversion\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Milda Dailidėnaitė, Valts Ernštreits, Gunta Kļava (LU Lībiešu institūts) ar priekšlasījumu \"Latvian prefixes in Livonian and digital tools to sort them out\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.01.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": " XXXII Zinātniskajos lasījumos",
+            "url": "https://lasijumi.du.lv/en"
+          },
+          {
+            "text": "Programma",
+            "url": "https://lasijumi.du.lv/files/HF_XXXII_Zin_las_2022_programma+.pdf"
+          }
+        ],
+        "text": "Ingunas Daukstes-Silasproģes (LU LFMI) priekšlasījums \"«Rakstīšana ir daļa no elpošanas»: ieskats dzejnieces Annas Dagdas dienasgrāmatās\" atskanēja Daugavpils Universitātes Humanitāro zinātņu fakultātes XXXII Zinātniskajos lasījumos. Programma."
+      },
+      {
+        "type": "paragraph",
+        "text": "12.01.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          },
+          {
+            "text": "korpuss.lv",
+            "url": "http://korpuss.lv/"
+          },
+          {
+            "text": "programma",
+            "url": "https://www.clarin.lv/lv/clarin-latvija-seminari/63-praktiskais-seminars-par-par-korpuss-lv-vietne-pieejamajiem-korpusiem"
+          }
+        ],
+        "text": "Baiba Saulīte, Ilze Auziņa (LU MII) piedalās CLARIN-LV veidotajā seminārā \"Latviešu valodas teksta un runas korpusi vietnē korpuss.lv\". Semināra programma."
+      },
+      {
+        "type": "paragraph",
+        "text": "20.12.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "Programma",
+            "url": "https://www.lnb.lv/sites/default/files/media/lnb-macibu-centrs/76h_Atverta_zinatne_un_zinatnes_komunikacija.pdf"
+          }
+        ],
+        "text": "Ar lekciju \"Pūļiesaiste jeb digitālā līdzdalība\" Sanita Reinsone (LU LFMI) piedalās Latvijas Nacionālās bibliotēkas 76 stundu akreditētajā izglītības programmā \"Open science and scientific communication\". Programma."
+      },
+      {
+        "type": "paragraph",
+        "text": "01.-03.12.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          },
+          {
+            "text": "\"Theatrum Libri: The Press, Reading and Dissemination in Early Modern Europe\"",
+            "url": "https://www.google.com/url?q=https://www.lnb.lt/en/news/7855-international-scientific-conference-theatrum-libri-the-press-reading-and-dissemination-in-early-modern-europe&sa=D&source=editors&ust=1654806027278290&usg=AOvVaw2IcjsgwPd21Ko1aCHZ6Pnr"
+          },
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "Programma",
+            "url": "https://www.lnb.lt/media/public/documents/Theatrum-libri-konferencija-programa-EN.pdf"
+          }
+        ],
+        "text": "Anda Baklāne (LNB) ar plenārsēdes priekšlasījumu \"Digital Humanities Network in Latvia: Organizations, Initiatives, and Resources\" piedalās konferencē \"Theatrum Libri: The Press, Reading and Dissemination in Early Modern Europe\" Viļņā, Lietuvā. Konferencē ar priekšlasījumu \"Participatory digital heritage: values, meanings, and practices\" piedalās arī Sanita Reinsone (LU LFMI). Programma."
+      },
+      {
+        "type": "paragraph",
+        "text": "01.12.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "The Lutsi Primer: A Tool for South Estonian Language and Culture Revival in eastern Latvia",
+            "url": "https://drive.google.com/file/d/13Nr0SvY8eIoV9avstHCLWUlVjNuZUQEd/view?usp=sharing"
+          },
+          {
+            "text": "A nyelvjárások írott formái – hagyomány, helyzetkép és fejlesztési lehetőségek ",
+            "url": "https://magyarnemzet.hu/kultura/2021/12/nyelvjarasaiban-is-el-a-nemzet"
+          }
+        ],
+        "text": "Uldis Balodis (LU Lībiešu institūts) ar priekšlasījumu \" The Lutsi Primer: A Tool for South Estonian Language and Culture Revival in eastern Latvia \" piedalās konferencē \" A nyelvjárások írott formái – hagyomány, helyzetkép és fejlesztési lehetőségek = The tradition, the state of art and the future possibilities of the written dialects\" Budapeštā, Ungārijā."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.–28.11.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "INITIUM",
+            "url": "https://konference.lusp.lv/"
+          },
+          {
+            "text": "Lībiešu frazeoloģismi 1942. gada “Ūž Testament” tulkojumā",
+            "url": "https://drive.google.com/file/d/135QOIxQyoHnKnKyHKKtIKSL-Gruehf93/view?usp=sharing"
+          },
+          {
+            "text": " šeit",
+            "url": "https://konference.lusp.lv/konference-2021/"
+          },
+          {
+            "text": "Programma",
+            "url": "https://konference.lusp.lv/programma/"
+          }
+        ],
+        "text": "Elvīra Kalniņa (LU Lībiešu institūts) piedalās LU Studentu zinātniskajā konferencē \"INITIUM\" ar priekšlasījumu \" Lībiešu frazeoloģismi 1942. gada “Ūž Testament” tulkojumā \". Konferences ieraksts pieejams šeit. Programma."
+      },
+      {
+        "type": "paragraph",
+        "text": "08.11.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sanita Reinsone (LU LFMI) ar plenārsēdes priekšlasījumu \"Creating a New Autobiography Collection: Digital Archiving and Public Involvement\" piedalās SAMLA international conference of the University of Bergen Bergenē, Norvēģijā."
+      },
+      {
+        "type": "paragraph",
+        "text": "05.11.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "International Research Conference of the Latvian Academy of Culture: “Cultural crossroads XV”",
+            "url": "https://lka.edu.lv/en/research/conferences/annual-conferences/international-research-conference-culture-crossroads/"
+          },
+          {
+            "text": "Programma",
+            "url": "https://drive.google.com/file/d/1fhi0uodC1RYnnBTxaDsLy7Fm376oWrSk/view"
+          },
+          {
+            "text": " Kopsavilkumi",
+            "url": "https://drive.google.com/file/d/1mk0AsUrvpHpnwKWaSgBvYbyvZloFl4YZ/view?usp=sharing"
+          }
+        ],
+        "text": "International Research Conference of the Latvian Academy of Culture: “Cultural crossroads XV” piedalās Ieva Ančevska (LIepU) ar semināra tēmu \"Tautas ārstniecības materiāli Liepājas Universitātes studentu folkloras vākumos: īpašās vērtības un aktuālie atradumi\". Programma. Kopsavilkumi."
+      },
+      {
+        "type": "paragraph",
+        "text": "22.–23.10.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "8th Baltic Student Conference “Bridges in the Baltics”",
+            "url": "https://sisu.ut.ee/balticbridge/vilnius-2021"
+          },
+          {
+            "text": "Programma",
+            "url": "https://sisu.ut.ee/sites/default/files/balticbridge/files/bb_final_programme.pdf"
+          },
+          {
+            "text": " Kopsavilkumi",
+            "url": "https://sisu.ut.ee/sites/default/files/balticbridge/files/bridges-in-the-baltics_abstracts_final.pdf"
+          }
+        ],
+        "text": "Elvīra Kalniņa (LU Lībiešu institūts) un Madara Eversone (LU LFMI) piedalījās ar priekšlasījumiem \"Livonian phraseology in “Ūž Testament” 1942 edition\" un \"Travel Map of Soviet Latvian Writers (the 70s and 80s of the 20th century)\" konferencē 8th Baltic Student Conference “Bridges in the Baltics” Viļņā, Lietuvā. Programma. Kopsavilkumi."
+      },
+      {
+        "type": "paragraph",
+        "text": "13.-15.10.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          },
+          {
+            "text": "šeit",
+            "url": "https://www.facebook.com/latvijasuniversitate/videos/2977447352573667"
+          },
+          {
+            "text": "šeit",
+            "url": "https://www.facebook.com/lvinstituts/posts/2980591182207651"
+          },
+          {
+            "text": " ",
+            "url": "https://www.baltistukongress.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Konferences/baltisti/Baltistu_kongresa_programma.pdf"
+          },
+          {
+            "text": "šeit",
+            "url": "https://www.baltistukongress.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Konferences/baltisti/Baltistu_kongresa_programma.pdf"
+          }
+        ],
+        "text": "DH VPP dalībnieki, Valts Ernštreits (LU Lībiešu institūts) ar priekšlasījumu \"Livonian as a source for better understanding Baltic languages: opportunities and challenges\" un Normunds Grūzītis (LU MII) ar priekšlasījumu \"Latviešu valodas resursu integrācija daudzvalodu datu kopās\", piedalījās konferencē \"XIII Starptautiskais baltistu kongress\". 1. kongresa dienas video ieraksts redzams šeit (V. E. no 2:15:49), bet trešās dienas video šeit (N.G. no 1:55:23). Programma šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "08.10.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Valsts valoda – tas ir darbības vārds. Valsts valoda 21.gadsimta Latvijai",
+            "url": "https://www.facebook.com/watch/live/?ref=watch_permalink&v=2666766743632708"
+          },
+          {
+            "text": "šeit",
+            "url": "https://www.izm.gov.lv/lv/media/13921/download"
+          }
+        ],
+        "text": "DH VPP dalībnieki, Normunds Grūzītis (LU MII) un Marina Platonova (RTU), piedalījās Valsts valodas dienai veltītajā konferencē “Valsts valoda – tas ir darbības vārds. Valsts valoda 21.gadsimta Latvijai” . Tā bija diskusija par latviešu valodu digitālajā vidē Eiropas valodu kontekstā. Konferences programmu var apskatīt šeit, kur var redzēt arī katrā konferences daļā apspriestos jautājumus."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.07.2021–08.08.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Lībiešu vasaras universitāti (LSU 2021)",
+            "url": "http://www.livones.net/lili/lv/petnieciba/lsu-2021/"
+          }
+        ],
+        "text": "No jūlija beigām līdz augusta sākumam LU Lībiešu institūts rīkoja Lībiešu vasaras universitāti (LSU 2021) sadarbībā ar Tartu Universitāti. Tajā tika novadīti vairāki darbsemināri, kuru galvenā tematika bija digitālie humanitāri resursi, datubāzes, kā arī digitālo rīku izstrāde."
+      },
+      {
+        "type": "paragraph",
+        "text": "25.08.–29.08.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "YouTube",
+            "url": "https://www.youtube.com/watch?v=qQ-giC4g60A&ab_channel=KasiaKlessa"
+          }
+        ],
+        "text": "Rēzeknes Tehnoloģiju Akadēmija piecas dienas veica lauka darbus Aglonā kopā ar ārvalstu sadarbības partneriem. Uzdevums bija saņemt ierakstus latgaliešu valodā – gan no jauniešiem, gan vecāka gada gājuma cilvēkiem. Tika veikti audio ieraksti diktofonos un audio satura temati bija daudzpusīgi: tradīcijas, Aglonas dievkalpojums, personvārdu / mājlopu vārdu došanas noteikumi, izglītības un valodas politika utt. Video ieskats lauka darbos YouTube."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.06.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "programma",
+            "url": "https://www.clarin.lv/lv/jaunumi/54-konference-latviesu-valodas-digitalie-resursi-un-riki-izglitibai?fbclid=IwAR1ux72XYfS1i60yLovdTTvrlcEVyq_i6ZJVf2zkb5_uhVyafsHB6kdOIXI"
+          }
+        ],
+        "text": "CLARIN Latvija konference \"Latviešu valodas digitālie resursi un rīki izglītībai\" organizēja LU MII Mākslīgā intelekta laboratorija (AiLab). Vairāk par to var lasīt šeit.\nCLARIN konferences programma."
+      },
+      {
+        "type": "paragraph",
+        "text": "25.05.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "šeit",
+            "url": "http://lulfmi.lv/files/2021/jauno-petnieku-diena2021-programma.pdf"
+          }
+        ],
+        "text": "Platformā Zoom norisinājās LU LFMI organizēta konference \"Jauno pētnieku diena\". Tajā piedalījās doktorantūras studenti ar dažādām priekšlasījumu tēmām.\nProgramma apskatāma šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.05.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Liepājas Universitātes folkloras materiālu atšifrēšanas talka",
+            "url": "https://www.liepu.lv/lv/jaunumi/4154/liepajas-universitate-aicina-uz-folkloras-materialu-atsifresanas-talku"
+          },
+          {
+            "text": "garamantas.lv",
+            "url": "http://garamantas.lv/"
+          },
+          {
+            "text": "šeit",
+            "url": "https://www.liepu.lv/lv/jaunumi/4154/liepajas-universitate-aicina-uz-folkloras-materialu-atsifresanas-talku"
+          }
+        ],
+        "text": "Liepājas Universitātes folkloras materiālu atšifrēšanas talka. Liepājas Universitātes folkloras materiālu arhīvā glabājas 310 studentu iesniegti folkloras prakšu vākumi, kas vākti no 1989. gada līdz 2020. gadam.\nAr VPP projekta “Humanitāro zinātņu digitālie resursi: integrācija un attīstība” (Nr.VPP-IZM-DH-2020/1-0001) atbalstu šie folkloras materiāli tiek digitalizēti un publicēti tiešsaistē Latviešu folkloras krātuves digitālajā arhīvā garamantas.lv.\nLiepājas Universitātes studentu materiāli sakārtoti 27 kolekcijās, kur reģistrētas 24753 folkloras vienības, kas jau ievietotas digitālajā arhīvā garamantas.lv.\nVairāk šeit."
+      },
+      {
+        "type": "paragraph",
+        "text": "14.05.2021."
+      },
+      {
+        "type": "paragraph",
+        "text": "Publicēts konferences \"Digitālās humanitārās zinātnes Ziemeļvalstīs un Baltijas valstīs\" (DHN2020) pēckonferences rakstu krājums. Krājuma redaktori: Sanita Reinsone; Inguna Skadiņa; Jānis Daugavietis; Anda Baklāne."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Preface Virtualization of the Digital Humanities in the Nordic Countries 5th Conference",
+            "url": "http://ceur-ws.org/Vol-2865/preface.pdf"
+          }
+        ],
+        "text": "Anda Baklāne (LNB), Sanita Reinsone (LU LFMI) Ievada raksts 5. Digitālās humanitārās zinātnes Ziemeļvalstīs konferences vizualizācija (Preface Virtualization of the Digital Humanities in the Nordic Countries 5th Conference)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Places of Joy and Worries: Rīga Port Neighbourhoods in Facebook Photo Posts",
+            "url": "http://ceur-ws.org/Vol-2865/short4.pdf"
+          }
+        ],
+        "text": "Jāņa Daugavieša (LU LFMI) raksts par Rīgas ostas apkaimju Facebook fotogrāfijām (Places of Joy and Worries: Rīga Port Neighbourhoods in Facebook Photo Posts);"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Taking the Livonians into the Digital Space",
+            "url": "http://ceur-ws.org/Vol-2865/paper3.pdf"
+          }
+        ],
+        "text": "Valta Ernštreita un Guntas Kļavas (LU Lībiešu institūts) raksts par lībiešiem digitālajā pasaulē (Taking the Livonians into the Digital Space);"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Linked Data for Digital Humanities Scholars and Researchers: “Rainis and Aspazija” (RunA) Collection",
+            "url": "http://ceur-ws.org/Vol-2865/short10.pdf"
+          }
+        ],
+        "text": "Ulda Bojāra, Anitas Rašmanes un Anitas Goldbergas (LNB) raksts par saistītajiem datiem (Linked Data for Digital Humanities Scholars and Researchers: “Rainis and Aspazija” (RunA) Collection)."
+      },
+      {
+        "type": "paragraph",
+        "text": "11.–12.05.2021."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pirmo reizi Latvijā norisinājās 36. Starptautiskā somugristikas studentu konference IFUSCO, to organizēja un ar priekšlasījumiem tajā uzstājās LU Lībiešu institūts. Milda Ona Dailidėnaitė: Indirect imperatives in Livonian and Latvian folk songs; Annija Lazdiņa: The collection of Livonian place names by Pētõr Damberg (1909–1987); Elvīra Kalniņa: Livonian phraseology in the New Testament's (\"Ūž Testament\") 1942 edition."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Konferences programma",
+            "url": "https://drive.google.com/file/d/19XmddvRRZjklgPyjjYr7QbgdbnMwrWgV/view"
+          }
+        ],
+        "text": "Konferences programma."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Tēžu grāmata",
+            "url": "https://drive.google.com/file/d/1CTHATBt4lEfbEJ1pP4H3xEGXQYYsJ39j/view"
+          }
+        ],
+        "text": "Tēžu grāmata."
+      },
+      {
+        "type": "paragraph",
+        "text": "23.04.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "otrā sērija",
+            "url": "https://www.youtube.com/watch?v=l4k0PMmzppA"
+          }
+        ],
+        "text": "Publicēta \"Digitālās pētniecības seriāla\" otrā sērija. Anda Baklāne, Kristina Papule, Iveta Daugule-Balode u.c. LNB pāstāvji iepazīstina skatītājus ar to kā Latvijas Nacionālajā bibliotēkā norisinās periodikas digitalizācija."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.03.2021."
+      },
+      {
+        "type": "paragraph",
+        "text": "Demonstrācijus seminārs \"Digitālo resursu novadu savdabības atklāšanai, izglītībai un kultūrai\". Digitālās nedēļas 2021 laikā (24. martā 15.00–17.00) norisinājās demonstrāciju seminārs, kuru virtuāli apmeklēja vairāk nekā 110 dalībnieki. Publiskajā seminārā pētnieki demonstrēja humanitāro zinātņu digitālo resursu pielietojumu dažādiem mērķiem."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "YouTube",
+            "url": "https://youtu.be/fGS7wUnEGqU"
+          }
+        ],
+        "text": "Demonstrāciju semināra videoieraksts YouTube."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Facebook pasākums",
+            "url": "https://www.facebook.com/events/431805961482417/"
+          }
+        ],
+        "text": "Facebook pasākums."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "YouTube kanāls",
+            "url": "https://youtube.com/channel/UClqvaTZFbyHlPJp9AXnRxsg/featured"
+          }
+        ],
+        "text": "12.03.2021.\nIzveidots digitalhumanities.lv YouTube kanāls, kurā tiks ievietoti video, kas saistīti ar digitālajām humanitārajām zinātnēm Latvijā un ārzemēs."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kanāls tiek atklāts ar \"Digitālās pētniecības seriālu\". Pirmā seriāla sērija ir \"Teksta datoranalīze un vizualizācija\", kurā Latvijas Nacionālās bibliotēkas pētniece Anda un programmētājs Valdis stāsta par teksta datoranalīzi."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Aktuālas problēmas literatūras un kultūras pētniecībā",
+            "url": "https://literatura.liepu.lv/lv"
+          }
+        ],
+        "text": "10.03.2021.\nLiepājas Universitātes starptautiskajā konferencē \"Aktuālas problēmas literatūras un kultūras pētniecībā\" no plkst. 14.00 līdz 16.30 tiešsaistē notika panelis \"Humanitāro zinātņu digitālie resursi: pieredze un sadarbība\", kur ar saviem pētījumiem iepazīstināja VPP projekta dalībnieki.\nNo plkst. 17.00 līdz 19.00 norisinājās demonstrāciju seminārs un diskusija par humanitāro zinātņu digitālo resursu plašāka pielietojuma iespējām.\nDemonstrāciju daļā humanitāro zinātņu digitālo resursu veidotāji demonstrēja resursu pielietojuma piemērus un iespējas.\nDiskusijā tika aicināti dažādu jomu profesionāļi, politikas veidotāji un citi eksperti uz viedokļu apmaiņu un ideju ģenerēšanu par sadarbības virzieniem un digitālo resursu plašāka pielietojuma iespējām."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "YouTube",
+            "url": "https://www.youtube.com/watch?v=JdmZxpVNnSE&list=PLfpAVBirI9BjyEEt-IXSqemL7qQBslU8U"
+          }
+        ],
+        "text": "Prezentāciju ierakstu atskaņošanas saraksts YouTube."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "https://www.facebook.com/events/702833100390740/",
+            "url": "https://www.facebook.com/events/702833100390740/"
+          }
+        ],
+        "text": "Facebook pasākums: https://www.facebook.com/events/702833100390740/"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/02.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/03.png"
+      },
+      {
+        "type": "paragraph",
+        "text": "23.02.2021\nLU LFMI pētniece Sanita Reinsone sniedza publisku lekciju P. Stradiņa Medicīnas vēstures muzejā. Lekcijas nosaukums - \"Sabiedrības iesaiste digitālu kolekciju veidošanā: Latviešu folkloras krātuves piemērs\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "19.02.2021\nVARAM organizētajā reģionālo partneru tikšanās pasākumā LU LFMI pētniece Sanita Reinsone informēja par DH VPP semināru \"Digitālie resursi novadu savdabības atklāšanai, izglītībai un kultūrai\", kas notiks 24. martā"
+      },
+      {
+        "type": "paragraph",
+        "text": "17.–19.02.2021\nLU LFMI pētniece Sanita Reinsone piedalījās Grācas universitātes un Austrijas CLARIN organizētā seminārā \"Sentiment Analysis in Literary Studies\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "05.02.2021–21.05.2021\nRTU sadarbībā ar Linnejas Universitāti (Linnaeus University) notiek vieslekciju kurss \"Introduction to Digital Humanities\"."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Vieslekciju cikls par ievadu digitālajās humanitārajās zinātnēs",
+            "url": "https://international.rtu.lv/2021/02/01/series-of-guest-lectures-on-introduction-to-digital-humanities/"
+          }
+        ],
+        "text": "Vieslekciju cikls par ievadu digitālajās humanitārajās zinātnēs"
+      },
+      {
+        "type": "paragraph",
+        "text": "25.01.2021.\nLU LFMI organizē semināru digitālā arhīva garamantas.lv redaktoriem, kurā piedalās arī pārstāvji no LiepU un RTA."
+      },
+      {
+        "type": "paragraph",
+        "text": "14.01.2021.\nLU Latviešu valodas institūta pētnieces Liene Markus-Narvila un Sanda Rapa piedalās seminārā “Linguistic and cultural diversity: exploreAT!”, kurā konsultē Grācas Tehnoloģiju Universitātes (Graz University of Technology) studentu Georgu Veinbergeru (Georg Weinberger) maģistra darba “Development of a User Interface for an Existing Spatial Linked Data Approach for Dialect Data” izstrādē un vienlaikus apzina galvenos izlokšņu tekstu digitalizēšanas un elektroniskas apvidvārdu vārdnīcas izstrādes pamatprincipus."
+      },
+      {
+        "type": "paragraph",
+        "text": "13.01.2021.\nSadarbībā ar CLARIN Latvija notika praktiskais seminārs par resursu reģistrēšanu CLARIN repozitorijā."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Praktiskais seminārs par resursu reģistrēšanu CLARIN repozitorijā",
+            "url": "https://www.clarin.lv/lv/clarin-latvija-seminari/50-praktiskais-seminars-par-resursu-registresanu-clarin-repozitorija"
+          }
+        ],
+        "text": "Praktiskais seminārs par resursu reģistrēšanu CLARIN repozitorijā"
+      },
+      {
+        "type": "paragraph",
+        "text": "30.11.2020.\nLU Lībiešu institūta pētnieka Valta Ernštreita priekšlasījums \"Baltijas jūras somi Latvijā\" 3. virtuālais Zemgales Krieviņu saiets (Lietuva–Latvija)."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Pasākums Facebook.",
+            "url": "https://www.facebook.com/events/818354418743209"
+          }
+        ],
+        "text": "Pasākums Facebook."
+      },
+      {
+        "type": "paragraph",
+        "text": "16.11.2020.\nVirtuālas vizītes DH institūcijās – LU LFMI, RTU, LU MII, LNB, LU LI, RTA.\n(Nodevuma Nr. D3.2.5.)"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Igauņu valodas institūta seminārs \"Somugru valodu kolekcijas, korpusi un mūsu datubāžu izmantošana\"",
+            "url": "https://fennougria.ee/events/event/eki-seminar-soome-ugri-keelekogud-korpused-ja-andmebaasid-meie-kasutuses/"
+          },
+          {
+            "text": "Semināra programma",
+            "url": "https://drive.google.com/file/d/1pRvOQZHsQ7rJx68MfihKi-QdgUOkC6qG/view?usp=sharing"
+          }
+        ],
+        "text": "12.11.2020.\nLU Lībiešu institūta pētnieka Valta Ernštreita referāts \"Digital resources developed by the University of Latvia Livonian Institute\" rudens seminārā \"Soome-ugri keelekogud, korpused ja andmebaasid meie asutuses\". (Nodevuma Nr. D4.1-1-SU seminar.)\nIgauņu valodas institūta seminārs \"Somugru valodu kolekcijas, korpusi un mūsu datubāžu izmantošana\"\nSemināra programma"
+      },
+      {
+        "type": "paragraph",
+        "text": "10.11.2020.\nLU LFMI vadošās pētnieces Sanitas Reinsones priekšlasījums \"Kā \"Iesaistīties.lv\"?\".\n(Nodevuma Nr. WP5-1.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "UNESCO Pasaules zinātnes dienas diskusija: KĀ JAUNIEŠIEM IESAISTĪTIES ZINĀTNĒ?",
+            "url": "https://www.youtube.com/watch?v=Rx3Ss3tc6Ug"
+          }
+        ],
+        "text": "UNESCO Pasaules zinātnes dienas diskusija: KĀ JAUNIEŠIEM IESAISTĪTIES ZINĀTNĒ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "28.10.2020.\nLNB organizēts seminārs \"Workshop on text mining in digital libraries\", sadarbojoties ar NordPlus projektu. Piedalās Igaunijas un Lietuvas nacionālās bibliotēkas, LU Literatūras, folkloras un mākslas institūta, kā arī Ūmeo universitātes pārstāvji."
+      },
+      {
+        "type": "paragraph",
+        "text": "23.10.2020.\nLU Lībiešu institūta pētnieki Valts Ernštreits un Gunta Kļava piedalās starptautiskajā konferencē \"Digitālās humanitārās zinātnes ziemeļvalstīs\" (DHN2020) ar referātu \"Taking the Livonians into the Digital Space\".\n(Nodevuma Nr. D4.1-2-DHN2020 presentation.)"
+      },
+      {
+        "type": "paragraph",
+        "text": "20.–23.10.2020.\nLNB, LU LFMI un LU MII organizēta starptautiska konference \"Digitālās humanitārās zinātnes ziemeļvalstīs\" (DHN2020).\n(Nodevuma Nr. D4.2-1-DHN2020 conference.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "DHN2020",
+            "url": "http://dig-hum-nord.eu/conferences/dhn2020/"
+          }
+        ],
+        "text": "DHN2020"
+      },
+      {
+        "type": "paragraph",
+        "text": "Digital Approaches to Endangered Language Communities: A Nordic Perspective\" DHN2020 konferences ietvarā.\n(Nodevuma Nr. D4.2-2-DHN2020 workshop.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūta pasākuma lapa",
+            "url": "http://www.livones.net/lili/en/notikumi/pasakumi/"
+          }
+        ],
+        "text": "LU Lībiešu institūta pasākuma lapa"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Valodas un folkloras institūta",
+            "url": "https://www.isof.se/"
+          }
+        ],
+        "text": "13.10.2020.\nLU LFMI vadošās pētnieces Sanitas Reinsones lekcija \"Crowdsourcing in Practice: Digital Archives of Latvian Folklore\" Zviedrijas Valodas un folkloras institūta organizētā seminārā par sabiedrības digitālu iesaisti manuskriptu atšifrēšanā.\n(Nodevuma Nr. D3.2.2.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Tīmekļa semināru sērija par pūļa piesaisti un automātisku transkripciju",
+            "url": "https://www.isof.se/om-oss/forskning/webinar-series-on-crowdsourcing-and-automatic-transcription.html"
+          }
+        ],
+        "text": "Tīmekļa semināru sērija par pūļa piesaisti un automātisku transkripciju"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "literatura.lv",
+            "url": "http://literatura.lv"
+          }
+        ],
+        "text": "23.09.2020.\nLU LFMI literatura.lv seminārs.\n(Nodevuma Nr. D3.2.1.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Vortāla Literatura.lv piecgade",
+            "url": "http://lulfmi.lv/Literaturalv-piecgade"
+          }
+        ],
+        "text": "Vortāla Literatura.lv piecgade"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Ieskats Literatura.lv piecgades pasākumā",
+            "url": "http://lulfmi.lv/Ieskats-Literaturalv-piecgades-pasakuma"
+          }
+        ],
+        "text": "Ieskats Literatura.lv piecgades pasākumā"
+      },
+      {
+        "type": "paragraph",
+        "text": "23.09.2020.\nLU Lībiešu institūta pētnieki Valts Ernštreits un Gunta Kļava gadskārtējā Apdraudēto valodu fonda konferencē FEL24 piedalās ar referātu par pieredzi lībiešu valodas apguvē."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Tiešsaistē: Apdraudēto valodu fonda ikgadējā konference: FEL24",
+            "url": "https://www.ucl.ac.uk/hebrew-jewish/events/2020/sep/online-foundation-endangered-languages-annual-conference-fel24"
+          }
+        ],
+        "text": "Tiešsaistē: Apdraudēto valodu fonda ikgadējā konference: FEL24"
+      },
+      {
+        "type": "section",
+        "text": "Informācija par projektu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekts \"Humanitāro zinātņu digitālie resursi: integrācija un attīstība\" tiek īstenots Valsts pētījumu programmas \"Humanitāro zinātņu digitālie resursi\" ietvaros."
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta Nr.: VPP-IZM-DH-2020/1-0001"
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta īstenošana: 05.10.2020.–04.10.2022."
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta finansējums: 1 217 700 EUR"
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta finansētājs: LR Izglītības un zinātnes ministrijas Latvijas Zinātnes padome"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Latvijas Universitātes Matemātikas un informātikas institūts",
+            "url": "https://www.lumii.lv/"
+          },
+          {
+            "text": "Latvijas Universitātes Lībiešu institūts",
+            "url": "http://www.livones.net/lili/lv"
+          },
+          {
+            "text": "Latvijas Universitātes Latviešu valodas institūts",
+            "url": "http://www.lulavi.lv/"
+          },
+          {
+            "text": "Rēzeknes Tehnoloģiju akadēmija",
+            "url": "https://www.ru.lv/"
+          },
+          {
+            "text": "Liepājas Universitāte",
+            "url": "https://www.liepu.lv/lv"
+          },
+          {
+            "text": "Latvijas Kultūras akadēmija",
+            "url": "https://lka.edu.lv/lv/"
+          },
+          {
+            "text": "Rīgas Tehniskā universitāte",
+            "url": "https://www.rtu.lv/"
+          },
+          {
+            "text": "Latvijas Nacionālā bibliotēka",
+            "url": "https://www.lnb.lv/"
+          }
+        ],
+        "text": "Projekta partneri: Latvijas Universitātes Literatūras, folkloras un mākslas institūts, Latvijas Universitātes Matemātikas un informātikas institūts, Latvijas Universitāte (Latvijas Universitātes Lībiešu institūts un Latvijas Universitātes Latviešu valodas institūts), Rēzeknes Tehnoloģiju akadēmija, Liepājas Universitāte, Latvijas Kultūras akadēmija, Rīgas Tehniskā universitāte, Latvijas Nacionālā bibliotēka"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection#6c08042c0019000a010542001a"
+          }
+        ],
+        "text": "Kontaktinformācija: [email protected]\nProjekta vadītāja: Sanita Reinsone"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kopsavilkums"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta mērķis ir nodrošināt līdzsvarotu un daudzveidīgu programmu, lai (1) sniegtu atbalstu esošo humanitāro zinātņu digitālo resursu un rīku attīstībai, novēršot nevienādu attīstību un sekmējot datu un izstrādāto risinājumu atkārtotu izmantošanu; (2) novērstu digitālo resursu fragmentāciju un nevajadzīgu dublēšanos, radot pamatu produktīvai sadarbībai starp institūcijām, kas nodarbojas ar līdzīgu datu vākšanu un glabāšanu; (3) nodrošinātu plašāku redzamību un publisku piekļuvi resursiem, kā arī radītu risinājumu, kas nodrošina virspusēju sasaisti starp dažādu nozaru resursiem; (4) izzinātu dažādu mērķauditoriju viedokli par digitālo resursu izmantošanu, lai sekmīgāk pielāgotu resursus dažādām mērķgrupām; (5) sekmētu digitālo resursu pielietojumu izglītībā un veicināt digitālo humanitāro zinātņu attīstību Latvijā un (6) izstrādātu rekomendācijas humanitāro zinātņu digitālo resursu un rīku veidotājiem, politikas veidotājiem, pētniekiem un citām mērķgrupām. Lai sasniegtu šos mērķus, projektā tiek iesaistītas vadošās pētniecības, augstākās izglītības un kultūras institūcijas, kas izstrādā humanitāro zinātņu digitālos resursus un rīkus, kā arī īsteno izglītības programmas un veic pētniecību digitālajās humanitārajās zinātnēs. 24 mēnešu laikā piecas starpinstitucionālas darba grupas īstenos programmu, kas sniegs būtisku un pozitīvu ietekmi uz digitālo humanitāro zinātņu resursu un rīku attīstību un ievērojami sekmēs kvalitatīvu digitālo humanitāro zinātņu attīstību Latvijā."
+      },
+      {
+        "type": "title",
+        "text": "Humanitāro zinātņu digitālie resursi: integrācija un attīstība"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/04.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "https://lzp.gov.lv/wp-content/uploads/2020/11/vienkarss_bez_laukuma_rgb_v_LV-41-copy-300x300.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/05.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/06.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/07.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/08.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/09.png"
+      },
+      {
+        "type": "image",
+        "alt": "Rēzeknes Tehnoloģiju akadēmija‌ - maic-madona.lv",
+        "src": "https://www.madona.lv/izglitiba/lv/box/news/1464823799-1464831832.b.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/10.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "https://upload.wikimedia.org/wikipedia/lv/thumb/f/fd/RTU_logo_2017.svg/1232px-RTU_logo_2017.svg.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/11.png"
+      },
+      {
+        "type": "section",
+        "text": "Projekta institūcijas"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/12.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/13.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/dh-vpp/14.png"
+      }
+    ]
+  },
+  "en": {
+    "id": "dh-vpp",
+    "acronym": "DH VPP",
+    "years": "2020–2022",
+    "status": "completed",
+    "title": "Digital Resources for the Humanities: Integration and Development",
+    "description": "A national research programme integrating digital resources, strengthening research infrastructure and developing new tools.",
+    "tags": [
+      "Digital resources",
+      "Infrastructure"
+    ],
+    "image": "/assets/projects/dh-vpp.jpg",
+    "imageStyle": "logo",
+    "order": 6,
+    "detail_enabled": true,
+    "detail_title": "Digital Resources for the Humanities: Integration and Development",
+    "blocks": [
+      {
+        "type": "section",
+        "text": "Chronicle of events"
+      },
+      {
+        "type": "paragraph",
+        "text": "15.10.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LETONICA",
+            "url": "http://lulfmi.lv/files/letonica/Letonica_47.pdf"
+          }
+        ],
+        "text": "The special issue of the Scopus-indexed journal LETONICA focusing on digital humanities in Latvia is published. Editors: Sandis Laime (ILFA) and Anda Baklāne (NLL)"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/01.jpeg"
+      },
+      {
+        "type": "paragraph",
+        "text": "15.10.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Shifts in language and culture: computational approaches to variation and change",
+            "url": "https://dh.org.ee/events/dhe2022/"
+          }
+        ],
+        "text": "Anda Baklāne (NLL) participates in the 8th Estonian Digital Humanities Conference \"Shifts in language and culture: computational approaches to variation and change\" giving a presentation \"Semantic Domains of Fire and Ice in Latvian 20th-Century Poetry: Comparison of Manual Annotation of Metaphors and word2vec Word Associations\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "06.-07.10.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Human Language Technologies - the Baltic Perspective",
+            "url": "https://hlt2022.tilde.eu/conference"
+          }
+        ],
+        "text": "10th international conference \"Human Language Technologies - the Baltic Perspective\" takes place"
+      },
+      {
+        "type": "paragraph",
+        "text": "05.10.2022"
+      },
+      {
+        "type": "paragraph",
+        "text": "The final seminar of the project “Digital Resources for Humanities: Integration and Development” takes place at the National Library of Latvia"
+      },
+      {
+        "type": "paragraph",
+        "text": "04.10.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "The workshop \"Digital Resources for Linguists\" takes place. It is jointly organized by the University of Latvia's Institute of Latvian Language and the Institute of Mathematics and Computer Sciences."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.09.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ieva Ančevska (LiepU) participates in the European Researchers' Night 2022 event \"Open Faculty of Humanities and Arts\" at Liepāja University. Digital resources for humanities presented."
+      },
+      {
+        "type": "paragraph",
+        "text": "29.09.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Challenges of the Era: Environment, Security, Inclusion",
+            "url": "https://www.lu.lv/notikumi/diena/notikums/e/lu-jubilejas-konference-laikmeta-izaicinajumi-vide-drosiba-ieklautiba/"
+          }
+        ],
+        "text": "Inguna Skadiņa (MII) participates in the anniversary conference of the University of Latvia \"Challenges of the Era: Environment, Security, Inclusion\", giving a presentation \"Latvian Language in the Digital Era\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "21.09.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Prehistoric, ancient and medieval medicine: new perspectives and challenges for the twenty first century\"",
+            "url": "https://udl.lf1.cuni.cz/en/prehistoric-ancient-and-medieval-medicine-new-perspectives-and-challenges-for-the-twenty-first-century-21st-23rd-september-2022-copy"
+          }
+        ],
+        "text": "Ieva Ančevska (LiepU) participated in the conference \"Prehistoric, ancient and medieval medicine: new perspectives and challenges for the twenty first century\" with the presentation \"Healing places in Latvian healing tradition – throughout history and nowadays\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "25.-29.07.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "The 4th Baltic Summer School of Digital Humanities was organised by the LNB, LU LFMI and LU MII, theme was \"Essentials of News Data Mining\". The summer school programme is available here."
+      },
+      {
+        "type": "paragraph",
+        "text": "28.-30.06.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "LiepU under the leadership of Ieva Ančevska organised a folklore and ethnography data collection fieldwork and a summer school in Pāvilosta."
+      },
+      {
+        "type": "paragraph",
+        "text": "23.06.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "13th Edition of its Language Resources and Evaluation Conference ",
+            "url": "https://lrec2022.lrec-conf.org/en/"
+          },
+          {
+            "text": "here",
+            "url": "https://lrec2020.lrec-conf.org/media/filer_public/85/25/8525e46e-fa71-4b94-9142-e6876ff99f83/day3.htm"
+          }
+        ],
+        "text": "Representatives of the LU MII and the LNB (Baiba Saulīte, Roberts Darģis, Normunds Grūzītis, Ilze Auziņa, Kristīne Levāne-Petrova, Lauma Pretkalniņa, Laura Rituma, Pēteris Paikens, Artūrs Znotiņš, Laine Strankale, Kristīne Pokratniece, Ilmārs Poikāns, Guntis Barzdins, Anda Baklāne, Valdis Saulespurēns) participated in the 13th Edition of its Language Resources and Evaluation Conference in Marseille (France) with a poster presentation \"Latvian National Corpora Collection – Korpuss.lv\".\nThe conference programme is available here."
+      },
+      {
+        "type": "paragraph",
+        "text": "16.-17.06.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Regional Languages in Education: from Literature towards Literacy\"",
+            "url": "https://ltg.korpuss.rta.lv/en/conference-on-literacy-of-regional-languages/"
+          },
+          {
+            "text": "here",
+            "url": "https://ltg.korpuss.rta.lv/en/conference-program/"
+          }
+        ],
+        "text": "RTA organised the international conference \"Regional Languages in Education: from Literature towards Literacy\". The conference programme is available here.\nPresentations by project participants:"
+      },
+      {
+        "type": "list_item",
+        "text": "Antra Kļavinska (RTA) \"Korpuspratība latgaliešu valodas mācību procesā: īpašvārdu apguves iespējas\";"
+      },
+      {
+        "type": "list_item",
+        "text": "Angelika Juško-Štekele (RTA) \"Korpuspratības iespējas folkloras izpratnes diagnostikā Latgales kultūrtelpā\""
+      },
+      {
+        "type": "list_item",
+        "text": "Sanita Martena (RTA) \"Place-based education: kod pogosts kliust par vuiceibu klasi i korpuss – par pogostu\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "14.06.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "http://lulfmi.lv/en/public-spaces-stuart-dunn"
+          }
+        ],
+        "text": "LU LFMI in collaboration with RTU organised a seminar \"Public spaces: new forms of digital discourse(?)\" by Stuart Dunn.\nMore about the seminar here."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.-28.05.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "The 28th Biennial AABS Conference“Baltic Studies at a Crossroads”",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs22/"
+          },
+          {
+            "text": "\"Digital Humanities and Language Technology\" ",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs22/index.php?cmd=Online+Program+View+Session&selected_session_id=1988912&PHPSESSID=rf304bn9jdkd3q2jelv6fktl5k"
+          }
+        ],
+        "text": "The 28th Biennial AABS Conference“Baltic Studies at a Crossroads” session \"Digital Humanities and Language Technology\" was attended by:"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Valts Ernštreits (LU Lībiešu institūts ) \"Digital Resources in the Service of the Livonians – an Indigenous People of the Baltics\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Normunds Grūzītis (LU MII) \"Latvian Language Resources for Cross-Lingual Language Technology and Digital Humanities\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sanita Reinsone, Sandis Laime (LU LFMI) \"On History and Development Perspectives of the Digital Archive of Latvian Folklore 'garamantas.lv'\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Jānis Daugavietis, Ilona Kunda, Ance Kristāla, Agnese Karlsone (LU LFMI) \"Who created the Latvian DH tools and resources and why?\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Activizing heritage through digitalization, exhibition, and interdisciplinary research\"",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs22/index.php?cmd=Online+Program+View+Session&selected_session_id=1964138&PHPSESSID=rf304bn9jdkd3q2jelv6fktl5k"
+          },
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          }
+        ],
+        "text": "The session \"Activizing heritage through digitalization, exhibition, and interdisciplinary research\" was attended by Anda Baklāne (LNB) with presentation \" Digital research services at the National Library of Latvia: from digital collections to data mining \"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Digital Resources and Tools for Humanities and Social Sciences: Latvia\"",
+            "url": "https://convention2.allacademic.com/one/aabs/aabs22/index.php?program_focus=view_session&selected_session_id=1924345&cmd=online_program_direct_link&sub_action=online_program"
+          }
+        ],
+        "text": "The session \"Digital Resources and Tools for Humanities and Social Sciences: Latvia\" was attended by:"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Normunds Grūzītis (LU MII) \"Language resources & processing tools: korpuss.lv, tezaurs.lv, nlp.ailab.lv, ruta.ailab.lv\";"
+      },
+      {
+        "type": "list_item",
+        "text": "Sanita Martena (RTA) \"Latgalian corpora: MuLa.lv, MuLaR.rta.lv\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Valts Ernštreits, Gunta Kļava (LU Lībiešu institūts) \"Cluster of digital resources for Livonian language and culture: livonian.tech\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          }
+        ],
+        "text": "Anda Baklāne (LNB) \"Latvian Prose Counter: proza.lnb.lv\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sandis Laime (LU LFMI) \"Digital Archive of Latvian Folklore: garamantas.lv\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sanita Reinsone (LU LFMI) \"Citizen science and crowdsourcing platform: iesaisties.lv\";"
+      },
+      {
+        "type": "list_item",
+        "text": "Sanda Rapa (LU LaVI) \"Digital platform for a collaborative collection of regional words: apvidvardi.lu.lv\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.03.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "\"Language and Culture in the Digital Age / Valoda un kultūra digitālajā laikmetā\"",
+            "url": "https://dhlv.mozello.com/events/params/post/4016046/language-and-culture-in-the-digital-age"
+          },
+          {
+            "text": "video",
+            "url": "https://www.youtube.com/playlist?list=PLfpAVBirI9Bi6P_EWzfDFrACayVP8GE3U"
+          }
+        ],
+        "text": "LU LFMI and LU Lībiešu institūts hosted the session of the 80th International Conference of the University of Latvia \"Language and Culture in the Digital Age / Valoda un kultūra digitālajā laikmetā\" (video). Session was attended by several DH VPP participants:"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Inguna Skadiņa ( LU MII ) \"Latvian language in the digital age: recent steps towards digital language equality\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Valts Ernštreits ( LU Lībiešu institūts ) \"What digital technologies does the Livonian need?\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Everita Andronova, Anna Frīdenberga, Lauma Pretkalniņa, Renāte Siliņa-Piņķe, Elga Skrūzmane, Anta Trumpa, Pēteris Vanags (LU MII and LU LaVI) \" The pains and gains of modernization of the Corpus of early written Latvian ‘SENIE’ \";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Milda Ona Dailidėnaitė (LU Lībiešu institūts) \"Livonian jussive and concession\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Haralds Matulis (LU LFMI) \"Categorization of diaries by their length: number of years, entries count, entries length\";"
+      },
+      {
+        "type": "list_item",
+        "text": "Ieva Kaija Ozola (LiepU) \"From handwriting to digital media: the maze of students' works\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.-25.03.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "video",
+            "url": "https://literatura.liepu.lv/video/92/geografiska-telpa-digitala-kartesana-un-sieviesu-rakstniecibasvesture#video-title"
+          },
+          {
+            "text": "video",
+            "url": "https://literatura.liepu.lv/video/112/izdzivosanas-speks-un-dzives-vertibas-liepajas-universitatesfolkloras-arhiva-dzivesstastos#video-title"
+          },
+          {
+            "text": "Programme",
+            "url": "https://www.liepu.lv/uploads/dokumenti/konferences/APLKP%202022%20programma_08.03.2022.pdf"
+          }
+        ],
+        "text": "The 28th international academic conference \"Current issues in research of literature and culture\" was attended by Eva Eglāja-Kristsone, Zita Kārkla (LU LFMI) with the presentation \"Ģeogrāfiskā telpa, digitālā kartēšana un sieviešu rakstniecības vēsture\" (video) and Ieva Ančevska (LiepU) with the presentation \"Izdzīvošanas spēks un dzīves vērtības Liepājas Universitātes folkloras arhīva dzīvesstāstos\" (video). Programme."
+      },
+      {
+        "type": "paragraph",
+        "text": "21.03.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "iesaisties.lv",
+            "url": "http://iesaisties.lv/"
+          }
+        ],
+        "text": "In the discussion “Open Science in Latvia” Sanita Reinsone (LU LFMI) told about the iesaisties.lv iniciative."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "video",
+            "url": "https://fb.watch/dzaIVtb_vO/"
+          }
+        ],
+        "text": "Discussion video."
+      },
+      {
+        "type": "paragraph",
+        "text": "17.-18.03.2022."
+      },
+      {
+        "type": "paragraph",
+        "text": "The 6th Digital Humanities in the Nordic and Baltic Countries Conference was attended by several DH VPP participants:"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          }
+        ],
+        "text": "Anda Baklāne, Valdis Saulespurēns (LNB) with presentation \"Detection of the target domain of conceptual metaphors in Latvian poetry: exploring the effectiveness of Word2vec and BERT models\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Haralds Matulis, Sanita Reinsone, Ilze Ļaksa- Timinska (LU LFMI) with presentation \"Automatic Detection of Dates in the Corpus of Diaries\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Jānis Daugavietis (LU LFMI) with presentation \"Building Latvian DH tools and resources: Rationale and typical practices\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Everita Andronova, Anna Frīdenberga, Lauma Pretkalniņa, Renāte Siliņa-Piņķe, Elga Skrūzmane, Anta Trumpa, Pēteris Vanags (LU MII and LU LaVI) with presentation \"User-friendly search possibilities for the early Latvian texts: challenges posed by automatic conversion\";"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          }
+        ],
+        "text": "Milda Dailidėnaitė, Valts Ernštreits, Gunta Kļava (LU Lībiešu institūts) with presentation \"Latvian prefixes in Livonian and digital tools to sort them out\"."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://dhnb.eu/wp-content/uploads/2022/03/DHNB-2022-program_FINAL.pdf"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Book of abstracts",
+            "url": "https://dhnb.eu/wp-content/uploads/2022/03/DHNB2022_book_of_abstracts.pdf"
+          }
+        ],
+        "text": "Book of abstracts."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.01.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "XXXII Zinātniskie lasījumi",
+            "url": "https://lasijumi.du.lv/en"
+          }
+        ],
+        "text": "Inguna Daukste-Silasproģe (LU LFMI) with presentation \"\"Rakstīšana ir daļa no elpošanas\": ieskats dzejnieces Annas Dagdas dienasgrāmatās\" took place in the conference XXXII Zinātniskie lasījumi of Faculty of Humanities of University of Daugavpils."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://lasijumi.du.lv/files/HF_XXXII_Zin_las_2022_programma+.pdf"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "paragraph",
+        "text": "12.01.2022."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          },
+          {
+            "text": "korpuss.lv",
+            "url": "http://korpuss.lv/"
+          }
+        ],
+        "text": "Baiba Saulīte and Ilze Auziņa (LU MII) took place in the CLARIN-LV seminar \"Latviešu valodas teksta un runas korpusi vietnē korpuss.lv\"."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://www.clarin.lv/lv/clarin-latvija-seminari/63-praktiskais-seminars-par-par-korpuss-lv-vietne-pieejamajiem-korpusiem"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "paragraph",
+        "text": "20.12.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sanita Reinsone (LU LFMI) with lection \"Pūļiesaiste jeb digitālā līdzdalība\" as the lecturer took place in the educational program \"Open science and scientific communication\" of the National Library of the Latvia."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://www.lnb.lv/sites/default/files/media/lnb-macibu-centrs/76h_Atverta_zinatne_un_zinatnes_komunikacija.pdf"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "paragraph",
+        "text": "01.-03.12.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.com/institucijas/lnb/"
+          },
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "\"Theatrum Libri: The Press, Reading and Dissemination in Early Modern Europe\"",
+            "url": "https://www.google.com/url?q=https://www.lnb.lt/en/news/7855-international-scientific-conference-theatrum-libri-the-press-reading-and-dissemination-in-early-modern-europe&sa=D&source=editors&ust=1654806027278290&usg=AOvVaw2IcjsgwPd21Ko1aCHZ6Pnr"
+          }
+        ],
+        "text": "Anda Baklāne (LNB) with keynote presentation \"Digital Humanities Network in Latvia: Organizations, Initiatives, and Resources\" and Sanita Reinsone (LU LFMI) with presentation \"Participatory digital heritage: values, meanings, and practices\" took place in the conference \"Theatrum Libri: The Press, Reading and Dissemination in Early Modern Europe\""
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://www.lnb.lt/media/public/documents/Theatrum-libri-konferencija-programa-EN.pdf"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "paragraph",
+        "text": "01.12.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "The Lutsi Primer: A Tool for South Estonian Language and Culture Revival in eastern Latvia",
+            "url": "https://drive.google.com/file/d/13Nr0SvY8eIoV9avstHCLWUlVjNuZUQEd/view?usp=sharing"
+          },
+          {
+            "text": "A nyelvjárások írott formái – hagyomány, helyzetkép és fejlesztési lehetőségek ",
+            "url": "https://magyarnemzet.hu/kultura/2021/12/nyelvjarasaiban-is-el-a-nemzet"
+          }
+        ],
+        "text": "Uldis Balodis (LU Lībiešu institūts) with presentation \"The Lutsi Primer: A Tool for South Estonian Language and Culture Revival in eastern Latvia\" took place in the conference \"A nyelvjárások írott formái – hagyomány, helyzetkép és fejlesztési lehetőségek = The tradition, the state of art and the future possibilities of the written dialects\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "27.–28.11.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "INITIUM",
+            "url": "https://konference.lusp.lv/"
+          },
+          {
+            "text": "Lībiešu frazeoloģismi 1942. gada “Ūž Testament” tulkojumā",
+            "url": "https://drive.google.com/file/d/135QOIxQyoHnKnKyHKKtIKSL-Gruehf93/view?usp=sharing"
+          }
+        ],
+        "text": "Elvīra Kalniņa (LU Lībiešu institūts) took place in student scientific conference of UL \"INITIUM\" with presentation\" Lībiešu frazeoloģismi 1942. gada “Ūž Testament” tulkojumā \"."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "video",
+            "url": "https://konference.lusp.lv/konference-2021/"
+          }
+        ],
+        "text": "Conference video."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://konference.lusp.lv/programma/"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "paragraph",
+        "text": "08.11.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          }
+        ],
+        "text": "Sanita Reinsone (LU LFMI) with keynote presentation \"Creating a New Autobiography Collection: Digital Archiving and Public Involvement\" took place in SAMLA international conference of the University of Bergen in Norway."
+      },
+      {
+        "type": "paragraph",
+        "text": "05.11.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "International Research Conference of the Latvian Academy of Culture: “Cultural crossroads XV”",
+            "url": "https://lka.edu.lv/en/research/conferences/annual-conferences/international-research-conference-culture-crossroads/"
+          }
+        ],
+        "text": "International Research Conference of the Latvian Academy of Culture: “Cultural crossroads XV” was attented by Ieva Ančevska (LIepU) with presentation \"Tautas ārstniecības materiāli Liepājas Universitātes studentu folkloras vākumos: īpašās vērtības un aktuālie atradumi\" (in seminar format)."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://drive.google.com/file/d/1fhi0uodC1RYnnBTxaDsLy7Fm376oWrSk/view"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Book of abstracts",
+            "url": "https://drive.google.com/file/d/1mk0AsUrvpHpnwKWaSgBvYbyvZloFl4YZ/view?usp=sharing"
+          }
+        ],
+        "text": "Book of abstracts."
+      },
+      {
+        "type": "paragraph",
+        "text": "22.–23.10.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.com/institucijas/lulfmi/"
+          },
+          {
+            "text": "8th Baltic Student Conference “Bridges in the Baltics”",
+            "url": "https://sisu.ut.ee/balticbridge/vilnius-2021"
+          }
+        ],
+        "text": "Elvīra Kalniņa (LU Lībiešu institūts) and Madara Eversone (LU LFMI) took part in the 8th Baltic Student Conference “Bridges in the Baltics”. Participants of DH VPP gave presentations: \"Livonian phraseology in “Ūž Testament” 1942 edition\" and \"Travel Map of Soviet Latvian Writers (the 70s and 80s of the 20th century)\"."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://sisu.ut.ee/sites/default/files/balticbridge/files/bb_final_programme.pdf"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Book of abstracts",
+            "url": "https://sisu.ut.ee/sites/default/files/balticbridge/files/bridges-in-the-baltics_abstracts_final.pdf"
+          }
+        ],
+        "text": "Book of abstracts."
+      },
+      {
+        "type": "paragraph",
+        "text": "13.-15.10.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.com/institucijas/lili/"
+          },
+          {
+            "text": "LU MII",
+            "url": "https://dhlv.mozello.com/institucijas/ailab/"
+          }
+        ],
+        "text": "Valts Ernštreits (LU Lībiešu institūts) with presentation \"Livonian as a source for better understanding Baltic languages: opportunities and challenges\" and Normunds Grūzītis (LU MII) with keynote presentation \"Latviešu valodas resursu integrācija daudzvalodu datu kopās\" took part in the conference \"XIII Starptautiskais baltistu kongress\"."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "video",
+            "url": "https://www.facebook.com/latvijasuniversitate/videos/2977447352573667"
+          }
+        ],
+        "text": "1st day conference video."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "video",
+            "url": "https://www.facebook.com/lvinstituts/posts/2980591182207651"
+          }
+        ],
+        "text": "2nd day conference video."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Programme",
+            "url": "https://www.baltistukongress.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Konferences/baltisti/Baltistu_kongresa_programma.pdf"
+          }
+        ],
+        "text": "Programme."
+      },
+      {
+        "type": "paragraph",
+        "text": "08.10.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "RTU",
+            "url": "https://dhlv.mozello.lv/institucijas/rtu/"
+          },
+          {
+            "text": "State language – it is a verb. The state language for the 21st century Latvia",
+            "url": "https://www.facebook.com/watch/live/?ref=watch_permalink&v=2666766743632708"
+          },
+          {
+            "text": "here",
+            "url": "https://www.izm.gov.lv/lv/media/13921/download"
+          }
+        ],
+        "text": "Participants of DH VPP, Normunds Grūzītis (IMCS, UL) and Marina Platonova (RTU), took part in the conference dedicated to the State Language Day “State language – it is a verb. The state language for the 21st century Latvia”. It was a discussion about the Latvian language in the digital environment in the context of European languages. The conference programme can be viewed here, where you can also see the questions discussed in each part of the conference."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.07.2021–08.08.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Livonian Summer University (LSU 2021)",
+            "url": "http://www.livones.net/lili/lv/petnieciba/lsu-2021/"
+          }
+        ],
+        "text": "From the end of July to the beginning of August, the UL Livonian Institute organised the Livonian Summer University (LSU 2021) in cooperation with the University of Tartu. A number of workshops were held, focusing on digital humanitarian resources, databases and the development of digital tools."
+      },
+      {
+        "type": "paragraph",
+        "text": "25.08.–29.08.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "YouTube",
+            "url": "https://www.youtube.com/watch?v=qQ-giC4g60A&ab_channel=KasiaKlessa"
+          }
+        ],
+        "text": "Rēzekne Academy of Technologies performed fieldwork in Aglona together with foreign cooperation partners for five days. The task was to have recordings of Latgalian – both from young people and the elderly. Audio recordings were made on dictaphones and the topics of the audio content were multifaceted: traditions, rules for giving personal names and naming livestock, education and language policy, etc. Overview of the fieldwork on YouTube."
+      },
+      {
+        "type": "paragraph",
+        "text": "02.06.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "https://dhlv.mozello.lv/notikumi/params/post/3012807/clarin-latvija-konference-latviesu-valodas-digitalie-resursi-riki-izglitibai?fbclid=IwAR3n8dSg-wKiFGgKc_aMMcu4_TSfcflWJY_ZgU5sk7JfOe5PvN0dUFSXX0M"
+          }
+        ],
+        "text": "CLARIN Latvia conference \"Latvian Language Digital Resources and Tools for Education\" was organised by IMCS UL, Artificial Intelligence Laboratory (AiLab). You can read more here."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "programme",
+            "url": "https://www.clarin.lv/lv/jaunumi/54-konference-latviesu-valodas-digitalie-resursi-un-riki-izglitibai?fbclid=IwAR1ux72XYfS1i60yLovdTTvrlcEVyq_i6ZJVf2zkb5_uhVyafsHB6kdOIXI"
+          }
+        ],
+        "text": "CLARIN conference programme."
+      },
+      {
+        "type": "paragraph",
+        "text": "25.05.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "here",
+            "url": "http://lulfmi.lv/files/2021/jauno-petnieku-diena2021-programma.pdf"
+          }
+        ],
+        "text": "The conference \"Young Researchers' Day\" organized by LU LFMI took place on the Zoom platform. It was attended by doctoral students with various lecture topics.\nConerence programme here."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.05.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Liepāja University folklore joint deciphering work",
+            "url": "https://www.liepu.lv/lv/jaunumi/4154/liepajas-universitate-aicina-uz-folkloras-materialu-atsifresanas-talku"
+          },
+          {
+            "text": "garamantas.lv",
+            "url": "http://garamantas.lv/"
+          },
+          {
+            "text": "here",
+            "url": "https://www.liepu.lv/lv/jaunumi/4154/liepajas-universitate-aicina-uz-folkloras-materialu-atsifresanas-talku"
+          }
+        ],
+        "text": "Liepāja University folklore joint deciphering work. The Folklore Materials Archive of Liepāja University contains collections of folklore practices submitted by 310 students, which were collected from 1989 to 2020.\nWith the support of VPP project “Digital Resources for Humanities: Integration and Development” (No.VPP-IZM-DH-2020/1-0001) these folklore materials are digitized and published online in the digital archive of the Latvian Folklore Repository garamantas.lv.\nThe materials of Liepāja University students are arranged in 27 collections, where 24753 folklore items have been registered, which have already been placed in the digital archive garamantas.lv.\nRead more here."
+      },
+      {
+        "type": "paragraph",
+        "text": "14.05.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Post-proceedings for the 5th Conference Digital Humanities in the Nordic Countries (DHN 2020) ",
+            "url": "http://ceur-ws.org/Vol-2865/"
+          }
+        ],
+        "text": "Post-proceedings for the 5th Conference Digital Humanities in the Nordic Countries (DHN 2020) have been published. Editors of the publication were Sanita Reinsone; Inguna Skadiņa; Jānis Daugavietis; Anda Baklāne."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.lv/institucijas/lnb/"
+          },
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.lv/institucijas/lulfmi/"
+          },
+          {
+            "text": "Preface Virtualization of the Digital Humanities in the Nordic Countries 5th Conference",
+            "url": "http://ceur-ws.org/Vol-2865/preface.pdf"
+          }
+        ],
+        "text": "Anda Baklāne (LNB), Sanita Reinsone (LU LFMI) – Preface Virtualization of the Digital Humanities in the Nordic Countries 5th Conference;"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU LFMI",
+            "url": "https://dhlv.mozello.lv/institucijas/lulfmi/"
+          },
+          {
+            "text": "Places of Joy and Worries: Rīga Port Neighbourhoods in Facebook Photo Posts",
+            "url": "http://ceur-ws.org/Vol-2865/short4.pdf"
+          }
+        ],
+        "text": "Jāņa Daugavieša (LU LFMI) – Places of Joy and Worries: Rīga Port Neighbourhoods in Facebook Photo Posts;"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LU Lībiešu institūts",
+            "url": "https://dhlv.mozello.lv/institucijas/lili/"
+          },
+          {
+            "text": "Taking the Livonians into the Digital Space",
+            "url": "http://ceur-ws.org/Vol-2865/paper3.pdf"
+          }
+        ],
+        "text": "Valta Ernštreita un Guntas Kļavas (LU Lībiešu institūts) – Taking the Livonians into the Digital Space;"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "LNB",
+            "url": "https://dhlv.mozello.lv/institucijas/lnb/"
+          },
+          {
+            "text": "Linked Data for Digital Humanities Scholars and Researchers: “Rainis and Aspazija” (RunA) Collection",
+            "url": "http://ceur-ws.org/Vol-2865/short10.pdf"
+          }
+        ],
+        "text": "Ulda Bojāra, Anitas Rašmanes un Anitas Goldbergas (LNB) – Linked Data for Digital Humanities Scholars and Researchers: “Rainis and Aspazija” (RunA) Collection."
+      },
+      {
+        "type": "paragraph",
+        "text": "11.–12.05.2021."
+      },
+      {
+        "type": "paragraph",
+        "text": "For the first time the 36th International Finno-Ugric Students' Conference took place in Latvia (online), UL Livonian Institute was not only one of the organising institutes, but also took part in the readings. Milda Ona Dailidėnaitė: Indirect imperatives in Livonian and Latvian folk songs; Annija Lazdiņa: The collection of Livonian place names by Pētõr Damberg (1909–1987); Elvīra Kalniņa: Livonian phraseology in the New Testament's (\"Ūž Testament\") 1942 edition."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Conference programme",
+            "url": "https://drive.google.com/file/d/19XmddvRRZjklgPyjjYr7QbgdbnMwrWgV/view"
+          }
+        ],
+        "text": "Conference programme."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Book of Abstracts",
+            "url": "https://drive.google.com/file/d/1CTHATBt4lEfbEJ1pP4H3xEGXQYYsJ39j/view"
+          }
+        ],
+        "text": "Book of Abstracts."
+      },
+      {
+        "type": "paragraph",
+        "text": "23.04.2021."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "The second episode",
+            "url": "https://www.youtube.com/watch?v=l4k0PMmzppA"
+          }
+        ],
+        "text": "The second episode for the \"Digital Humanities Series\" has been published. Anda Baklāne, Kristina Papule, Iveta Daugule-Balode and other representatives of the National Library of Latvia acquaint the audience with the digitalisation of periodicals at the National Library of Latvia."
+      },
+      {
+        "type": "paragraph",
+        "text": "24.03.2021.\n\"Digital resources for region uniqueness discovery, education and culture\". During the Digital Week 2021 (On March 24, 15:00–17:00), a demonstration seminar took place, which was virtually attended by more than 110 participants. In the public seminar, researchers demonstrated the use of digital resources in the humanities for a variety of purposes."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "YouTube",
+            "url": "https://youtu.be/fGS7wUnEGqU"
+          }
+        ],
+        "text": "Video recording of the demonstration seminar on YouTube."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Facebook event",
+            "url": "https://www.facebook.com/events/431805961482417/"
+          }
+        ],
+        "text": "Facebook event."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "YouTube channel",
+            "url": "https://youtube.com/channel/UClqvaTZFbyHlPJp9AXnRxsg/featured"
+          }
+        ],
+        "text": "12.03.2021.\nA YouTube channel for Digitalhumanities.lv has been created. Videos related to digital humanities in Latvia and abroad will be posted there."
+      },
+      {
+        "type": "paragraph",
+        "text": "The first video on the channel is \"Computer analysis and visualization of text\", which is the first episode from the \"Digital Humanities Series\". In the video National Library of Latvia invites everyone to listen to the researcher Anda and programmer Valdis talk about computer text analysis."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Current issues in research of literature and culture",
+            "url": "https://literatura.liepu.lv/lv"
+          }
+        ],
+        "text": "10.03.2021.\nDuring the Liepāja University 27th international conference \"Current issues in research of literature and culture\" the digital humanities panel \"Digital Resources of the Humanities: Experience and Cooperation\" took place on March 10 from 14:00 until 16:30. Duritng the online conference participants of the DRH-ID introduced the participators with their research.\nFrom 17:00 until 19:00 a demonstration seminar and discussion on the wider use of digital resources in the humanities.\nIn the demonstration part, the creators of digital resources of the humanities demonstrated examples and possibilities of resource use.\nDuring the discussion, professionals from various fields, policy makers and other experts were invited to exchange views and generate ideas on cooperation directions and opportunities for wider use of digital resources."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "YouTube",
+            "url": "https://www.youtube.com/watch?v=JdmZxpVNnSE&list=PLfpAVBirI9BjyEEt-IXSqemL7qQBslU8U"
+          }
+        ],
+        "text": "The playlist of the presentations on YouTube."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Facebook event",
+            "url": "https://www.facebook.com/events/702833100390740/"
+          }
+        ],
+        "text": "Facebook event."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/02.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/03.png"
+      },
+      {
+        "type": "paragraph",
+        "text": "23.02.2021\nResearch Sanita Reinsone of UL ILFA gave a public lecture at Paul Stradins Museum of the History of Medicine. The title of the lecture was \"Public Involvement in the Creation of Digital Collections: An Example of a Latvian Folklore Repository\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "19.02.2021\nAt the meeting of regional partners organized by the Ministry of Environmental Protection and Regional Development, UL ILFA researcher Sanita Reinsone informed about the VPP DRH-ID seminar \"Digital resources for region uniqueness discovery, education and culture\", which will take place on March 24."
+      },
+      {
+        "type": "paragraph",
+        "text": "17.–19.02.2021\nUL ILFA researcher participated in the seminar \"Sentiment Analysis in Literary Studies\" organized by the University of Graz and Austria CLARIN."
+      },
+      {
+        "type": "paragraph",
+        "text": "05.02.2021–21.05.2021\nA guest lecture course \"Introduction to Digital Humanities\" is held at RTU in cooperation with Linnaeus University."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Series of Guest Lectures on Introduction to Digital Humanities",
+            "url": "https://international.rtu.lv/2021/02/01/series-of-guest-lectures-on-introduction-to-digital-humanities/"
+          }
+        ],
+        "text": "Series of Guest Lectures on Introduction to Digital Humanities"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "garamantas.lv",
+            "url": "http://garamantas.lv/"
+          }
+        ],
+        "text": "25.01.2021.\nUL ILFA organizes a seminar for the editors of the digital archive garamantas.lv, wher also representatives from LiepU and RTA participated."
+      },
+      {
+        "type": "paragraph",
+        "text": "14.01.2021.\nResearchers of the Latvian Language Institute of the University of Latvia Liene Markus-Narvila and Sanda Rapa participated in the seminar “Linguistic and cultural diversity: exploreAT!”, where they also advised Georg Weinberger, a student at the UGraz University of Technology, on the development of their master's thesis “Development of a User Interface for an Existing Spatial Linked Data Approach for Dialect Data” and at the same time identified the main principles of digitization of dialect texts and development of an electronic dictionary of place names."
+      },
+      {
+        "type": "paragraph",
+        "text": "13.01.2021.\nIn cooperation with CLARIN Latvia, a practical seminar on registration of resources in the CLARIN repository was held."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Workshop on resource registration in the CLARIN repository",
+            "url": "https://www.clarin.lv/lv/clarin-latvija-seminari/50-praktiskais-seminars-par-resursu-registresanu-clarin-repozitorija"
+          }
+        ],
+        "text": "Workshop on resource registration in the CLARIN repository."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.11.2020.\nResearcher of UL Livonian institute Valts Ernštreits presented during the third virtual Zemgale Kreevins' conference \"The Baltic-Sea Finns in Latvia\" (Lithuania–Latvia)."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Facebook pasākums",
+            "url": "https://www.facebook.com/events/818354418743209"
+          }
+        ],
+        "text": "Facebook pasākums."
+      },
+      {
+        "type": "paragraph",
+        "text": "16.11.2020.\nVirtual visits to DH institutions – UL ILFA, RTU, IMCS UL, LNB, UL LI, RTA. (Deliverable No. D3.2.5.)"
+      },
+      {
+        "type": "paragraph",
+        "text": "12.11.2020.\nResearcher of UL Livonian institute Valts Ernštreits held the presentation \"Digital resources developed by the University of Latvia Livonian Institute\" during the autumn seminar \"Soome-ugri keelekogud, korpused ja andmebaasid meie asutuses\". (Deliverable No. D4.1-1-SU seminar)."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Eesti Keele Instituut soome-ugri seminar “Soome-ugri keelekogud, korpused ja andmebaasid meie kasutuses”",
+            "url": "https://fennougria.ee/events/event/eki-seminar-soome-ugri-keelekogud-korpused-ja-andmebaasid-meie-kasutuses/"
+          }
+        ],
+        "text": "Eesti Keele Instituut soome-ugri seminar “Soome-ugri keelekogud, korpused ja andmebaasid meie kasutuses”."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Seminar programme",
+            "url": "https://drive.google.com/file/d/1pRvOQZHsQ7rJx68MfihKi-QdgUOkC6qG/view?usp=sharing"
+          }
+        ],
+        "text": "Seminar programme."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "iesaisties.lv",
+            "url": "http://iesaisties.lv/"
+          }
+        ],
+        "text": "10.11.2020.\nLecture by the leading researcher of UL ILFA Sanita Reinsone \"How to Engage – iesaisties.lv?\". (Deliverable No. WP5-1)."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "UNESCO Pasaules zinātnes dienas diskusija: KĀ JAUNIEŠIEM IESAISTĪTIES ZINĀTNĒ?",
+            "url": "https://www.youtube.com/watch?v=Rx3Ss3tc6Ug&ab_channel=Zin%C4%81tneLatvijai"
+          }
+        ],
+        "text": "UNESCO Pasaules zinātnes dienas diskusija: KĀ JAUNIEŠIEM IESAISTĪTIES ZINĀTNĒ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "28.10.2020.\nLNB organised a seminar \"Workshop on text mining in digital libraries\" in cooperation with NordPlus project. Representatives from the Estonian and Lithuanian National Libraries, the Institute of Literature, Folklore and Art of the University of Latvia and Umeå University also participated."
+      },
+      {
+        "type": "paragraph",
+        "text": "23.10.2020.\nResearchers of UL Livonian institute Valts Ernštreits and Gunta Kļava participated in the international conference \"Digital Humanities in the Nordic Countries\" (DHN2020) with a report \"Taking the Livonians into the Digital Space\".\n(Deliverable No. D4.1-2-DHN2020 presentation.)"
+      },
+      {
+        "type": "paragraph",
+        "text": "20.–23.10.2020.\nLNB, UL ILFA and UL IMCS organised the international conference \"Digital Humanities in the Nordic Countries\" (DHN2020).\n(Deliverable Nr. D4.2-1-DHN2020 conference.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "DHN2020",
+            "url": "http://http://dig-hum-nord.eu/conferences/dhn2020"
+          }
+        ],
+        "text": "DHN2020"
+      },
+      {
+        "type": "paragraph",
+        "text": "20.10.2020.\nUL Livonian institute seminar \"Digital Approaches to Endangered Language Communities: A Nordic Perspective\" during the DHN2020 conference.\n(Deliverable Nr. D4.2-2-DHN2020 workshop.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "UL Livonian institute event page",
+            "url": "http://www.livones.net/lili/en/notikumi/pasakumi/"
+          }
+        ],
+        "text": "UL Livonian institute event page."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Institute for Language and Folklore",
+            "url": "https://www.isof.se/"
+          }
+        ],
+        "text": "13.10.2020.\nLecture by the leading researcher of UL ILFA Sanita Reinsone \"Crowdsourcing in Practice: Digital Archives of Latvian Folklore\" during the seminar on the digital involvement of the public in deciphering manuscripts organized by the Swedish Institute for Language and Folklore.\n(Deliverable Nr. D3.2.2.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Webinar series on crowdsourcing and automatic transcription",
+            "url": "https://www.isof.se/om-oss/forskning/webinar-series-on-crowdsourcing-and-automatic-transcription.html"
+          }
+        ],
+        "text": "Webinar series on crowdsourcing and automatic transcription"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "literatura.lv",
+            "url": "http://literatura.lv"
+          }
+        ],
+        "text": "23.09.2020.\nUL ILFA literatura.lv seminar.\n(Deliverable Nr. D3.2.1.)"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Vortal's Literatura.lv five years",
+            "url": "http://lulfmi.lv/Literaturalv-piecgade"
+          }
+        ],
+        "text": "Vortal's Literatura.lv five years"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Insight into Literatura.lv five-year event",
+            "url": "http://lulfmi.lv/Ieskats-Literaturalv-piecgades-pasakuma"
+          }
+        ],
+        "text": "Insight into Literatura.lv five-year event"
+      },
+      {
+        "type": "paragraph",
+        "text": "23.09.2020.\nResearchers of UL Livonian institute Valts Ernštreits and Gunta Kļava participated in the annual conference Foundation for Endangered Languages (FEL24) with a paper sharing their experience with Livonian language teaching and acquisition."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "ONLINE: Foundation for Endangered Languages Annual Conference: FEL24",
+            "url": "https://www.ucl.ac.uk/hebrew-jewish/events/2020/sep/online-foundation-endangered-languages-annual-conference-fel24"
+          }
+        ],
+        "text": "ONLINE: Foundation for Endangered Languages Annual Conference: FEL24"
+      },
+      {
+        "type": "section",
+        "text": "Information about the project"
+      },
+      {
+        "type": "paragraph",
+        "text": "The project “Digital Resources for Humanities: Integration and Development” is implemented within the framework of the National Research Programme \"Digital Resources of the Humanities\""
+      },
+      {
+        "type": "list_item",
+        "text": "Project No: VPP-IZM-DH-2020/1-0001"
+      },
+      {
+        "type": "list_item",
+        "text": "Implementation period: 05.10.2020.–04.10.2022."
+      },
+      {
+        "type": "list_item",
+        "text": "Project funding: EUR 1,217,700"
+      },
+      {
+        "type": "list_item",
+        "text": "Funded by: Latvian Council of Science of the Ministry of Education and Science"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Latvian Language Institute of the University of Latvia",
+            "url": "http://www.lulavi.lv/"
+          },
+          {
+            "text": "Rēzekne Academy of Technologies",
+            "url": "https://www.ru.lv/"
+          },
+          {
+            "text": "Liepaja University",
+            "url": "https://www.liepu.lv/lv"
+          },
+          {
+            "text": "Latvian Academy of Culture",
+            "url": "https://lka.edu.lv/lv/"
+          }
+        ],
+        "text": "Project partners: Institute of Literature, Folklore and Art of the University of Latvia, Institute of Mathematics and Computer Science of the University of Latvia, University of Latvia (UL Livonian Institute and Latvian Language Institute of the University of Latvia), Rēzekne Academy of Technologies, Liepaja University, Latvian Academy of Culture, Riga Technical University, National Library of Latvia."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection#adc9c5edc1d8c1cbc0c483c1db"
+          }
+        ],
+        "text": "Contacts: [email protected]\nProject leader: Sanita Bērziņa-Reinsone"
+      },
+      {
+        "type": "paragraph",
+        "text": "Summary"
+      },
+      {
+        "type": "paragraph",
+        "text": "The DRH-ID project aims to provide a balanced and diverse programme in order to (1) provide support for the development of the existing digital resources and tools intended for humanities avoiding uneven development and enhancing their usage in research and education; (2) prevent fragmentation and unnecessary duplication by establishing of productive alliances between institutions that aggregate similar data; (3) ensure wider visibility and public access and provide a solution facilitating interdisciplinary crosswalks among the developed resources for humanities; (4) analyze use and users of digital resources in order to understand the effectiveness of digital resources and ways how to improve their usability for different target groups; (5) advance digital humanities (DH) research and education in Latvia and (6) provide guidance for developers of digital resources and tools for humanities, policymakers, researchers, and other target groups. In order to achieve these aims, the project brings together leading research, higher education, and cultural institutions that develop digital resources and tools for humanities research and carry out DH educational programmes and research in Latvia. During 24 months, five interinstitutional working groups will carry out a targeted and balanced agenda that will considerably promote the development and usage of humanities’ digital resources and tools and will provide a remarkable impact on the development of digital humanities in Latvia."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/04.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "https://lzp.gov.lv/wp-content/uploads/2020/11/vienkarss_bez_laukuma_rgb_v_LV-41-copy-300x300.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/05.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/06.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/07.png"
+      },
+      {
+        "type": "image",
+        "alt": "Digital Humanities in Latvia - LU Lībiešu institūts",
+        "src": "/assets/project-details/en/dh-vpp/08.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/09.png"
+      },
+      {
+        "type": "image",
+        "alt": "Rēzeknes Tehnoloģiju akadēmija‌ - maic-madona.lv",
+        "src": "https://www.madona.lv/izglitiba/lv/box/news/1464823799-1464831832.b.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "Simbolika | Liepājas Universitāte",
+        "src": "/assets/project-details/en/dh-vpp/10.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/11.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/12.png"
+      },
+      {
+        "type": "section",
+        "text": "Project institutions"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/dh-vpp/13.png"
+      }
+    ]
+  }
+}
