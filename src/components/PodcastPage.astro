@@ -2,93 +2,15 @@
 import { Check, ExternalLink, Headphones, Link2, ListVideo, Play, Search, UserRound } from '@lucide/astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBackLink from './HomeBackLink.astro';
+import { podcastFiles, mediaSettings } from '../data/media-content';
+import { mediaEpisodes } from '../utils/media-content.mjs';
 
 type Language = 'lv' | 'en';
 interface Props { lang: Language; alternateUrl: string; }
 const { lang, alternateUrl } = Astro.props;
 const isLv = lang === 'lv';
-const playlistId = 'PLfpAVBirI9Bh3fZ_yCCMQbRENF4kKuN4V';
-
-const englishEpisodes: Record<number, { title: string; description: string }> = {
-  "15": {
-    "title": "Literature, Models, Intelligence",
-    "description": "Haralds Matulis talks with literary scholar and National Library of Latvia researcher Anda Baklāne about the path from literature and philosophy to digital humanities, the role of models and interdisciplinary research. They also discuss her roles as a literary critic and a digital humanities researcher, and how to use large language models in literary research without letting artificial intelligence do the research for you."
-  },
-  "14": {
-    "title": "The Library and Digital Tools for Researchers",
-    "description": "A conversation about the University of Latvia Library as both a physical and digital library, the digital tools available to researchers, and the potential impact of artificial intelligence on library work."
-  },
-  "13": {
-    "title": "AI Literacy for Humanities Researchers",
-    "description": "A conversation about artificial intelligence tools for humanities and social science researchers, critical thinking, effective prompting and working with unstructured data."
-  },
-  "12": {
-    "title": "Programming and Artificial Intelligence in Digital Humanities",
-    "description": "A conversation about programming, data mining and machine learning in digital humanities, research tools at the National Library of Latvia, and learning to code."
-  },
-  "11": {
-    "title": "Digital Methods in Historical Research",
-    "description": "A conversation about using digital methods in historical research and a Latvian War Museum historian’s experience of working with digital sources and research approaches."
-  },
-  "10": {
-    "title": "The Beginnings of Computational Linguistics in Latvia",
-    "description": "A look back at the beginnings of computational linguistics in Latvia, early machine translation, linguistic statistics and the creation of a frequency dictionary of Latvian journalistic writing."
-  },
-  "9": {
-    "title": "Linguistics in the Digital Age",
-    "description": "A conversation about the work of the Latvian Language Institute, the role of digital technologies in linguistics, the formation of new words and public participation in digital crowdsourcing initiatives."
-  },
-  "8": {
-    "title": "Language Technologies and Digital Humanities",
-    "description": "A conversation about the history of language technologies in Latvia, the Artificial Intelligence Laboratory, large language models for Latvian and language resources in the CLARIN repository."
-  },
-  "7": {
-    "title": "Digital Humanities from a Policymaker’s Perspective",
-    "description": "A conversation about collaboration between researchers and policymakers, state research programmes, the Research and Innovation Strategy for Smart Specialisation (RIS3), advanced digital skills and microcredentials."
-  },
-  "6": {
-    "title": "Endangered Communities: The Livonians and Digital Humanities",
-    "description": "A conversation about the role of digital resources in documenting, researching and standardising the Livonian language and culture, and making them accessible."
-  },
-  "5": {
-    "title": "Studying Digital Humanities at Riga Technical University",
-    "description": "A conversation about the master’s programme in digital humanities at Riga Technical University, its main areas of study, student backgrounds and internship opportunities."
-  },
-  "4": {
-    "title": "Citizen Science and Digital Humanities",
-    "description": "A conversation about the concept and current state of citizen science in Latvia, the “Balsu talka” voice crowdsourcing campaign, the roles of researchers and contributors, and data quality."
-  },
-  "3": {
-    "title": "The Latgalian Language and the Digital World",
-    "description": "A conversation with Sanita Martena, Professor of Applied Linguistics at Rēzekne Academy of Technologies, about the Latgalian language and the digital world."
-  },
-  "2": {
-    "title": "Getting Started in Digital Humanities",
-    "description": "A conversation about personal experience in digital humanities, the distinctive features of the research field, and advice on where beginners should start and what they should avoid."
-  },
-  "1": {
-    "title": "Speech Corpora",
-    "description": "A conversation about the history of text and speech corpora, the study of spoken language, Latvian speech recognition and training artificial intelligence."
-  }
-};
-
-const episodes = [
-  { number: 15, video: 'y6s8k8cXmrw', title: 'Literatūra, modeļi, intelekts', guest: 'Anda Baklāne', description: 'Haralds Matulis sarunā ar literatūrzinātnieci, Latvijas Nacionālās bibliotēkas pētnieci Andu Baklāni par ceļu no literatūras un filozofijas uz digitālajām humanitārajām zinātnēm, modeļiem un starpdisciplināru pētniecību. Arī par literatūrkritiķes un DH pētnieces lomām un lielo valodas modeļu izmantošanu literatūras pētniecībā, neļaujot mākslīgajam intelektam darīt pētniecību pētnieka vietā.', support: 'Raidieraksta sērija tapusi sadarbībā ar Valsts pētījumu programmu “Latviešu literatūra kā piederība: personības, poētika un publiskā telpa (LITBEL)” (Nr. VPP-IZM-Letonika-2025/1-0006).' },
-  { number: 14, video: 'Tx7VS9Jhn-w', title: 'Bibliotēka un digitālie rīki pētniekiem', guest: 'Uldis Zariņš', description: 'Saruna par Latvijas Universitātes bibliotēku kā fizisku un digitālu bibliotēku, pētniekiem pieejamajiem digitālajiem rīkiem un mākslīgā intelekta iespējamo ietekmi uz bibliotēku darbu.' },
-  { number: 13, video: 'uBQwoNwPlBU', title: 'MI pratība humanitāram cilvēkam', guest: 'Aldis Ērglis', description: 'Saruna par mākslīgā intelekta rīkiem humanitāro un sociālo zinātņu pētniekiem, kritisko domāšanu, efektīvu uzvedņu veidošanu un darbu ar nestrukturētiem datiem.' },
-  { number: 12, video: 'jJIlLnIG5S4', title: 'Programmēšana un mākslīgais intelekts DH', guest: 'Valdis Saulespurēns', description: 'Saruna par programmēšanu, datizraci un mašīnmācīšanos digitālajās humanitārajās zinātnēs, Latvijas Nacionālās bibliotēkas pētniecības rīkiem un programmēšanas apguvi.' },
-  { number: 11, video: 'CXPysvD5cXc', title: 'Digitālās metodes vēstures pētniecībā', guest: 'Jānis Tomaševskis', description: 'Saruna par digitālo metožu izmantošanu vēstures pētniecībā un Latvijas Kara muzeja vēsturnieka pieredzi darbā ar digitāliem avotiem un pētniecības pieejām.' },
-  { number: 10, video: 'O3UnS9Fm56M', title: 'Datorlingvistikas aizsākumi Latvijā', guest: 'Sarma Kļaviņa', description: 'Atskats uz datorlingvistikas pirmsākumiem Latvijā, agrīno mašīntulkošanu, lingvistisko statistiku un latviešu publicistikas biežuma vārdnīcas tapšanu.' },
-  { number: 9, video: 'bHvM8YNXFQw', title: 'Valodniecība digitālajā laikmetā', guest: 'Sanda Rapa', description: 'Saruna par Latviešu valodas institūta darbu, digitālo tehnoloģiju lomu valodniecībā, jaunu vārdu veidošanos un sabiedrības iesaisti digitālajās talkās.' },
-  { number: 8, video: '9SdsVKlm_v0', title: 'Valodu tehnoloģijas un DH', guest: 'Inguna Skadiņa', description: 'Saruna par valodu tehnoloģiju vēsturi Latvijā, Mākslīgā intelekta laboratoriju, lielajiem valodu modeļiem latviešu valodā un valodas resursiem CLARIN repozitorijā.' },
-  { number: 7, video: 'dW-kSr-KGmw', title: 'DH no politikas veidotāju skatpunkta', guest: 'Edvards Francis Kuks', description: 'Saruna par pētnieku sadarbību ar politikas veidotājiem, valsts pētījumu programmām, RIS3, augstām digitālajām prasmēm un mikrokvalifikācijām.' },
-  { number: 6, video: 'WSv3riyhrcY', title: 'Apdraudētās kopienas: lībieši un DH', guest: 'Valts Ernštreits', description: 'Saruna par digitālo resursu nozīmi lībiešu valodas un kultūras dokumentēšanā, pētniecībā, standartizācijā un pieejamības nodrošināšanā.' },
-  { number: 5, video: '0eK4JEjKUac', title: 'Digitālo humanitāro zinātņu studijas RTU', guest: 'Marina Platonova', description: 'Saruna par digitālo humanitāro zinātņu maģistra studiju programmu RTU, tās galvenajiem virzieniem, studentu profiliem un prakses iespējām.' },
-  { number: 4, video: 'lpz-hpCr-x4', title: 'Sabiedriskā zinātne un DH', guest: 'Sanita Reinsone', description: 'Saruna par sabiedriskās zinātnes jēdzienu un situāciju Latvijā, akciju “Balsu talka”, pētnieku un līdzstrādnieku lomām un datu kvalitāti.' },
-  { number: 3, video: '_CZaGdAzvKY', title: 'Latgaliešu valoda un digitālā vide', guest: 'Sanita Martena', description: 'Saruna ar Rēzeknes Tehnoloģiju akadēmijas lietišķās valodniecības profesori Sanitu Martenu par latgaliešu valodu un digitālo vidi.' },
-  { number: 2, video: '8ajEssYdL-g', title: 'Ko darīt DH iesācējiem', guest: 'Anda Baklāne', description: 'Saruna par personisko pieredzi digitālajās humanitārajās zinātnēs, pētnieciskā lauka specifiku un ieteikumiem, ar ko sākt un ar ko labāk nesākt DH iesācējiem.' },
-  { number: 1, video: '9vAdw9o5vRE', title: 'Runas korpusi', guest: 'Ilze Auziņa', description: 'Saruna par tekstu un runas korpusu vēsturi, dzīvās valodas pētniecības specifiku, latviešu valodas runas atpazīšanu un mākslīgā intelekta apmācīšanu.' },
-].map(episode => ({ ...episode, ...(!isLv ? englishEpisodes[episode.number] : {}), support: !isLv && episode.support ? 'This episode was produced in cooperation with the State Research Programme “Latvian Literature as Belonging: Personalities, Poetics and Public Space (LITBEL)” (No. VPP-IZM-Letonika-2025/1-0006).' : episode.support, id: `epizode-${String(episode.number).padStart(2, '0')}`, image: `/assets/podcast/episode-${String(episode.number).padStart(2, '0')}.${episode.number === 15 ? 'png' : 'jpg'}`, url: `https://www.youtube.com/watch?v=${episode.video}&list=${playlistId}&index=${episode.number}` }));
+const playlistId = mediaSettings.podcast;
+const episodes = mediaEpisodes(podcastFiles, 'podcast', lang, playlistId);
 
 const labels = isLv ? {
   title: 'Raidieraksts “Digitālās humanitārās zinātnes”', kicker: 'Sarunas par digitālajām humanitārajām zinātnēm Latvijā', intro: 'Raidierakstā piedāvājam sarunas ar digitālo humanitāro zinātņu jomas pārstāvjiem par aktuālākajiem pētījumiem, metodēm, resursiem un pieredzi Latvijā.', detail: 'Raidierakstu kopīgi organizē Latvijas Universitātes Literatūras, folkloras un mākslas institūts un Latvijas Nacionālā bibliotēka.', playlist: 'Atskaņošanas saraksts', playlistHelp: `Visas ${episodes.length} epizodes vienuviet`, openPlaylist: 'Atvērt YouTube atskaņošanas sarakstu', archive: 'Epizožu arhīvs', search: 'Meklēt pēc tēmas vai viesa', episodes: 'epizodes', episode: 'Epizode', guest: 'Viesis', moderator: 'Moderators', watch: 'Skatīties YouTube', copy: 'Kopēt saiti uz epizodi', copied: 'Saite nokopēta', empty: 'Neviena epizode netika atrasta.', originalNote: '', description: `Raidieraksta “Digitālās humanitārās zinātnes” ${episodes.length} epizožu arhīvs.`
@@ -102,13 +24,13 @@ const labels = isLv ? {
     <div class="podcast-player-block"><div class="podcast-player-heading"><span><ListVideo size={18} />{labels.playlist}</span><small>{labels.playlistHelp}</small></div><div class="podcast-player"><iframe src={`https://www.youtube-nocookie.com/embed/videoseries?list=${playlistId}`} title={labels.playlist} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a href={`https://www.youtube.com/playlist?list=${playlistId}`} target="_blank" rel="noopener noreferrer"><ExternalLink size={15} />{labels.openPlaylist}</a></div>
   </section>
   <section class="podcast-archive shell" data-podcast-archive>
-    <div class="podcast-archive-heading"><div><p class="section-label">01–{String(episodes[0].number).padStart(2, '0')}</p><h2>{labels.archive}</h2></div><p><strong data-podcast-count>{episodes.length}</strong> {labels.episodes}</p></div>
+    <div class="podcast-archive-heading"><div><p class="section-label">01–{String((episodes[0]?.number ?? 0)).padStart(2, '0')}</p><h2>{labels.archive}</h2></div><p><strong data-podcast-count>{episodes.length}</strong> {labels.episodes}</p></div>
     {labels.originalNote && <p class="podcast-language-note">{labels.originalNote}</p>}
     <label class="podcast-search"><Search size={18} /><span class="sr-only">{labels.search}</span><input type="search" placeholder={labels.search} data-podcast-search /></label>
     <div class="podcast-grid">
       {episodes.map(episode => <article class="podcast-card" id={episode.id} data-podcast-item data-search={`${episode.number} ${episode.title} ${episode.guest} ${episode.description}`.toLocaleLowerCase(lang)}>
         <a class="podcast-card-image" href={episode.url} target="_blank" rel="noopener noreferrer" aria-label={`${labels.watch}: ${episode.title}`}><img src={episode.image} alt="" width="1280" height="720" loading="lazy" /><span><Play size={22} fill="currentColor" /></span></a>
-        <div class="podcast-card-copy"><div class="podcast-card-meta"><span>{labels.episode} {episode.number}</span><button type="button" data-podcast-copy={episode.id} data-copy-label={labels.copy} data-copied-label={labels.copied} aria-label={labels.copy} title={labels.copy}><Link2 class="link-icon" size={17} /><Check class="check-icon" size={17} /></button></div><h3>{episode.title}</h3><p class="podcast-guest"><UserRound size={15} /><span><strong>{labels.guest}</strong>{episode.guest}</span></p><p class="podcast-moderator"><strong>{labels.moderator}</strong> Haralds Matulis</p><p>{episode.description}</p>{episode.support && <p class="podcast-support"><small>{episode.support}</small></p>}<a class="podcast-watch" href={episode.url} target="_blank" rel="noopener noreferrer"><Headphones size={16} />{labels.watch}<ExternalLink size={14} /></a></div>
+        <div class="podcast-card-copy"><div class="podcast-card-meta"><span>{labels.episode} {episode.number}</span><button type="button" data-podcast-copy={episode.id} data-copy-label={labels.copy} data-copied-label={labels.copied} aria-label={labels.copy} title={labels.copy}><Link2 class="link-icon" size={17} /><Check class="check-icon" size={17} /></button></div><h3>{episode.title}</h3><p class="podcast-guest"><UserRound size={15} /><span><strong>{labels.guest}</strong>{episode.guest}</span></p><p class="podcast-moderator"><strong>{labels.moderator}</strong> {episode.host}</p><p>{episode.description}</p>{episode.support && <p class="podcast-support"><small>{episode.support}</small></p>}<a class="podcast-watch" href={episode.url} target="_blank" rel="noopener noreferrer"><Headphones size={16} />{labels.watch}<ExternalLink size={14} /></a></div>
       </article>)}
       <p class="podcast-empty" data-podcast-empty hidden>{labels.empty}</p>
     </div>

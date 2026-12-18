@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 7,
+    "video": "dW-kSr-KGmw",
+    "title": "DH no politikas veidotāju skatpunkta",
+    "description": "Saruna par pētnieku sadarbību ar politikas veidotājiem, valsts pētījumu programmām, RIS3, augstām digitālajām prasmēm un mikrokvalifikācijām.",
+    "image": "/assets/podcast/episode-07.jpg",
+    "status": "published",
+    "guest": "Edvards Francis Kuks",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 7,
+    "video": "dW-kSr-KGmw",
+    "title": "Digital Humanities from a Policymaker’s Perspective",
+    "description": "A conversation about collaboration between researchers and policymakers, state research programmes, the Research and Innovation Strategy for Smart Specialisation (RIS3), advanced digital skills and microcredentials.",
+    "image": "/assets/podcast/episode-07.jpg",
+    "status": "published",
+    "guest": "Edvards Francis Kuks",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

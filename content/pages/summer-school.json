@@ -1,0 +1,30 @@
+{
+  "lv": {
+    "description": "BSSDH 2027: 26.–30. jūlijā Latvijas Nacionālās bibliotēkas Konferenču centrā, Rīgā.",
+    "intro": "Starptautiska intensīva vasaras skola digitālo pētniecības metožu apguvei humanitāro un sociālo zinātņu pētniekiem, studentiem un kultūras mantojuma profesionāļiem.",
+    "start_date": "2027-07-26",
+    "end_date": "2027-07-30",
+    "venue": "Latvijas Nacionālās bibliotēkas Konferenču centrs",
+    "city": "Rīga, Latvija",
+    "theme": "",
+    "note": "Vasaras skolas tēmu, programmu un informāciju par pieteikšanos publicēsim vēlāk.",
+    "registration_url": "",
+    "registration_label": "Pieteikties",
+    "about_first": "Baltijas digitālo humanitāro zinātņu vasaras skola kopš 2018. gada Rīgā veido mācību un sadarbības vidi, kurā digitālās humanitārās zinātnes tiek apgūtas lekcijās, praktiskās darbnīcās un kopīgā pieredzes apmaiņā.",
+    "about_second": "Programmā nav nepieciešamas priekšzināšanas programmēšanā. Tās tēmas katru gadu mainās – no teksta ieguves, programmēšanas un datu vizualizācijas līdz vēsturiskajiem tīkliem, lielajiem valodu modeļiem un kultūras datu analītikai."
+  },
+  "en": {
+    "description": "BSSDH 2027: 26–30 July at the Conference Centre of the National Library of Latvia, Riga.",
+    "intro": "An international intensive summer school for researchers and students in the humanities and social sciences, and for cultural heritage professionals learning digital research methods.",
+    "start_date": "2027-07-26",
+    "end_date": "2027-07-30",
+    "venue": "National Library of Latvia, Conference Centre",
+    "city": "Riga, Latvia",
+    "theme": "",
+    "note": "The summer school theme, programme and application details will be announced later.",
+    "registration_url": "",
+    "registration_label": "Apply",
+    "about_first": "Since 2018, the Baltic Summer School of Digital Humanities has created a learning and collaboration environment in Riga where digital humanities are explored through lectures, practical workshops and peer exchange.",
+    "about_second": "No prior programming experience is required. The annual themes range from text mining, coding and data visualisation to historical networks, large language models and cultural data analytics."
+  }
+}

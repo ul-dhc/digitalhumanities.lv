@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 13,
+    "video": "uBQwoNwPlBU",
+    "title": "MI pratība humanitāram cilvēkam",
+    "description": "Saruna par mākslīgā intelekta rīkiem humanitāro un sociālo zinātņu pētniekiem, kritisko domāšanu, efektīvu uzvedņu veidošanu un darbu ar nestrukturētiem datiem.",
+    "image": "/assets/podcast/episode-13.jpg",
+    "status": "published",
+    "guest": "Aldis Ērglis",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 13,
+    "video": "uBQwoNwPlBU",
+    "title": "AI Literacy for Humanities Researchers",
+    "description": "A conversation about artificial intelligence tools for humanities and social science researchers, critical thinking, effective prompting and working with unstructured data.",
+    "image": "/assets/podcast/episode-13.jpg",
+    "status": "published",
+    "guest": "Aldis Ērglis",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

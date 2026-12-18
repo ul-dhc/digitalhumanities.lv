@@ -22,6 +22,25 @@ Publicēšanas datums ir attēlošanai: nākotnes datums nenodrošina plānotu p
 Ieraksta identifikators nosaka publisko saiti, tāpēc pēc publicēšanas to nemainiet.
 CMS priekšskatījums ir satura pārbaudei un precīzi neatveido vietnes dizainu.
 
+## Raidieraksts, videoseriāls un vasaras skola
+
+CMS sadaļā **Raidieraksts** rediģējamas visas 15 esošās epizodes un pievienojamas
+jaunas. Numurs, YouTube saite un attēls abām valodām ir kopīgi; nosaukums,
+apraksts un atbalstītāju norāde ir tulkojami. Pieņem gan pilnu YouTube saiti,
+gan iepriekš saglabāto video identifikatoru. **Digitālās pētniecības seriāls**
+darbojas tāpat, ar dalībnieku sarakstu.
+
+**Lapu saturs → Vasaras skola · sākumlapa** ļauj labot nākamās skolas datumus,
+vietu, tēmu, paziņojumu, ievadu un pieteikšanās saiti. Ja pieteikšanās saite
+nav aizpildīta, poga nav redzama. Datumu teksts un gada skaitlis tiek aprēķināts
+no izvēlētajiem datumiem.
+
+**Arhīvs un atskaņošanas saraksti** ļauj labot esošo vasaras skolas gadu
+pamatinformāciju un abu videosatura sadaļu YouTube sarakstus. Pilno vēsturisko
+programmu un lekciju satura rediģēšana vēl nav pieslēgta.
+
+Pilns sadaļu izvērtējums: [CMS satura tvērums](cms-content-audit.md).
+
 ## Saturs un Google Sheets
 
 Izmēģinājumā CMS veido **jaunus** ierakstus. Esošo ierakstu migrācija nav veikta.

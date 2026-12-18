@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 3,
+    "video": "_CZaGdAzvKY",
+    "title": "Latgaliešu valoda un digitālā vide",
+    "description": "Saruna ar Rēzeknes Tehnoloģiju akadēmijas lietišķās valodniecības profesori Sanitu Martenu par latgaliešu valodu un digitālo vidi.",
+    "image": "/assets/podcast/episode-03.jpg",
+    "status": "published",
+    "guest": "Sanita Martena",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 3,
+    "video": "_CZaGdAzvKY",
+    "title": "The Latgalian Language and the Digital World",
+    "description": "A conversation with Sanita Martena, Professor of Applied Linguistics at Rēzekne Academy of Technologies, about the Latgalian language and the digital world.",
+    "image": "/assets/podcast/episode-03.jpg",
+    "status": "published",
+    "guest": "Sanita Martena",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

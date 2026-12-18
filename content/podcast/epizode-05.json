@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 5,
+    "video": "0eK4JEjKUac",
+    "title": "Digitālo humanitāro zinātņu studijas RTU",
+    "description": "Saruna par digitālo humanitāro zinātņu maģistra studiju programmu RTU, tās galvenajiem virzieniem, studentu profiliem un prakses iespējām.",
+    "image": "/assets/podcast/episode-05.jpg",
+    "status": "published",
+    "guest": "Marina Platonova",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 5,
+    "video": "0eK4JEjKUac",
+    "title": "Studying Digital Humanities at Riga Technical University",
+    "description": "A conversation about the master’s programme in digital humanities at Riga Technical University, its main areas of study, student backgrounds and internship opportunities.",
+    "image": "/assets/podcast/episode-05.jpg",
+    "status": "published",
+    "guest": "Marina Platonova",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

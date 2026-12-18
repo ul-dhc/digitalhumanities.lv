@@ -1,0 +1,28 @@
+{
+  "lv": {
+    "number": 4,
+    "video": "XYDCgteU1Uc",
+    "title": "Ženklinimas skaitmeninio kultūros paveldo atvėrimas",
+    "description": "Šajā sērijā uzzini par digitālā kultūras mantojuma resursu licencēšanu.",
+    "image": "/assets/digital-research-series/episode-04.jpg",
+    "status": "published",
+    "participants": [
+      "Milda Kvizikevičiūtė",
+      "Dovilė Ivanovienė",
+      "Simona Mikėnaitė"
+    ]
+  },
+  "en": {
+    "number": 4,
+    "video": "XYDCgteU1Uc",
+    "title": "Licencing – a Road to Open Digital Heritage",
+    "description": "In this episode, learn about the licencing of digital cultural heritage resources.",
+    "image": "/assets/digital-research-series/episode-04.jpg",
+    "status": "published",
+    "participants": [
+      "Milda Kvizikevičiūtė",
+      "Dovilė Ivanovienė",
+      "Simona Mikėnaitė"
+    ]
+  }
+}

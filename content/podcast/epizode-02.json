@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 2,
+    "video": "8ajEssYdL-g",
+    "title": "Ko darīt DH iesācējiem",
+    "description": "Saruna par personisko pieredzi digitālajās humanitārajās zinātnēs, pētnieciskā lauka specifiku un ieteikumiem, ar ko sākt un ar ko labāk nesākt DH iesācējiem.",
+    "image": "/assets/podcast/episode-02.jpg",
+    "status": "published",
+    "guest": "Anda Baklāne",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 2,
+    "video": "8ajEssYdL-g",
+    "title": "Getting Started in Digital Humanities",
+    "description": "A conversation about personal experience in digital humanities, the distinctive features of the research field, and advice on where beginners should start and what they should avoid.",
+    "image": "/assets/podcast/episode-02.jpg",
+    "status": "published",
+    "guest": "Anda Baklāne",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

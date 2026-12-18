@@ -1,0 +1,30 @@
+{
+  "lv": {
+    "number": 2,
+    "video": "l4k0PMmzppA",
+    "title": "Periodikas digitalizācija",
+    "description": "Šajā sērijā uzzini, kā Latvijas Nacionālajā bibliotēkā norisinās periodikas digitalizācija.",
+    "image": "/assets/digital-research-series/episode-02.jpg",
+    "status": "published",
+    "participants": [
+      "Anda Baklāne",
+      "Kristina Papule",
+      "Iveta Daugule-Balode",
+      "Roberts Seržans"
+    ]
+  },
+  "en": {
+    "number": 2,
+    "video": "l4k0PMmzppA",
+    "title": "Digitization of Periodicals",
+    "description": "In this episode, learn about the process of periodical digitisation at the National Library of Latvia.",
+    "image": "/assets/digital-research-series/episode-02.jpg",
+    "status": "published",
+    "participants": [
+      "Anda Baklāne",
+      "Kristina Papule",
+      "Iveta Daugule-Balode",
+      "Roberts Seržans"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 15,
+    "video": "y6s8k8cXmrw",
+    "title": "Literatūra, modeļi, intelekts",
+    "description": "Haralds Matulis sarunā ar literatūrzinātnieci, Latvijas Nacionālās bibliotēkas pētnieci Andu Baklāni par ceļu no literatūras un filozofijas uz digitālajām humanitārajām zinātnēm, modeļiem un starpdisciplināru pētniecību. Arī par literatūrkritiķes un DH pētnieces lomām un lielo valodas modeļu izmantošanu literatūras pētniecībā, neļaujot mākslīgajam intelektam darīt pētniecību pētnieka vietā.",
+    "image": "/assets/podcast/episode-15.png",
+    "status": "published",
+    "guest": "Anda Baklāne",
+    "host": "Haralds Matulis",
+    "support": "Raidieraksta sērija tapusi sadarbībā ar Valsts pētījumu programmu “Latviešu literatūra kā piederība: personības, poētika un publiskā telpa (LITBEL)” (Nr. VPP-IZM-Letonika-2025/1-0006)."
+  },
+  "en": {
+    "number": 15,
+    "video": "y6s8k8cXmrw",
+    "title": "Literature, Models, Intelligence",
+    "description": "Haralds Matulis talks with literary scholar and National Library of Latvia researcher Anda Baklāne about the path from literature and philosophy to digital humanities, the role of models and interdisciplinary research. They also discuss her roles as a literary critic and a digital humanities researcher, and how to use large language models in literary research without letting artificial intelligence do the research for you.",
+    "image": "/assets/podcast/episode-15.png",
+    "status": "published",
+    "guest": "Anda Baklāne",
+    "host": "Haralds Matulis",
+    "support": "This episode was produced in cooperation with the State Research Programme “Latvian Literature as Belonging: Personalities, Poetics and Public Space (LITBEL)” (No. VPP-IZM-Letonika-2025/1-0006)."
+  }
+}

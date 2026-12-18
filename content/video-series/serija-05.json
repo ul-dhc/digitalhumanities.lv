@@ -1,0 +1,28 @@
+{
+  "lv": {
+    "number": 5,
+    "video": "TgASo3p2Rjk",
+    "title": "Dialektu digitalizācija",
+    "description": "Šajā sērijā uzzini par dialektu digitalizāciju.",
+    "image": "/assets/digital-research-series/episode-05.jpg",
+    "status": "published",
+    "participants": [
+      "Anete Ozola",
+      "Anna Stafecka",
+      "Edmunds Trumpa"
+    ]
+  },
+  "en": {
+    "number": 5,
+    "video": "TgASo3p2Rjk",
+    "title": "Digitization of Dialects",
+    "description": "In this episode, learn about the digitisation of dialects.",
+    "image": "/assets/digital-research-series/episode-05.jpg",
+    "status": "published",
+    "participants": [
+      "Anete Ozola",
+      "Anna Stafecka",
+      "Edmunds Trumpa"
+    ]
+  }
+}

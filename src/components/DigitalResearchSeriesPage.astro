@@ -2,25 +2,20 @@
 import { Check, ExternalLink, Link2, ListVideo, Play, Search, UsersRound } from '@lucide/astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBackLink from './HomeBackLink.astro';
+import { videoFiles, mediaSettings } from '../data/media-content';
+import { mediaEpisodes } from '../utils/media-content.mjs';
 
 type Language = 'lv' | 'en';
 interface Props { lang: Language; alternateUrl: string; }
 const { lang, alternateUrl } = Astro.props;
 const isLv = lang === 'lv';
-const playlistId = 'PLfpAVBirI9BjdI_yzD45XpzWp6tkn17g2';
-const available = [
-  { number: 6, video: 'ny2RPKbOQjA', lvTitle: 'Latviešu seno burtveidolu digitalizācija', enTitle: 'Digitization of Old Latvian Script', lvDescription: 'Sērija veltīta latviešu vecās drukas, gotu burtu jeb fraktūras rakstības, vēsturei un digitalizācijai.', enDescription: 'This episode explores the history of the ancient Latvian script, Latvian Gothic or Fraktur writing styles, and the challenges surrounding its digitisation.', participants: ['Pauls Daija', 'Anda Baklāne', 'Valdis Saulespurēns'] },
-  { number: 5, video: 'TgASo3p2Rjk', lvTitle: 'Dialektu digitalizācija', enTitle: 'Digitization of Dialects', lvDescription: 'Šajā sērijā uzzini par dialektu digitalizāciju.', enDescription: 'In this episode, learn about the digitisation of dialects.', participants: ['Anete Ozola', 'Anna Stafecka', 'Edmunds Trumpa'] },
-  { number: 4, video: 'XYDCgteU1Uc', lvTitle: 'Ženklinimas skaitmeninio kultūros paveldo atvėrimas', enTitle: 'Licencing – a Road to Open Digital Heritage', lvDescription: 'Šajā sērijā uzzini par digitālā kultūras mantojuma resursu licencēšanu.', enDescription: 'In this episode, learn about the licencing of digital cultural heritage resources.', participants: ['Milda Kvizikevičiūtė', 'Dovilė Ivanovienė', 'Simona Mikėnaitė'] },
-  { number: 3, video: 'llocEc7ADB4', lvTitle: 'Digitālās līdzdalības metodes', enTitle: 'Digital Participatory Methods', lvDescription: 'Šajā sērijā uzzini par digitālās pūļa iesaistes un koprades metodēm.', enDescription: 'In this episode, learn about digital crowdsourcing and co-creation methods.', participants: ['Sanita Reinsone', 'Justīne Jaudzema'] },
-  { number: 2, video: 'l4k0PMmzppA', lvTitle: 'Periodikas digitalizācija', enTitle: 'Digitization of Periodicals', lvDescription: 'Šajā sērijā uzzini, kā Latvijas Nacionālajā bibliotēkā norisinās periodikas digitalizācija.', enDescription: 'In this episode, learn about the process of periodical digitisation at the National Library of Latvia.', participants: ['Anda Baklāne', 'Kristina Papule', 'Iveta Daugule-Balode', 'Roberts Seržans'] },
-  { number: 1, video: 'KuW8RXjXAkU', lvTitle: 'Teksta datoranalīze un vizualizācija', enTitle: 'Computer Analysis and Visualization of Text', lvDescription: 'Šajā sērijā uzzini par teksta datoranalīzi un tā vizualizāciju.', enDescription: 'In this episode, learn about computer analysis of text and its visualisation.', participants: ['Anda Baklāne', 'Valdis Saulespurēns'] },
-].map(episode => ({ ...episode, title: isLv ? episode.lvTitle : episode.enTitle, description: isLv ? episode.lvDescription : episode.enDescription, id: `serija-${String(episode.number).padStart(2, '0')}`, image: `/assets/digital-research-series/episode-${String(episode.number).padStart(2, '0')}.jpg`, url: `https://www.youtube.com/watch?v=${episode.video}&list=${playlistId}&index=${episode.number}` }));
+const playlistId = mediaSettings['video-series'];
+const available = mediaEpisodes(videoFiles, 'video-series', lang, playlistId);
 const episodes = available;
 const labels = isLv ? {
-  title: 'Digitālās pētniecības seriāls', kicker: 'Video stāsti par digitālo pētniecību', intro: 'Video seriāls iepazīstina ar digitālo humanitāro zinātņu resursiem, metodēm un pētniecības procesiem Latvijā un Baltijas reģionā.', playlist: 'Atskaņošanas saraksts', playlistHelp: '6 publiski pieejamas sērijas', openPlaylist: 'Atvērt YouTube atskaņošanas sarakstu', archive: 'Sēriju arhīvs', search: 'Meklēt pēc tēmas vai dalībnieka', episodes: 'sērijas', episode: 'Sērija', participants: 'Dalībnieki', watch: 'Skatīties YouTube', copy: 'Kopēt saiti uz sēriju', copied: 'Saite nokopēta', empty: 'Neviena sērija netika atrasta.', description: 'Digitālās pētniecības seriāla publiski pieejamo sēriju arhīvs.'
+  title: 'Digitālās pētniecības seriāls', kicker: 'Video stāsti par digitālo pētniecību', intro: 'Video seriāls iepazīstina ar digitālo humanitāro zinātņu resursiem, metodēm un pētniecības procesiem Latvijā un Baltijas reģionā.', playlist: 'Atskaņošanas saraksts', playlistHelp: `${episodes.length} publiski pieejamas sērijas`, openPlaylist: 'Atvērt YouTube atskaņošanas sarakstu', archive: 'Sēriju arhīvs', search: 'Meklēt pēc tēmas vai dalībnieka', episodes: 'sērijas', episode: 'Sērija', participants: 'Dalībnieki', watch: 'Skatīties YouTube', copy: 'Kopēt saiti uz sēriju', copied: 'Saite nokopēta', empty: 'Neviena sērija netika atrasta.', description: 'Digitālās pētniecības seriāla publiski pieejamo sēriju arhīvs.'
 } : {
-  title: 'Digital Humanities Series', kicker: 'Video stories about digital research', intro: 'The video series introduces digital humanities resources, methods and research processes in Latvia and the Baltic region.', playlist: 'Playlist', playlistHelp: '6 publicly available episodes', openPlaylist: 'Open the YouTube playlist', archive: 'Series archive', search: 'Search by topic or participant', episodes: 'episodes', episode: 'Episode', participants: 'Participants', watch: 'Watch on YouTube', copy: 'Copy link to episode', copied: 'Link copied', empty: 'No episodes found.', description: 'Archive of the publicly available episodes of the Digital Humanities Series.'
+  title: 'Digital Humanities Series', kicker: 'Video stories about digital research', intro: 'The video series introduces digital humanities resources, methods and research processes in Latvia and the Baltic region.', playlist: 'Playlist', playlistHelp: `${episodes.length} publicly available episodes`, openPlaylist: 'Open the YouTube playlist', archive: 'Series archive', search: 'Search by topic or participant', episodes: 'episodes', episode: 'Episode', participants: 'Participants', watch: 'Watch on YouTube', copy: 'Copy link to episode', copied: 'Link copied', empty: 'No episodes found.', description: 'Archive of the publicly available episodes of the Digital Humanities Series.'
 };
 ---
 <BaseLayout title={`${labels.title} – Digital Humanities LV`} description={labels.description} lang={lang} alternateUrl={alternateUrl}>
@@ -29,7 +24,7 @@ const labels = isLv ? {
     <div class="podcast-player-block"><div class="podcast-player-heading"><span><ListVideo size={18} />{labels.playlist}</span><small>{labels.playlistHelp}</small></div><div class="podcast-player"><iframe src={`https://www.youtube-nocookie.com/embed/videoseries?list=${playlistId}`} title={labels.playlist} loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a href={`https://www.youtube.com/playlist?list=${playlistId}`} target="_blank" rel="noopener noreferrer"><ExternalLink size={15} />{labels.openPlaylist}</a></div>
   </section>
   <section class="podcast-archive shell" data-video-series>
-    <div class="podcast-archive-heading"><div><p class="section-label">01–06</p><h2>{labels.archive}</h2></div><p><strong data-series-count>{episodes.length}</strong> {labels.episodes}</p></div>
+    <div class="podcast-archive-heading"><div><p class="section-label">01–{String(episodes[0]?.number ?? 0).padStart(2, '0')}</p><h2>{labels.archive}</h2></div><p><strong data-series-count>{episodes.length}</strong> {labels.episodes}</p></div>
     <label class="podcast-search"><Search size={18} /><span class="sr-only">{labels.search}</span><input type="search" placeholder={labels.search} data-series-search /></label>
     <div class="podcast-grid">
       {episodes.map(episode => <article class="podcast-card" id={episode.id} data-series-item data-search={`${episode.number} ${episode.title} ${episode.description} ${episode.participants.join(' ')}`.toLocaleLowerCase(lang)}>

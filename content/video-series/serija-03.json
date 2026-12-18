@@ -1,0 +1,26 @@
+{
+  "lv": {
+    "number": 3,
+    "video": "llocEc7ADB4",
+    "title": "Digitālās līdzdalības metodes",
+    "description": "Šajā sērijā uzzini par digitālās pūļa iesaistes un koprades metodēm.",
+    "image": "/assets/digital-research-series/episode-03.jpg",
+    "status": "published",
+    "participants": [
+      "Sanita Reinsone",
+      "Justīne Jaudzema"
+    ]
+  },
+  "en": {
+    "number": 3,
+    "video": "llocEc7ADB4",
+    "title": "Digital Participatory Methods",
+    "description": "In this episode, learn about digital crowdsourcing and co-creation methods.",
+    "image": "/assets/digital-research-series/episode-03.jpg",
+    "status": "published",
+    "participants": [
+      "Sanita Reinsone",
+      "Justīne Jaudzema"
+    ]
+  }
+}

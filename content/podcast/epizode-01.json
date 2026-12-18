@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 1,
+    "video": "9vAdw9o5vRE",
+    "title": "Runas korpusi",
+    "description": "Saruna par tekstu un runas korpusu vēsturi, dzīvās valodas pētniecības specifiku, latviešu valodas runas atpazīšanu un mākslīgā intelekta apmācīšanu.",
+    "image": "/assets/podcast/episode-01.jpg",
+    "status": "published",
+    "guest": "Ilze Auziņa",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 1,
+    "video": "9vAdw9o5vRE",
+    "title": "Speech Corpora",
+    "description": "A conversation about the history of text and speech corpora, the study of spoken language, Latvian speech recognition and training artificial intelligence.",
+    "image": "/assets/podcast/episode-01.jpg",
+    "status": "published",
+    "guest": "Ilze Auziņa",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

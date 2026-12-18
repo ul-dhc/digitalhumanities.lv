@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 14,
+    "video": "Tx7VS9Jhn-w",
+    "title": "Bibliotēka un digitālie rīki pētniekiem",
+    "description": "Saruna par Latvijas Universitātes bibliotēku kā fizisku un digitālu bibliotēku, pētniekiem pieejamajiem digitālajiem rīkiem un mākslīgā intelekta iespējamo ietekmi uz bibliotēku darbu.",
+    "image": "/assets/podcast/episode-14.jpg",
+    "status": "published",
+    "guest": "Uldis Zariņš",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 14,
+    "video": "Tx7VS9Jhn-w",
+    "title": "The Library and Digital Tools for Researchers",
+    "description": "A conversation about the University of Latvia Library as both a physical and digital library, the digital tools available to researchers, and the potential impact of artificial intelligence on library work.",
+    "image": "/assets/podcast/episode-14.jpg",
+    "status": "published",
+    "guest": "Uldis Zariņš",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

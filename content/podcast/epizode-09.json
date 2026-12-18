@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 9,
+    "video": "bHvM8YNXFQw",
+    "title": "Valodniecība digitālajā laikmetā",
+    "description": "Saruna par Latviešu valodas institūta darbu, digitālo tehnoloģiju lomu valodniecībā, jaunu vārdu veidošanos un sabiedrības iesaisti digitālajās talkās.",
+    "image": "/assets/podcast/episode-09.jpg",
+    "status": "published",
+    "guest": "Sanda Rapa",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 9,
+    "video": "bHvM8YNXFQw",
+    "title": "Linguistics in the Digital Age",
+    "description": "A conversation about the work of the Latvian Language Institute, the role of digital technologies in linguistics, the formation of new words and public participation in digital crowdsourcing initiatives.",
+    "image": "/assets/podcast/episode-09.jpg",
+    "status": "published",
+    "guest": "Sanda Rapa",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

@@ -126,3 +126,107 @@ collections:
       - *external
       - *featured
       - *status
+
+  - name: podcast
+    label: Raidieraksts
+    label_singular: Epizode
+    description: 'Esošās un jaunās epizodes. Izmaiņas šeit atjaunina raidieraksta sadaļu; paziņojumu aktualitātēs vajadzības gadījumā pievienojiet atsevišķi.'
+    folder: content/podcast
+    create: true
+    format: json
+    extension: json
+    slug: 'epizode-{{fields.number}}'
+    i18n: true
+    fields:
+      - &episode_number
+        name: number
+        label: Epizodes numurs
+        widget: number
+        value_type: int
+        min: 1
+        i18n: duplicate
+        hint: 'Numuram jābūt unikālam. Pēc publicēšanas to nemainiet, jo tas nosaka saiti uz epizodi.'
+      - {name: title, label: Nosaukums, widget: string, i18n: true}
+      - &video
+        name: video
+        label: YouTube video saite
+        widget: string
+        i18n: duplicate
+        hint: 'Ielīmējiet pilnu YouTube vai youtu.be saiti. Esošajiem ierakstiem var būt saglabāts video identifikators.'
+      - &episode_image {name: image, label: Epizodes attēls, widget: image, i18n: duplicate}
+      - {name: guest, label: Viesis, widget: string, i18n: true}
+      - {name: host, label: Moderators, widget: string, default: 'Haralds Matulis', i18n: duplicate}
+      - &episode_description {name: description, label: Apraksts, widget: text, i18n: true}
+      - {name: support, label: Atbalstītāju norāde, widget: text, required: false, i18n: true}
+      - *status
+
+  - name: video_series
+    label: Digitālās pētniecības seriāls
+    label_singular: Videosērija
+    folder: content/video-series
+    create: true
+    format: json
+    extension: json
+    slug: 'serija-{{fields.number}}'
+    i18n: true
+    fields:
+      - *episode_number
+      - {name: title, label: Nosaukums, widget: string, i18n: true}
+      - *video
+      - *episode_image
+      - {name: participants, label: Dalībnieki, widget: list, i18n: duplicate}
+      - *episode_description
+      - *status
+
+  - name: editable_pages
+    label: Lapu saturs
+    i18n: true
+    files:
+      - name: summer_school
+        label: Vasaras skola · sākumlapa
+        file: content/pages/summer-school.json
+        i18n: true
+        fields:
+          - {name: description, label: Īss lapas apraksts meklētājiem, widget: text, i18n: true}
+          - {name: intro, label: Ievads, widget: text, i18n: true}
+          - {name: start_date, label: Sākuma datums, widget: datetime, format: YYYY-MM-DD, date_format: DD.MM.YYYY, time_format: false, i18n: duplicate}
+          - {name: end_date, label: Beigu datums, widget: datetime, format: YYYY-MM-DD, date_format: DD.MM.YYYY, time_format: false, i18n: duplicate}
+          - {name: venue, label: Norises vieta, widget: string, i18n: true}
+          - {name: city, label: Pilsēta un valsts, widget: string, i18n: true}
+          - {name: theme, label: Tēma, widget: string, required: false, i18n: true}
+          - {name: note, label: Paziņojuma teksts, widget: text, i18n: true}
+          - {name: registration_url, label: Pieteikšanās saite, widget: string, required: false, i18n: duplicate}
+          - {name: registration_label, label: Pieteikšanās pogas teksts, widget: string, i18n: true}
+          - {name: about_first, label: Par vasaras skolu · pirmā rindkopa, widget: text, i18n: true}
+          - {name: about_second, label: Par vasaras skolu · otrā rindkopa, widget: text, i18n: true}
+
+  - name: shared_settings
+    label: Arhīvs un atskaņošanas saraksti
+    files:
+      - name: media_settings
+        label: YouTube atskaņošanas saraksti
+        file: content/settings/media.json
+        fields:
+          - {name: podcast, label: Raidieraksta saraksta identifikators, widget: string, hint: 'YouTube saraksta adresē vērtība aiz list=.'}
+          - {name: video-series, label: Videoseriāla saraksta identifikators, widget: string, hint: 'YouTube saraksta adresē vērtība aiz list=.'}
+      - name: summer_school_archive
+        label: Vasaras skolas · arhīva pamatinformācija
+        file: content/settings/summer-school-archive.json
+        fields:
+          - name: years
+            label: Iepriekšējās vasaras skolas
+            widget: list
+            allow_add: false
+            min: 8
+            max: 8
+            summary: '{{fields.year}} · {{fields.theme}}'
+            hint: 'Šeit labo gada nosaukumu, datumus, vietu un attēlu. Pilnās vēsturisko programmu lapas vēl nav pārceltas uz CMS.'
+            fields:
+              - {name: year, label: Gads, widget: hidden}
+              - {name: edition, label: Kārtas numura teksts, widget: string, hint: 'Piemēram, 8th.'}
+              - {name: theme, label: Tēma, widget: string}
+              - {name: dates, label: Norises datumi, widget: string}
+              - {name: place, label: Norises vieta, widget: string}
+              - {name: image, label: Attēls, widget: image, required: false}
+              - {name: topics, label: Tēmas un rīki, widget: list, required: false}
+              - {name: externalUrl, label: Ārējās gada lapas saite, widget: string, required: false}
