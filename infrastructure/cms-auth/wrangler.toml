@@ -6,5 +6,5 @@ workers_dev = true
 
 [vars]
 ALLOWED_DOMAINS = "digitalhumanities.lv"
-# Add GITHUB_CLIENT_ID after registering the site-specific GitHub App.
+GITHUB_CLIENT_ID = "Iv23li82Hy7WKrUhfCDl"
 # Store GITHUB_CLIENT_SECRET with `wrangler secret put`, never in this file.

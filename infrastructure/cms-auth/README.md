@@ -8,22 +8,27 @@ Deploy the actual authenticator directly with Wrangler; no placeholder Worker or
 new GitHub repository is needed. The existing Tradition Archives authenticator
 and its credentials remain separate.
 
-1. Authenticate Wrangler with the site's Cloudflare account.
-2. From this directory, run `wrangler deploy` (tested version: 4.171.1).
-3. Register a GitHub App for this site, with callback
-   `https://digitalhumanities-cms-auth.odd-band-83ae.workers.dev/callback`.
-   Keep token expiration enabled and webhooks disabled. Grant Contents and Pull
-   requests read/write, Metadata read-only, and no Workflows permissions.
-4. Install the App only on `ul-dhc/digitalhumanities.lv`.
-5. Add its public Client ID as `GITHUB_CLIENT_ID` in `wrangler.toml`, then redeploy.
-   The account owner creates the Client Secret and enters it directly into the
-   Cloudflare encrypted secret `GITHUB_CLIENT_SECRET`; do not commit it or paste
-   it in chat.
-6. Confirm `ALLOWED_DOMAINS=digitalhumanities.lv`, then test sign-in at `/admin/`.
+## Deployment status · 2026-12-18
 
-The Worker URL in `public/admin/config.yml` must match the deployed service.
-An initial deployment without GitHub credentials cannot complete authentication.
-Do not announce sign-in as working until a real GitHub login is verified.
+The authenticator is deployed at:
+https://digitalhumanities-cms-auth.odd-band-83ae.workers.dev
+
+- Allowed origin hostname: `digitalhumanities.lv`.
+- GitHub App: https://github.com/apps/sveltia-cms-digitalhumanities-lv
+- App owner: `sanitareins`; App ID: `6283857`.
+- Installed only on `ul-dhc/digitalhumanities.lv` (installation `194492422`).
+- Contents and Pull requests: read/write; Metadata: read-only; Workflows: no access.
+- Callback: `https://digitalhumanities-cms-auth.odd-band-83ae.workers.dev/callback`.
+- Public Client ID is recorded in `wrangler.toml`.
+- The account owner entered `GITHUB_CLIENT_SECRET` directly into Cloudflare as
+  an encrypted production secret. Its value is not held in this repository.
+- A real login from the published `/admin/` remains to be verified after deployment.
+
+For future code/configuration updates, run `pnpm dlx wrangler@4.171.1 deploy`
+from this directory. Keep the existing Cloudflare encrypted secret. To rotate it,
+the account owner creates a new GitHub Client Secret and enters it directly into
+Cloudflare; never commit it or paste it in chat. No GitHub App private key is
+needed for this user OAuth flow.
 
 Editors use their own GitHub accounts and need write access to the site repository.
 The GitHub App cannot give them more access than their own repository permissions.
