@@ -1,7 +1,7 @@
 ---
 import BssdhYearPage from '../../../../components/BssdhYearPage.astro';
-import { bssdhYears } from '../../../../data/bssdh';
-export function getStaticPaths(){ return bssdhYears.filter(({externalUrl}) => !externalUrl).map(({year}) => ({params:{year}})); }
+import { getSummerSchools } from '../../../../data/summer-school-content';
+export function getStaticPaths(){ return getSummerSchools('en').filter(({externalUrl}) => !externalUrl).map(({year}) => ({params:{year}})); }
 const { year } = Astro.params;
 ---
 <BssdhYearPage lang="en" year={year!} />

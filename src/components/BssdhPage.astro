@@ -1,27 +1,34 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBackLink from './HomeBackLink.astro';
-import { bssdhYears } from '../data/bssdh';
+import { getSummerSchools } from '../data/summer-school-content';
+import { summerSchoolPage } from '../data/summer-school-content';
+import { announcementDates } from '../utils/summer-school.mjs';
 interface Props { lang:'lv'|'en'; }
 const { lang } = Astro.props;
 const lv = lang === 'lv';
+const bssdhYears = getSummerSchools(lang);
+const copy = summerSchoolPage[lang];
+const dates = announcementDates(copy, lang);
 ---
-<BaseLayout title="BSSDH – Baltic Summer School of Digital Humanities" description={lv ? 'BSSDH 2027: 26.–30. jūlijā Latvijas Nacionālās bibliotēkas Konferenču centrā, Rīgā.' : 'BSSDH 2027: 26–30 July at the Conference Centre of the National Library of Latvia, Riga.'} lang={lang} alternateUrl={lv ? '/en/bssdh/' : '/lv/bssdh/'}>
+<BaseLayout title="BSSDH – Baltic Summer School of Digital Humanities" description={copy.description} lang={lang} alternateUrl={lv ? '/en/bssdh/' : '/lv/bssdh/'}>
   <div class="bssdh-page">
     <div class="shell"><HomeBackLink lang={lang} /></div>
     <header class="bssdh-hero shell">
-      <div class="bssdh-hero-copy"><p class="event-kicker">BSSDH · SINCE 2018</p><h1>Baltic Summer School of Digital Humanities</h1><p class="lead">{lv ? 'Starptautiska intensīva vasaras skola digitālo pētniecības metožu apguvei humanitāro un sociālo zinātņu pētniekiem, studentiem un kultūras mantojuma profesionāļiem.' : 'An international intensive summer school for researchers and students in the humanities and social sciences, and for cultural heritage professionals learning digital research methods.'}</p><a class="button" href="#archive">{lv ? 'Iepriekšējās vasaras skolas' : 'Explore past editions'} →</a></div>
+      <div class="bssdh-hero-copy"><p class="event-kicker">BSSDH · SINCE 2018</p><h1>Baltic Summer School of Digital Humanities</h1><p class="lead">{copy.intro}</p><a class="button" href="#archive">{lv ? 'Iepriekšējās vasaras skolas' : 'Explore past editions'} →</a></div>
       <section class="bssdh-announcement" aria-labelledby="bssdh-next-title">
         <p class="bssdh-save-date">{lv ? 'Saglabā datumu' : 'Save the date'}</p>
-        <h2 id="bssdh-next-title">BSSDH <span>2027</span></h2>
+        <h2 id="bssdh-next-title">BSSDH <span>{dates.year}</span></h2>
         <dl class="bssdh-next-facts">
-          <div><dt>{lv ? 'Norises laiks' : 'Dates'}</dt><dd><time datetime="2027-07-26">{lv ? '26.' : '26'}</time>–<time datetime="2027-07-30">{lv ? '30. jūlijs, 2027' : '30 July 2027'}</time></dd></div>
-          <div><dt>{lv ? 'Norises vieta' : 'Venue'}</dt><dd>{lv ? 'Latvijas Nacionālās bibliotēkas Konferenču centrs' : 'National Library of Latvia, Conference Centre'}<span>{lv ? 'Rīga, Latvija' : 'Riga, Latvia'}</span></dd></div>
+          <div><dt>{lv ? 'Norises laiks' : 'Dates'}</dt><dd><time datetime={copy.start_date}>{dates.startLabel}</time>–<time datetime={copy.end_date}>{dates.endLabel}</time></dd></div>
+          <div><dt>{lv ? 'Norises vieta' : 'Venue'}</dt><dd>{copy.venue}<span>{copy.city}</span></dd></div>
         </dl>
-        <p class="bssdh-next-note">{lv ? 'Vasaras skolas tēmu, programmu un informāciju par pieteikšanos publicēsim vēlāk.' : 'The summer school theme, programme and application details will be announced later.'}</p>
+        <p class="bssdh-next-note">{copy.note}</p>
+        {copy.theme && <p class="bssdh-theme">{copy.theme}</p>}
+        {copy.registration_url && <a class="button" href={copy.registration_url} target="_blank" rel="noopener noreferrer">{copy.registration_label}</a>}
       </section>
     </header>
-    <section class="shell bssdh-about"><h2>{lv ? 'Par BSSDH' : 'About BSSDH'}</h2><div><p>{lv ? 'Baltijas digitālo humanitāro zinātņu vasaras skola kopš 2018. gada Rīgā veido mācību un sadarbības vidi, kurā digitālās humanitārās zinātnes tiek apgūtas lekcijās, praktiskās darbnīcās un kopīgā pieredzes apmaiņā.' : 'Since 2018, the Baltic Summer School of Digital Humanities has created a learning and collaboration environment in Riga where digital humanities are explored through lectures, practical workshops and peer exchange.'}</p><p>{lv ? 'Programmā nav nepieciešamas priekšzināšanas programmēšanā. Tās tēmas katru gadu mainās – no teksta ieguves, programmēšanas un datu vizualizācijas līdz vēsturiskajiem tīkliem, lielajiem valodu modeļiem un kultūras datu analītikai.' : 'No prior programming experience is required. The annual themes range from text mining, coding and data visualisation to historical networks, large language models and cultural data analytics.'}</p></div></section>
+    <section class="shell bssdh-about"><h2>{lv ? 'Par BSSDH' : 'About BSSDH'}</h2><div><p>{copy.about_first}</p><p>{copy.about_second}</p></div></section>
     <section id="archive" class="shell bssdh-archive">
       <header><h2>{lv ? 'Arhīvs' : 'Archive'}</h2></header>
       <div class="bssdh-archive-list">

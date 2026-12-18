@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 11,
+    "video": "CXPysvD5cXc",
+    "title": "Digitālās metodes vēstures pētniecībā",
+    "description": "Saruna par digitālo metožu izmantošanu vēstures pētniecībā un Latvijas Kara muzeja vēsturnieka pieredzi darbā ar digitāliem avotiem un pētniecības pieejām.",
+    "image": "/assets/podcast/episode-11.jpg",
+    "status": "published",
+    "guest": "Jānis Tomaševskis",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 11,
+    "video": "CXPysvD5cXc",
+    "title": "Digital Methods in Historical Research",
+    "description": "A conversation about using digital methods in historical research and a Latvian War Museum historian’s experience of working with digital sources and research approaches.",
+    "image": "/assets/podcast/episode-11.jpg",
+    "status": "published",
+    "guest": "Jānis Tomaševskis",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

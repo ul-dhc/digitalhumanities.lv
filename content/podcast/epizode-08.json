@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 8,
+    "video": "9SdsVKlm_v0",
+    "title": "Valodu tehnoloģijas un DH",
+    "description": "Saruna par valodu tehnoloģiju vēsturi Latvijā, Mākslīgā intelekta laboratoriju, lielajiem valodu modeļiem latviešu valodā un valodas resursiem CLARIN repozitorijā.",
+    "image": "/assets/podcast/episode-08.jpg",
+    "status": "published",
+    "guest": "Inguna Skadiņa",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 8,
+    "video": "9SdsVKlm_v0",
+    "title": "Language Technologies and Digital Humanities",
+    "description": "A conversation about the history of language technologies in Latvia, the Artificial Intelligence Laboratory, large language models for Latvian and language resources in the CLARIN repository.",
+    "image": "/assets/podcast/episode-08.jpg",
+    "status": "published",
+    "guest": "Inguna Skadiņa",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

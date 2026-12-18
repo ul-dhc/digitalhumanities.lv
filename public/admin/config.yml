@@ -1,0 +1,1376 @@
+# yaml-language-server: $schema=https://sveltiacms.app/schema.json
+backend:
+  name: github
+  repo: ul-dhc/digitalhumanities.lv
+  branch: main
+  auth_methods:
+  - oauth
+  base_url: https://digitalhumanities-cms-auth.odd-band-83ae.workers.dev
+site_url: https://digitalhumanities.lv
+display_url: https://digitalhumanities.lv
+logo:
+  src: "/favicon.svg"
+  show_in_header: false
+publish_mode: editorial_workflow
+media_folder: public/media/uploads
+public_folder: "/media/uploads"
+i18n:
+  structure: single_file
+  locales:
+  - lv
+  - en
+  default_locale: lv
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+collections:
+- name: news
+  label: Jaunumi un notikumi
+  label_singular: Jaunums
+  description: Jauni CMS ieraksti. Esošos Google Sheets ierakstus turpiniet rediģēt
+    tabulā. Saglabātie melnraksti kļūst publiski tikai pēc publicēšanas un vietnes
+    pārbūves.
+  folder: content/news
+  create: true
+  delete: true
+  format: json
+  extension: json
+  slug: "{{slug}}"
+  i18n: true
+  fields:
+  - name: title
+    label: Nosaukums
+    widget: string
+    i18n: true
+  - name: content_type
+    label: Satura veids
+    widget: select
+    options:
+    - label: Ziņa
+      value: news
+    - label: Pasākums
+      value: event
+    default: news
+    i18n: duplicate
+  - name: published_at
+    label: Publicēšanas datums
+    widget: datetime
+    format: YYYY-MM-DD
+    date_format: DD.MM.YYYY
+    time_format: false
+    i18n: duplicate
+    hint: Datums attēlošanai vietnē. Nākotnes datums pats par sevi neatliek publicēšanu.
+  - name: event_date
+    label: Pasākuma datums
+    widget: datetime
+    format: YYYY-MM-DD
+    date_format: DD.MM.YYYY
+    time_format: false
+    required: false
+    i18n: duplicate
+    hint: Pasākumam obligāts, parastai ziņai nav jāaizpilda.
+  - name: summary
+    label: Īss ievads
+    widget: text
+    i18n: true
+  - name: image_url
+    label: Galvenais attēls
+    widget: image
+    required: false
+    i18n: duplicate
+    hint: Izvēlieties vai augšupielādējiet attēlu. Tā izkārtojumu nosaka vietnes veidne.
+  - name: image_alt
+    label: Attēla apraksts
+    widget: string
+    required: false
+    i18n: true
+    hint: Ja pievienots attēls, obligāti īsi aprakstiet tajā redzamo.
+  - name: body_markdown
+    label: Pilns teksts
+    widget: richtext
+    i18n: true
+    buttons:
+    - bold
+    - link
+    - bulleted-list
+    editor_components: []
+    modes:
+    - rich_text
+  - name: external_url
+    label: Papildu informācijas saite
+    widget: string
+    required: false
+    i18n: true
+  - name: featured
+    label: Izcelt sākumlapā
+    widget: boolean
+    default: false
+    i18n: duplicate
+  - name: status
+    widget: hidden
+    default: published
+    i18n: duplicate
+- name: seminars
+  label: Semināri
+  label_singular: Seminārs
+  description: Jauni CMS semināri. Saglabājiet melnrakstu, pārbaudiet abas valodas
+    un tad publicējiet. Esošie semināri joprojām rediģējami Google Sheets.
+  folder: content/seminars
+  create: true
+  delete: true
+  format: json
+  extension: json
+  slug: "{{slug}}"
+  i18n: true
+  fields:
+  - name: title
+    label: Nosaukums
+    widget: string
+    i18n: true
+  - name: published_at
+    label: Publicēšanas datums
+    widget: datetime
+    format: YYYY-MM-DD
+    date_format: DD.MM.YYYY
+    time_format: false
+    i18n: duplicate
+    hint: Datums attēlošanai vietnē. Nākotnes datums pats par sevi neatliek publicēšanu.
+  - name: event_date
+    label: Semināra datums
+    widget: datetime
+    format: YYYY-MM-DD
+    date_format: DD.MM.YYYY
+    time_format: false
+    i18n: duplicate
+  - name: event_time
+    label: Sākuma laiks Rīgā
+    widget: string
+    required: false
+    pattern:
+    - "^([01][0-9]|2[0-3]):[0-5][0-9]$"
+    - Ievadiet laiku, piemēram, 14:00.
+    i18n: duplicate
+  - name: speakers
+    label: Lektori
+    widget: string
+    required: false
+    i18n: true
+  - name: location
+    label: Norises vieta
+    widget: string
+    required: false
+    i18n: true
+  - name: summary
+    label: Īss ievads
+    widget: text
+    i18n: true
+  - name: image_url
+    label: Galvenais attēls
+    widget: image
+    required: false
+    i18n: duplicate
+    hint: Izvēlieties vai augšupielādējiet attēlu. Tā izkārtojumu nosaka vietnes veidne.
+  - name: image_alt
+    label: Attēla apraksts
+    widget: string
+    required: false
+    i18n: true
+    hint: Ja pievienots attēls, obligāti īsi aprakstiet tajā redzamo.
+  - name: body_markdown
+    label: Pilns teksts
+    widget: richtext
+    i18n: true
+    buttons:
+    - bold
+    - link
+    - bulleted-list
+    editor_components: []
+    modes:
+    - rich_text
+  - name: registration_url
+    label: Reģistrācijas saite
+    widget: string
+    required: false
+    i18n: true
+  - name: recording_url
+    label: Ieraksta saite
+    widget: string
+    required: false
+    i18n: true
+  - name: external_url
+    label: Papildu informācijas saite
+    widget: string
+    required: false
+    i18n: true
+  - name: featured
+    label: Izcelt sākumlapā
+    widget: boolean
+    default: false
+    i18n: duplicate
+  - name: status
+    widget: hidden
+    default: published
+    i18n: duplicate
+- name: podcast
+  label: Raidieraksts
+  label_singular: Epizode
+  description: Esošās un jaunās epizodes. Izmaiņas šeit atjaunina raidieraksta sadaļu;
+    paziņojumu aktualitātēs vajadzības gadījumā pievienojiet atsevišķi.
+  folder: content/podcast
+  media_folder: "/public/assets/podcast"
+  public_folder: "/assets/podcast"
+  create: true
+  format: json
+  extension: json
+  slug: epizode-{{fields.number}}
+  i18n: true
+  fields:
+  - name: number
+    label: Epizodes numurs
+    widget: number
+    value_type: int
+    min: 1
+    i18n: duplicate
+    hint: Numuram jābūt unikālam. Pēc publicēšanas to nemainiet, jo tas nosaka saiti
+      uz epizodi.
+  - name: title
+    label: Nosaukums
+    widget: string
+    i18n: true
+  - name: video
+    label: YouTube video saite
+    widget: string
+    i18n: duplicate
+    hint: Ielīmējiet pilnu YouTube vai youtu.be saiti. Esošajiem ierakstiem var būt
+      saglabāts video identifikators.
+  - name: image
+    label: Epizodes attēls
+    widget: image
+    i18n: duplicate
+  - name: guest
+    label: Viesis
+    widget: string
+    i18n: true
+  - name: host
+    label: Moderators
+    widget: string
+    default: Haralds Matulis
+    i18n: duplicate
+  - name: description
+    label: Apraksts
+    widget: text
+    i18n: true
+  - name: support
+    label: Atbalstītāju norāde
+    widget: text
+    required: false
+    i18n: true
+  - name: status
+    widget: hidden
+    default: published
+    i18n: duplicate
+- name: video_series
+  label: Digitālās pētniecības seriāls
+  label_singular: Videosērija
+  folder: content/video-series
+  media_folder: "/public/assets/digital-research-series"
+  public_folder: "/assets/digital-research-series"
+  create: true
+  format: json
+  extension: json
+  slug: serija-{{fields.number}}
+  i18n: true
+  fields:
+  - name: number
+    label: Epizodes numurs
+    widget: number
+    value_type: int
+    min: 1
+    i18n: duplicate
+    hint: Numuram jābūt unikālam. Pēc publicēšanas to nemainiet, jo tas nosaka saiti
+      uz epizodi.
+  - name: title
+    label: Nosaukums
+    widget: string
+    i18n: true
+  - name: video
+    label: YouTube video saite
+    widget: string
+    i18n: duplicate
+    hint: Ielīmējiet pilnu YouTube vai youtu.be saiti. Esošajiem ierakstiem var būt
+      saglabāts video identifikators.
+  - name: image
+    label: Epizodes attēls
+    widget: image
+    i18n: duplicate
+  - name: participants
+    label: Dalībnieki
+    widget: list
+    i18n: duplicate
+  - name: description
+    label: Apraksts
+    widget: text
+    i18n: true
+  - name: status
+    widget: hidden
+    default: published
+    i18n: duplicate
+- name: editable_pages
+  label: Lapu saturs
+  i18n: true
+  files:
+  - name: summer_school
+    label: Vasaras skola · sākumlapa
+    file: content/pages/summer-school.json
+    i18n: true
+    fields:
+    - name: description
+      label: Īss lapas apraksts meklētājiem
+      widget: text
+      i18n: true
+    - name: intro
+      label: Ievads
+      widget: text
+      i18n: true
+    - name: start_date
+      label: Sākuma datums
+      widget: datetime
+      format: YYYY-MM-DD
+      date_format: DD.MM.YYYY
+      time_format: false
+      i18n: duplicate
+    - name: end_date
+      label: Beigu datums
+      widget: datetime
+      format: YYYY-MM-DD
+      date_format: DD.MM.YYYY
+      time_format: false
+      i18n: duplicate
+    - name: venue
+      label: Norises vieta
+      widget: string
+      i18n: true
+    - name: city
+      label: Pilsēta un valsts
+      widget: string
+      i18n: true
+    - name: theme
+      label: Tēma
+      widget: string
+      required: false
+      i18n: true
+    - name: note
+      label: Paziņojuma teksts
+      widget: text
+      i18n: true
+    - name: registration_url
+      label: Pieteikšanās saite
+      widget: string
+      required: false
+      i18n: duplicate
+    - name: registration_label
+      label: Pieteikšanās pogas teksts
+      widget: string
+      i18n: true
+    - name: about_first
+      label: Par vasaras skolu · pirmā rindkopa
+      widget: text
+      i18n: true
+    - name: about_second
+      label: Par vasaras skolu · otrā rindkopa
+      widget: text
+      i18n: true
+- name: shared_settings
+  label: Atskaņošanas saraksti
+  files:
+  - name: media_settings
+    label: YouTube atskaņošanas saraksti
+    file: content/settings/media.json
+    fields:
+    - name: podcast
+      label: Raidieraksta saraksta identifikators
+      widget: string
+      hint: YouTube saraksta adresē vērtība aiz list=.
+    - name: video-series
+      label: Videoseriāla saraksta identifikators
+      widget: string
+      hint: YouTube saraksta adresē vērtība aiz list=.
+- name: projects
+  label: Projekti
+  label_singular: Projekts
+  folder: content/projects
+  create: true
+  format: json
+  extension: json
+  slug: "{{fields.id}}"
+  identifier_field: title
+  i18n: true
+  media_folder: "/public"
+  public_folder: "/"
+  description: Projekta kartīte un pilnā lapa. Esošās norises ir satura blokos; jaunus
+    paziņojumus pievieno sadaļā Projektu jaunumi.
+  fields:
+  - name: id
+    label: Projekta adrese
+    widget: string
+    i18n: duplicate
+    pattern:
+    - "^[a-z0-9][a-z0-9-]*$"
+    - Lietojiet mazos latīņu burtus, ciparus un defises.
+    hint: Piemēram, digilate. Pēc publicēšanas nemainiet.
+  - name: title
+    label: Nosaukums kartītē
+    widget: string
+    i18n: true
+  - name: detail_title
+    label: Nosaukums projekta lapā
+    widget: string
+    i18n: true
+  - name: acronym
+    label: Saīsinājums
+    widget: string
+    i18n: true
+  - name: visualAcronym
+    label: Īsais burtojums attēla vietā
+    widget: string
+    i18n: true
+    required: false
+  - name: years
+    label: Projekta gadi
+    widget: string
+    i18n: duplicate
+  - name: status
+    label: Projekta statuss
+    widget: select
+    i18n: duplicate
+    options:
+    - label: Aktīvs
+      value: active
+    - label: Pabeigts
+      value: completed
+    default: active
+  - name: description
+    label: Īss apraksts
+    widget: text
+    i18n: true
+  - name: tags
+    label: Atslēgvārdi
+    widget: list
+    i18n: true
+    required: false
+  - name: image
+    label: Kartītes attēls
+    widget: image
+    i18n: true
+    required: false
+  - name: imageStyle
+    label: Kartītes attēla attēlojums
+    widget: select
+    i18n: duplicate
+    options:
+    - label: Logotips
+      value: logo
+    - label: Fotogrāfija
+      value: cover
+    - label: Saīsinājums
+      value: placeholder
+    default: logo
+  - name: url
+    label: Projekta ārējā vietne
+    widget: string
+    i18n: true
+    required: false
+  - name: order
+    label: Secība sarakstā
+    widget: number
+    i18n: duplicate
+    value_type: int
+    default: 100
+  - name: detail_enabled
+    label: Rādīt pilno lapu šajā valodā
+    widget: boolean
+    i18n: true
+    default: true
+  - name: blocks
+    label: Projekta apraksts un vēsturiskās norises
+    widget: list
+    i18n: true
+    types:
+    - name: paragraph
+      label: Rindkopa
+      widget: object
+      fields:
+      - name: text
+        label: Teksts
+        widget: text
+        i18n: true
+        required: false
+      - name: links
+        label: Saites
+        widget: list
+        i18n: true
+        fields:
+        - name: text
+          label: Saites teksts
+          widget: string
+          i18n: true
+          required: false
+        - name: url
+          label: Adrese
+          widget: string
+          i18n: true
+        collapsed: true
+        required: false
+    - name: title
+      label: Lielais virsraksts
+      widget: object
+      fields:
+      - name: text
+        label: Teksts
+        widget: text
+        i18n: true
+        required: false
+      - name: links
+        label: Saites
+        widget: list
+        i18n: true
+        fields:
+        - name: text
+          label: Saites teksts
+          widget: string
+          i18n: true
+          required: false
+        - name: url
+          label: Adrese
+          widget: string
+          i18n: true
+        collapsed: true
+        required: false
+    - name: section
+      label: Sadaļas virsraksts
+      widget: object
+      fields:
+      - name: text
+        label: Teksts
+        widget: text
+        i18n: true
+        required: false
+      - name: links
+        label: Saites
+        widget: list
+        i18n: true
+        fields:
+        - name: text
+          label: Saites teksts
+          widget: string
+          i18n: true
+          required: false
+        - name: url
+          label: Adrese
+          widget: string
+          i18n: true
+        collapsed: true
+        required: false
+    - name: subheading
+      label: Apakšvirsraksts
+      widget: object
+      fields:
+      - name: text
+        label: Teksts
+        widget: text
+        i18n: true
+        required: false
+      - name: links
+        label: Saites
+        widget: list
+        i18n: true
+        fields:
+        - name: text
+          label: Saites teksts
+          widget: string
+          i18n: true
+          required: false
+        - name: url
+          label: Adrese
+          widget: string
+          i18n: true
+        collapsed: true
+        required: false
+    - name: list_item
+      label: Saraksta punkts
+      widget: object
+      fields:
+      - name: text
+        label: Teksts
+        widget: text
+        i18n: true
+        required: false
+      - name: links
+        label: Saites
+        widget: list
+        i18n: true
+        fields:
+        - name: text
+          label: Saites teksts
+          widget: string
+          i18n: true
+          required: false
+        - name: url
+          label: Adrese
+          widget: string
+          i18n: true
+        collapsed: true
+        required: false
+    - name: image
+      label: Attēls
+      widget: object
+      fields:
+      - name: src
+        label: Attēls
+        widget: image
+        i18n: true
+      - name: alt
+        label: Attēla apraksts
+        widget: string
+        i18n: true
+        required: false
+    collapsed: true
+    required: false
+  - name: alternate_url
+    label: alternate_url
+    widget: hidden
+    i18n: true
+    default: ''
+- name: project_news
+  label: Projektu jaunumi
+  label_singular: Projekta jaunums
+  folder: content/project-news
+  create: true
+  format: json
+  extension: json
+  slug: "{{slug}}"
+  i18n: true
+  media_folder: "/public"
+  public_folder: "/"
+  description: Esošie DigiLATEs jaunumi un jaunas ziņas jebkuram projektam. Šis saturs
+    vairs netiek importēts no Google Sheets.
+  fields:
+  - name: project_id
+    label: Projekts
+    widget: relation
+    i18n: duplicate
+    collection: projects
+    search_fields:
+    - title
+    - acronym
+    - id
+    value_field: id
+    display_fields:
+    - title
+  - name: title
+    label: Nosaukums
+    widget: string
+    i18n: true
+  - name: content_type
+    label: Veids
+    widget: select
+    i18n: duplicate
+    options:
+    - label: Ziņa
+      value: news
+    - label: Pasākums
+      value: event
+    default: news
+  - name: published_at
+    label: Publicēšanas datums
+    widget: datetime
+    i18n: duplicate
+    format: YYYY-MM-DD
+    date_format: DD.MM.YYYY
+    time_format: false
+  - name: event_date
+    label: Pasākuma datums
+    widget: datetime
+    i18n: duplicate
+    format: YYYY-MM-DD
+    date_format: DD.MM.YYYY
+    time_format: false
+    required: false
+  - name: summary
+    label: Ievads
+    widget: text
+    i18n: true
+  - name: body_markdown
+    label: Pilns teksts
+    widget: richtext
+    i18n: true
+    buttons:
+    - bold
+    - link
+    - bulleted-list
+    editor_components: []
+    modes:
+    - rich_text
+  - name: image_url
+    label: Attēls
+    widget: image
+    i18n: duplicate
+    required: false
+  - name: image_alt
+    label: Attēla apraksts
+    widget: string
+    i18n: true
+    required: false
+  - name: external_url
+    label: Papildu saite
+    widget: string
+    i18n: true
+    required: false
+  - name: featured
+    label: Izcelt
+    widget: boolean
+    i18n: duplicate
+    default: false
+  - name: status
+    label: status
+    widget: hidden
+    i18n: true
+    default: published
+  - name: record_id
+    label: record_id
+    widget: hidden
+    i18n: true
+    default: ''
+  - name: translation_id
+    label: translation_id
+    widget: hidden
+    i18n: true
+    default: ''
+  - name: slug
+    label: slug
+    widget: hidden
+    i18n: true
+    default: ''
+  - name: sort_order
+    label: sort_order
+    widget: hidden
+    i18n: true
+    default: 0
+- name: conferences
+  label: Konferences un forumi
+  label_singular: Pasākuma lapa
+  folder: content/conferences
+  create: true
+  format: json
+  extension: json
+  slug: "{{slug}}"
+  i18n: true
+  media_folder: "/public"
+  public_folder: "/"
+  fields:
+  - name: title
+    label: Lapas nosaukums
+    widget: string
+    i18n: true
+  - name: slug
+    label: Lapas adrese
+    widget: string
+    i18n: true
+    pattern:
+    - "^[a-z0-9][a-z0-9-]*$"
+    - Lietojiet mazos latīņu burtus, ciparus un defises.
+    hint: Saglabājiet nemainīgu pēc publicēšanas.
+  - name: kicker
+    label: Īsais virsraksts virs nosaukuma
+    widget: string
+    i18n: true
+  - name: dates
+    label: Norises datumi
+    widget: string
+    i18n: true
+  - name: place
+    label: Norises vieta
+    widget: string
+    i18n: true
+  - name: appearance
+    label: Veidne
+    widget: select
+    i18n: duplicate
+    options:
+    - label: Konference
+      value: clarin
+    - label: Forums
+      value: baltic
+    default: clarin
+  - name: year
+    label: Gads
+    widget: string
+    i18n: duplicate
+  - name: card_title
+    label: Nosaukums pasākumu sarakstā
+    widget: string
+    i18n: true
+  - name: card_date
+    label: Datumi pasākumu sarakstā
+    widget: string
+    i18n: true
+  - name: summary
+    label: Īss apraksts
+    widget: text
+    i18n: true
+  - name: listing_url
+    label: Atvērt citu adresi no kartītes
+    widget: string
+    i18n: true
+    required: false
+    hint: Atstājiet tukšu, lai kartīte atvērtu šo pasākuma lapu.
+  - name: order
+    label: Secība sarakstā
+    widget: number
+    i18n: duplicate
+    value_type: int
+    default: 100
+  - name: status
+    label: status
+    widget: hidden
+    i18n: true
+    default: published
+  - name: sections
+    label: Lapas sadaļas
+    widget: list
+    i18n: true
+    fields:
+    - name: title
+      label: Virsraksts
+      widget: string
+      i18n: true
+    - name: nav_label
+      label: Nosaukums lapas izvēlnē
+      widget: string
+      i18n: true
+      required: false
+    - name: anchor
+      label: Sadaļas saite
+      widget: string
+      i18n: true
+      pattern:
+      - "^[a-z0-9][a-z0-9-]*$"
+      - Mazie latīņu burti, cipari un defises.
+      hint: Piemēram, programma. Esošām sadaļām nemainiet.
+    - name: blocks
+      label: Sadaļas saturs
+      widget: list
+      i18n: true
+      types:
+      - name: text
+        label: Teksts
+        widget: object
+        fields:
+        - name: body
+          label: Teksts
+          widget: richtext
+          i18n: true
+          format: html
+          modes:
+          - rich_text
+          buttons:
+          - bold
+          - italic
+          - link
+          - heading-two
+          - heading-three
+          - bulleted-list
+          - numbered-list
+          editor_components:
+          - image
+          required: false
+      - name: days
+        label: Programmas dienas
+        widget: object
+        fields:
+        - name: days
+          label: Dienas
+          widget: list
+          i18n: true
+          fields:
+          - name: title
+            label: Dienas nosaukums
+            widget: string
+            i18n: true
+          - name: body
+            label: Programma un apraksts
+            widget: richtext
+            i18n: true
+            format: html
+            modes:
+            - rich_text
+            buttons:
+            - bold
+            - italic
+            - link
+            - heading-two
+            - heading-three
+            - bulleted-list
+            - numbered-list
+            editor_components:
+            - image
+            required: false
+          collapsed: true
+          required: false
+      - name: buttons
+        label: Pogas
+        widget: object
+        fields:
+        - name: links
+          label: Pogas
+          widget: list
+          i18n: true
+          fields:
+          - name: text
+            label: Pogas teksts
+            widget: string
+            i18n: true
+          - name: url
+            label: Adrese
+            widget: string
+            i18n: true
+          - name: style
+            label: Izskats
+            widget: select
+            i18n: true
+            options:
+            - primary
+            - secondary
+            default: primary
+          collapsed: true
+          required: false
+      - name: video
+        label: Videoieraksts
+        widget: object
+        fields:
+        - name: video
+          label: YouTube saite
+          widget: string
+          i18n: true
+        - name: title
+          label: Ieraksta nosaukums
+          widget: string
+          i18n: true
+      - name: link
+        label: Saite
+        widget: object
+        fields:
+        - name: text
+          label: Saites teksts
+          widget: string
+          i18n: true
+        - name: url
+          label: Adrese
+          widget: string
+          i18n: true
+      collapsed: true
+      required: false
+    collapsed: true
+    required: false
+- name: summer_schools
+  label: Vasaras skolas · pilnās lapas
+  label_singular: Vasaras skola
+  folder: content/summer-schools
+  create: true
+  format: json
+  extension: json
+  slug: "{{fields.year}}"
+  identifier_field: year
+  i18n: true
+  media_folder: "/public"
+  public_folder: "/"
+  description: Gadu lapas ar programmu, lekcijām, organizatoriem un galeriju. Esošais
+    vēsturiskais saturs saglabāts darba valodā; to var tulkot. Jaunam gadam izveido
+    ierakstu ar gada skaitli.
+  fields:
+  - name: year
+    label: Gads
+    widget: string
+    i18n: duplicate
+    pattern:
+    - "^[0-9]{4}$"
+    - Ievadiet četrciparu gadu.
+    hint: Nosaka lapas adresi. Esošām lapām nemainiet.
+  - name: edition
+    label: Kārtas numura teksts
+    widget: string
+    i18n: true
+    hint: Piemēram, 8th.
+  - name: theme
+    label: Tēma
+    widget: string
+    i18n: true
+  - name: dates
+    label: Norises datumi
+    widget: string
+    i18n: true
+  - name: place
+    label: Norises vieta
+    widget: string
+    i18n: true
+  - name: image
+    label: Galvenais attēls
+    widget: image
+    i18n: duplicate
+    required: false
+  - name: topics
+    label: Tēmas un rīki
+    widget: list
+    i18n: true
+    required: false
+  - name: externalUrl
+    label: Ārējā gada lapa
+    widget: string
+    i18n: duplicate
+    required: false
+    hint: Aizpilda tikai tad, ja šī gada lapa atrodas citā vietnē.
+  - name: status
+    label: status
+    widget: hidden
+    i18n: true
+    default: published
+  - name: overview
+    label: Pārskats, vēsturiskie organizatori un atbalstītāji
+    widget: list
+    i18n: true
+    fields:
+    - name: heading
+      label: Nosaukums
+      widget: richtext
+      i18n: true
+      format: html
+      modes:
+      - rich_text
+      buttons:
+      - bold
+      - italic
+      - link
+      - heading-two
+      - heading-three
+      - bulleted-list
+      - numbered-list
+      editor_components:
+      - image
+      required: false
+    - name: level
+      label: level
+      widget: hidden
+      i18n: true
+      default: h2
+    - name: body
+      label: Apraksts
+      widget: richtext
+      i18n: true
+      format: html
+      modes:
+      - rich_text
+      buttons:
+      - bold
+      - italic
+      - link
+      - heading-two
+      - heading-three
+      - bulleted-list
+      - numbered-list
+      editor_components:
+      - image
+      required: false
+    collapsed: true
+    required: false
+    summary: "{{fields.heading}}"
+  - name: programme
+    label: Programma
+    widget: list
+    i18n: true
+    types:
+    - name: text
+      label: Ievads vai piezīme
+      widget: object
+      fields:
+      - name: body
+        label: Teksts
+        widget: richtext
+        i18n: true
+        format: html
+        modes:
+        - rich_text
+        buttons:
+        - bold
+        - italic
+        - link
+        - heading-two
+        - heading-three
+        - bulleted-list
+        - numbered-list
+        editor_components:
+        - image
+        required: false
+    - name: table
+      label: Programmas tabula
+      widget: object
+      fields:
+      - name: rows
+        label: Programmas rindas
+        widget: list
+        i18n: true
+        fields:
+        - name: day
+          label: Dienas virsraksta rinda
+          widget: boolean
+          i18n: true
+          default: false
+        - name: cells
+          label: Laiks, saturs un citas šūnas
+          widget: list
+          i18n: true
+          fields:
+          - name: body
+            label: Šūnas saturs
+            widget: richtext
+            i18n: true
+            format: html
+            modes:
+            - rich_text
+            buttons:
+            - bold
+            - italic
+            - link
+            - heading-two
+            - heading-three
+            - bulleted-list
+            - numbered-list
+            editor_components:
+            - image
+            required: false
+          - name: header
+            label: Kolonnas virsraksts
+            widget: boolean
+            i18n: true
+            default: false
+          - name: colspan
+            label: Apvienotās kolonnas
+            widget: number
+            i18n: true
+            value_type: int
+            default: 1
+            min: 1
+            max: 100
+          - name: rowspan
+            label: Apvienotās rindas
+            widget: number
+            i18n: true
+            value_type: int
+            default: 1
+            min: 1
+            max: 100
+          collapsed: true
+          required: false
+        collapsed: true
+        required: false
+    collapsed: true
+    required: false
+  - name: lectures
+    label: Lekcijas, darbnīcas un lektori
+    widget: list
+    i18n: true
+    fields:
+    - name: heading
+      label: Nosaukums
+      widget: richtext
+      i18n: true
+      format: html
+      modes:
+      - rich_text
+      buttons:
+      - bold
+      - italic
+      - link
+      - heading-two
+      - heading-three
+      - bulleted-list
+      - numbered-list
+      editor_components:
+      - image
+      required: false
+    - name: level
+      label: level
+      widget: hidden
+      i18n: true
+      default: h2
+    - name: body
+      label: Apraksts
+      widget: richtext
+      i18n: true
+      format: html
+      modes:
+      - rich_text
+      buttons:
+      - bold
+      - italic
+      - link
+      - heading-two
+      - heading-three
+      - bulleted-list
+      - numbered-list
+      editor_components:
+      - image
+      required: false
+    collapsed: true
+    required: false
+    summary: "{{fields.heading}}"
+  - name: venue
+    label: Praktiskā informācija un norises vieta
+    widget: richtext
+    i18n: true
+    format: html
+    modes:
+    - rich_text
+    buttons:
+    - bold
+    - italic
+    - link
+    - heading-two
+    - heading-three
+    - bulleted-list
+    - numbered-list
+    editor_components:
+    - image
+    required: false
+  - name: registration
+    label: Reģistrācija
+    widget: richtext
+    i18n: true
+    format: html
+    modes:
+    - rich_text
+    buttons:
+    - bold
+    - italic
+    - link
+    - heading-two
+    - heading-three
+    - bulleted-list
+    - numbered-list
+    editor_components:
+    - image
+    required: false
+  - name: organizations
+    label: Institūcijas un organizatori
+    widget: list
+    i18n: true
+    fields:
+    - name: name
+      label: Institūcija
+      widget: string
+      i18n: true
+    - name: url
+      label: Vietnes adrese
+      widget: string
+      i18n: true
+      required: false
+    - name: members
+      label: Organizatori
+      widget: list
+      i18n: true
+      required: false
+    collapsed: true
+    required: false
+  - name: supporters
+    label: Atbalstītāji
+    widget: list
+    i18n: true
+    fields:
+    - name: name
+      label: Nosaukums
+      widget: string
+      i18n: true
+    - name: url
+      label: Saite
+      widget: string
+      i18n: true
+      required: false
+    - name: reference
+      label: Projekta numurs vai papildu norāde
+      widget: string
+      i18n: true
+      required: false
+    collapsed: true
+    required: false
+  - name: contact
+    label: Kontaktpersona
+    widget: object
+    i18n: true
+    required: false
+    fields:
+    - name: name
+      label: Vārds un amats
+      widget: string
+      i18n: true
+      required: false
+    - name: email
+      label: E-pasts
+      widget: string
+      i18n: true
+      required: false
+  - name: logos
+    label: Organizatoru un atbalstītāju logotipi
+    widget: list
+    i18n: true
+    fields:
+    - name: src
+      label: Logotips
+      widget: image
+      i18n: true
+    - name: dark_src
+      label: Logotips tumšajai tēmai
+      widget: image
+      i18n: true
+      required: false
+    - name: alt
+      label: Institūcijas nosaukums
+      widget: string
+      i18n: true
+    - name: class_name
+      label: class_name
+      widget: hidden
+      i18n: true
+      default: ''
+    collapsed: true
+    required: false
+  - name: gallery
+    label: Galerija
+    widget: list
+    i18n: true
+    fields:
+    - name: src
+      label: Attēls
+      widget: image
+      i18n: true
+    - name: alt
+      label: Attēla apraksts
+      widget: string
+      i18n: true
+      required: false
+    - name: href
+      label: Saite uz pilno attēlu
+      widget: string
+      i18n: true
+      required: false
+    - name: width
+      label: width
+      widget: hidden
+      i18n: true
+      default: ''
+    - name: height
+      label: height
+      widget: hidden
+      i18n: true
+      default: ''
+    collapsed: true
+    required: false

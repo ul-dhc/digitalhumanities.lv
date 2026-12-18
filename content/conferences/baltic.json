@@ -1,0 +1,192 @@
+{
+  "lv": {
+    "slug": "baltijas-dh-forums-2024",
+    "title": "Baltic DH Forum",
+    "kicker": "BALTIC DIGITAL HUMANITIES",
+    "dates": "25–26 April 2024",
+    "place": "House of Science, University of Latvia · Riga",
+    "appearance": "baltic",
+    "status": "published",
+    "year": "2024",
+    "card_title": "Baltijas DH forums",
+    "card_date": "25.–26. aprīlis",
+    "summary": "Pirmais Baltijas digitālo humanitāro zinātņu forums – konference, demonstrāciju sesija un starptautiska tīklošanās Rīgā.",
+    "listing_url": "/en/events/baltic-dh-forum-2024/",
+    "order": 1,
+    "sections": [
+      {
+        "anchor": "overview",
+        "title": "Overview",
+        "blocks": [
+          {
+            "type": "text",
+            "body": "<p>Digital humanities have become a solid part of the research landscapes in the Baltic countries. The Baltic DH Forum brought the communities of Estonia, Latvia and Lithuania together to reflect on the development of the field and to shape future collaboration.</p><p>The first day comprised invited talks from Baltic research communities, ministries and European research infrastructures, including CLARIN ERIC and DARIAH-EU. The second day provided a platform for projects, digital resources, tools and educational initiatives.</p>"
+          },
+          {
+            "type": "buttons",
+            "links": [
+              {
+                "text": "Poster explorer ↗",
+                "url": "https://baltic-dh.spread.name",
+                "style": "primary"
+              },
+              {
+                "text": "Photo archive ↗",
+                "url": "https://photos.google.com/share/AF1QipP9PgEQc2GnnJRpPN48o9D1Fm237pqd0WEed0TUgpI7HwLUkUjfbeWsbIwKl6_x8g?key=Ums4NHNaX0gtSWQzMzdxMnE4WnlFS3N5ajlBem5R",
+                "style": "secondary"
+              }
+            ]
+          }
+        ],
+        "nav_label": "Overview"
+      },
+      {
+        "anchor": "programme",
+        "title": "Programme",
+        "blocks": [
+          {
+            "type": "days",
+            "days": [
+              {
+                "title": "25 April · Conference day",
+                "body": "<p>Opening and three thematic panels with speakers from the Baltic DH communities, public institutions, CLARIN ERIC and DARIAH-EU.</p><p>DARIAH workshop and panel discussions were followed by a reception and networking.</p>"
+              },
+              {
+                "title": "26 April · Demonstration and networking",
+                "body": "<p>Pitch presentations and a poster hall featuring 55 projects, resources, tools and educational initiatives from the Baltic countries and beyond.</p><p>A workshop on language technologies in higher education accompanied the demonstration programme.</p>"
+              }
+            ]
+          }
+        ],
+        "nav_label": "Programme"
+      },
+      {
+        "anchor": "practical",
+        "title": "Practical information",
+        "blocks": [
+          {
+            "type": "text",
+            "body": "<h3>House of Science, University of Latvia</h3><p><b>Address:</b> Jelgavas Street 3, Riga</p><p>Trams 1, 2, 5 and 10 or buses stopping at “Nacionālā bibliotēka”, followed by a ten-minute walk. Bus 23 stops at “Latvijas Universitātes Akadēmiskais centrs”.</p>"
+          }
+        ],
+        "nav_label": "Practical info"
+      },
+      {
+        "anchor": "materials",
+        "title": "Recordings & photos",
+        "blocks": [
+          {
+            "type": "video",
+            "video": "https://www.youtube-nocookie.com/embed/p8e1_5LsNJw",
+            "title": "Baltic DH Forum panels 1 and 2"
+          },
+          {
+            "type": "text",
+            "body": "<p>Recording of Panels 1 and 2, 25 April 2024.</p>"
+          },
+          {
+            "type": "link",
+            "text": "Open the complete photo archive ↗",
+            "url": "https://photos.google.com/share/AF1QipP9PgEQc2GnnJRpPN48o9D1Fm237pqd0WEed0TUgpI7HwLUkUjfbeWsbIwKl6_x8g?key=Ums4NHNaX0gtSWQzMzdxMnE4WnlFS3N5ajlBem5R"
+          }
+        ],
+        "nav_label": "Recordings & photos"
+      }
+    ]
+  },
+  "en": {
+    "slug": "baltic-dh-forum-2024",
+    "title": "Baltic DH Forum",
+    "kicker": "BALTIC DIGITAL HUMANITIES",
+    "dates": "25–26 April 2024",
+    "place": "House of Science, University of Latvia · Riga",
+    "appearance": "baltic",
+    "status": "published",
+    "year": "2024",
+    "card_title": "Baltic DH Forum",
+    "card_date": "25–26 April",
+    "summary": "The first Baltic Digital Humanities Forum – a conference, demonstration session and international networking event in Riga.",
+    "listing_url": "/en/events/baltic-dh-forum-2024/",
+    "order": 1,
+    "sections": [
+      {
+        "anchor": "overview",
+        "title": "Overview",
+        "blocks": [
+          {
+            "type": "text",
+            "body": "<p>Digital humanities have become a solid part of the research landscapes in the Baltic countries. The Baltic DH Forum brought the communities of Estonia, Latvia and Lithuania together to reflect on the development of the field and to shape future collaboration.</p><p>The first day comprised invited talks from Baltic research communities, ministries and European research infrastructures, including CLARIN ERIC and DARIAH-EU. The second day provided a platform for projects, digital resources, tools and educational initiatives.</p>"
+          },
+          {
+            "type": "buttons",
+            "links": [
+              {
+                "text": "Poster explorer ↗",
+                "url": "https://baltic-dh.spread.name",
+                "style": "primary"
+              },
+              {
+                "text": "Photo archive ↗",
+                "url": "https://photos.google.com/share/AF1QipP9PgEQc2GnnJRpPN48o9D1Fm237pqd0WEed0TUgpI7HwLUkUjfbeWsbIwKl6_x8g?key=Ums4NHNaX0gtSWQzMzdxMnE4WnlFS3N5ajlBem5R",
+                "style": "secondary"
+              }
+            ]
+          }
+        ],
+        "nav_label": "Overview"
+      },
+      {
+        "anchor": "programme",
+        "title": "Programme",
+        "blocks": [
+          {
+            "type": "days",
+            "days": [
+              {
+                "title": "25 April · Conference day",
+                "body": "<p>Opening and three thematic panels with speakers from the Baltic DH communities, public institutions, CLARIN ERIC and DARIAH-EU.</p><p>DARIAH workshop and panel discussions were followed by a reception and networking.</p>"
+              },
+              {
+                "title": "26 April · Demonstration and networking",
+                "body": "<p>Pitch presentations and a poster hall featuring 55 projects, resources, tools and educational initiatives from the Baltic countries and beyond.</p><p>A workshop on language technologies in higher education accompanied the demonstration programme.</p>"
+              }
+            ]
+          }
+        ],
+        "nav_label": "Programme"
+      },
+      {
+        "anchor": "practical",
+        "title": "Practical information",
+        "blocks": [
+          {
+            "type": "text",
+            "body": "<h3>House of Science, University of Latvia</h3><p><b>Address:</b> Jelgavas Street 3, Riga</p><p>Trams 1, 2, 5 and 10 or buses stopping at “Nacionālā bibliotēka”, followed by a ten-minute walk. Bus 23 stops at “Latvijas Universitātes Akadēmiskais centrs”.</p>"
+          }
+        ],
+        "nav_label": "Practical info"
+      },
+      {
+        "anchor": "materials",
+        "title": "Recordings & photos",
+        "blocks": [
+          {
+            "type": "video",
+            "video": "https://www.youtube-nocookie.com/embed/p8e1_5LsNJw",
+            "title": "Baltic DH Forum panels 1 and 2"
+          },
+          {
+            "type": "text",
+            "body": "<p>Recording of Panels 1 and 2, 25 April 2024.</p>"
+          },
+          {
+            "type": "link",
+            "text": "Open the complete photo archive ↗",
+            "url": "https://photos.google.com/share/AF1QipP9PgEQc2GnnJRpPN48o9D1Fm237pqd0WEed0TUgpI7HwLUkUjfbeWsbIwKl6_x8g?key=Ums4NHNaX0gtSWQzMzdxMnE4WnlFS3N5ajlBem5R"
+          }
+        ],
+        "nav_label": "Recordings & photos"
+      }
+    ]
+  }
+}

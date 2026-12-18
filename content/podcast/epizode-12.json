@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 12,
+    "video": "jJIlLnIG5S4",
+    "title": "Programmēšana un mākslīgais intelekts DH",
+    "description": "Saruna par programmēšanu, datizraci un mašīnmācīšanos digitālajās humanitārajās zinātnēs, Latvijas Nacionālās bibliotēkas pētniecības rīkiem un programmēšanas apguvi.",
+    "image": "/assets/podcast/episode-12.jpg",
+    "status": "published",
+    "guest": "Valdis Saulespurēns",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 12,
+    "video": "jJIlLnIG5S4",
+    "title": "Programming and Artificial Intelligence in Digital Humanities",
+    "description": "A conversation about programming, data mining and machine learning in digital humanities, research tools at the National Library of Latvia, and learning to code.",
+    "image": "/assets/podcast/episode-12.jpg",
+    "status": "published",
+    "guest": "Valdis Saulespurēns",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

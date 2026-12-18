@@ -1,0 +1,10 @@
+name = "digitalhumanities-cms-auth"
+main = "worker.mjs"
+account_id = "6980c48fe5c9ab9ed90a353ec9787f1f"
+compatibility_date = "2026-11-11"
+workers_dev = true
+
+[vars]
+ALLOWED_DOMAINS = "digitalhumanities.lv"
+GITHUB_CLIENT_ID = "Iv23li82Hy7WKrUhfCDl"
+# Store GITHUB_CLIENT_SECRET with `wrangler secret put`, never in this file.

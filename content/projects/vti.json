@@ -1,0 +1,386 @@
+{
+  "lv": {
+    "id": "vti",
+    "acronym": "VTI",
+    "years": "2022–2026",
+    "status": "completed",
+    "title": "Valodu tehnoloģiju iniciatīva",
+    "description": "Augsta līmeņa digitālo prasmju, valodu tehnoloģiju un starpinstitucionālas sadarbības attīstības iniciatīva.",
+    "tags": [
+      "Valodu tehnoloģijas",
+      "Izglītība"
+    ],
+    "image": "/assets/projects/vti.jpg",
+    "imageStyle": "cover",
+    "order": 3,
+    "detail_enabled": true,
+    "detail_title": "Valodu tehnoloģiju iniciatīva",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "VTI"
+      },
+      {
+        "type": "section",
+        "text": "Norises"
+      },
+      {
+        "type": "paragraph",
+        "text": "30.01.2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Valodu tehnoloģiju iniciatīvas studiju kursu prezentācija"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/vti/01.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Valodu tehnoloģiju iniciatīvas projekts 30. janvārī plkst. 14.00 LU Zinātņu mājā prezentēs jaunizveidotos studiju kursus, kas dos iespēju Latvijas lielāko universitāšu studentiem apgūt aktuālas valodu tehnoloģijas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pasākumā piedalīsies LU DF profesore Inguna Skadiņa, LU HZF asociētā profesora Jana Kuzmina, RTU profesore Marina Platonova, LU DF asociētais profesors Normunds Grūzītis, kas pārstāv LU MII, kā arī Andrejs Vasiļjevs, “Tilde” līdzdibinātājs. Pasākumu vadīs Daina Jāņkalne."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://forms.office.com/e/Mfg1gLtd9C",
+            "url": "https://forms.office.com/e/Mfg1gLtd9C?fbclid=IwAR2DORbMb_nJ4ThBgJggjx839gl9LxY55X5eAdylDEnhwYIQgwXWuTayGm8"
+          }
+        ],
+        "text": "Lai prognozētu dalībnieku skaitu, lūdzam aizpildīt šo pieteikuma anketu: https://forms.office.com/e/Mfg1gLtd9C"
+      },
+      {
+        "type": "paragraph",
+        "text": "Plašāk:"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "https://www.df.lu.lv/par-mums/zinas/zina/t/82634/",
+            "url": "https://www.df.lu.lv/par-mums/zinas/zina/t/82634/?fbclid=IwAR2aoNdr6gTwGjgfeP94kJs5lBCEIe6-4pb6cHA8qd8O3Vno-rA5-VQuwyw"
+          }
+        ],
+        "text": "https://www.df.lu.lv/par-mums/zinas/zina/t/82634/"
+      },
+      {
+        "type": "paragraph",
+        "text": "27.10.2023.\nIntervija ar Baibu Saulīti par \"Balsu Talku\""
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/vti/02.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Foto: Amanda Anusāne"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kas ir \"Balsu talka\"? Kāpēc šajā kampaņā nepieciešama sabiedrības iesaiste? Lai vairāk uzzinātu par šo iniciatīvu, intervējām Baibu Saulīti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vai Jūs varētu īsi ar sevi iepazīstināt – kāda ir Jūsu nodarbošanās? Kāda ir Jūsu saistība ar valodu tehnoloģijām?"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU MII",
+            "url": "https://www.lumii.lv/"
+          },
+          {
+            "text": "AiLab",
+            "url": "https://ailab.lv/"
+          }
+        ],
+        "text": "Esmu valodniece, LU MII Mākslīgā intelekta laboratorijas (AiLab) vadošā pētniece, un mans galvenais pētījumu objekts ir mūsdienu latviešu valoda dažādos aspektos. AiLab misija ir attīstīt resursus un tehnoloģijas latviešu valodas pastāvēšanai daudzvalodu vidē, un šeit atziņas par valodu varu gūt, gan veidojot latviešu valodas resursus, gan arī analizējot dažādas lingvistiskas parādības jau izveidotajos resursos. Ar resursiem ir domāti valodas dati, kas tiek izmantoti valodu tehnoloģijās, – leksiskās datubāzes (vārdnīcas) un valodas korpusi."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“Tēzaurs”",
+            "url": "https://tezaurs.lv/"
+          },
+          {
+            "text": "Nacionālajā korpusu kolekcijā",
+            "url": "https://korpuss.lv/"
+          }
+        ],
+        "text": "Galvenie resursi, kas noderīgi plašākai sabiedrībai ikdienā, ir apkopoti divās platformās – populārajā vārdnīcā “Tēzaurs” un “Nacionālajā korpusu kolekcijā”. Varbūt paskaidrošu, ka valodas korpusi ir rakstītu tekstu, transkribētu runas vai video ierakstu kopums, kas paredzēts modernai lingvistiskai analīzei un valodas tehnoloģiju izstrādei. Korpusos tiek iekļauts autentisks, ļoti plašs, miljoniemvārdu liels valodas materiāls, kas atspoguļo valodas lietojumu, bet korpusu pārlūkprogrammas piedāvā iespēju analizēt šos apjomīgos tekstus, konstatēt tajos valodas tipiskās vai neparastās, retās parādības."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kas ir “Balsu talka”?"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Balsu talka",
+            "url": "https://balsutalka.lv/"
+          }
+        ],
+        "text": "“Balsu talka” ir kampaņa, kuras laikā lūdzam sabiedrību iesaistīties latviešu valodas runas korpusa izveidē – ierunāt dažus teikumus, lai savāktu pēc iespējas vairāk latviešu valodas runas paraugu un izveidotu daudzveidīgu, atvērtu un ikvienam pieejamu latviešu runas datu kopu. Balsu paraugu vākšanai izmantojam starptautiski pazīstamo Mozilla Common Voice platformu, kur savāktie runas dati ir pieejami ikvienam. Šobrīd ir savāktas vairāk nekā 170 stundas ierakstu no 4364 runātājiem, vairāk nekā puse no ierakstiem ir pārbaudīti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kā radās “Balsu talka”? Kā radās ideja īstenot šo projektu?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Runas korpusu izveide ir ļoti dārga un laikietilpīga, jo runas dati ir precīzi jātranskribē. Lielākā daļa latviešu valodas runas datu, ko pašlaik izmanto pētniecības iestādes un valodu tehnoloģiju uzņēmumi, nav atvērti un brīvi pieejami."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LU LFMI ",
+            "url": "https://lulfmi.lv/jaunumi"
+          },
+          {
+            "text": "LATA",
+            "url": "https://www.lata.org.lv/"
+          }
+        ],
+        "text": "Jau pusotru gadu AiLab tiek veidots brīvi pieejams spontānās runas korpuss, bet, kā jau teicu, transkribēšana notiek visai lēnu. Tāpēc mēs domājām, kā pēc iespējas ērtāk savākt daudz transkribētu ierakstu un izveidot atvērtu, apjomīgu mūsdienu latviešu valodas runas datu kopu. Kopā ar mūsu sadarbības partneri LU LFMI apsvērām dažādus variantus, jo mums interesēja savākt arī spontāno runu, bet nevarējām atļauties paši tādā apjomā kvalitatīvi transkribēt datus. Tad satikāmies ar Raivi Deju, kurš jau aicināja iedzīvotājus ierunāt teikumus Mozilla Common Voice. Un tā īsā laikā radās “Balsu talkas” kampaņa, kuru kopā ar LU LFMI un Latvijas Atvērto tehnoloģiju asociāciju (LATA) uzsākām jau 4. maijā un kurā savācām pirmās 100 stundas dažādu balsu ierakstu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kā “Balsu talkā ievāktie dati tiks izmantoti?"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Common Voice platformā",
+            "url": "https://commonvoice.mozilla.org/lv/datasets"
+          }
+        ],
+        "text": "Dati tiek regulāri publicēti Common Voice platformā atbilstoši Creative Commons CC0 publiskā domēna licencei, kas nozīmē, ka nevienam uz datiem nepieder autortiesības. Ikviens tos var brīvi izmantot jebkuram mērķim, tādā veidā veicinot neierobežotu pētniecības attīstību gan valodniecībā, gan valodu tehnoloģijās."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "“Balsutalka.lv runas korpusā”",
+            "url": "https://korpuss.lv/id/BalsuTalka"
+          }
+        ],
+        "text": "Lietotājam “Balsu talkā” laikā līdz vasaras vidum savāktie dati apskatāmi un noklausāmi “Balsutalka.lv runas korpusā”. Tur, piemēram, var noklausīties, kā dažādi cilvēki ierunājuši fragmentus no Annas Brigaderes “Sprīdīša” vai citus tekstus. Ar šo korpusu var strādāt valodas pētnieki, īpaši fonētiķi. Piemēram, dati ļauj dažādu cilvēku runā analizēt zilbes intonāciju, kas ir tipiska latviešu valodas garajās zilbēs, skatīties, kādas pozicionālās skaņu pārmaiņas un cik regulāri notikušas vārdos. Tā kā ierunājamo teikumu kopā ir dažādu komunikatīvo tipu teikumi – gan stāstījuma, gan jautājuma, gan izsaukuma, tad iespējams analizēt teikuma intonāciju."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kā “Balsu talka” veicina latviešu valodas attīstību un kāda ir tās ietekme uz valodas izmantojumu?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pašu latviešu valodas attīstību šī iniciatīva īsti neveicina, bet, kā jau minēju, iegūtie dati ļauj analizēt dažādus latviešu valodas aspektus."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Rēzeknes Tehnoloģiju akadēmiju",
+            "url": "https://www.rta.lv/"
+          },
+          {
+            "text": "Bolsu tolka",
+            "url": "https://balsutalka.lv/ltg/"
+          }
+        ],
+        "text": "Sadarbībā ar Rēzeknes Tehnoloģiju akadēmiju ir izveidota iniciatīvas latgaliskā versija “Bolsu tolka”, kur aktīvi piedalās cilvēki, kas prot skaļi nolasīt teikumus latgaliešu rakstu valodā. Kā izrādās, daudziem ir patiesi jākoncentrējas, lai izlasītu ievietotos teikumus. Iespējams, kādam tas ir treniņš lasīšanai latgaliešu rakstu valodā."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jāuzsver, ka mūsu mērķis ir iegūt dažādu balsu ierakstus, tostarp ar izlokšņu iezīmēm un akcentiem. Nav nozīmes dalībnieku vecumam, dzimumam un tautībai – jo daudzveidīgāki būs balsu paraugi latviešu un latgaliešu valodā, jo vērtīgāk. Šī ir arī kultūrvēsturiski nozīmīga iniciatīva, jo Latvijā un diasporā ierunātie balsu paraugi tiks iemūžināti un saglabāti nākamajām paaudzēm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kādi ir galvenie izaicinājumi un uzdevumi, darbojoties “Balsu talkā”?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mums šajā projektā ir izveidojusies ļoti jauka komanda, kur katram ir savs uzdevums - AiLab domā par saturu un iegūto datu analīzi, LU LFMI un LATA mūs iedvesmo dažādiem sabiedrības iesaistes pasākumiem, bet Raivis Dejus rūpējas par tīmekļvietni balsutalka.lv un iekļaušanos Mozilla Common Voice platformā."
+      },
+      {
+        "type": "paragraph",
+        "text": "Šobrīd ir svarīgi novērtēt jau iegūtos datus, piemēram, sākotnējā rezultātu analīze rāda, ka runas atpazīšanai noderīgāki ir garāki teikumi, nevis viena līdz piecu vārdu teikumi. No otras puses, šādi teikumi un pat vārdi ir ļoti nepieciešami valodas analīzē."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tāpat ir skaidrs, ka savākt pēc iespējas lielāku runas korpusu nav galvenais uzdevums. Būtiski ir radīt daudzveidīgu korpusu, kurā dažādus tekstus ierunājuši cilvēki ar dažādiem akcentiem vai izlokšņu iezīmēm. Atlasot tekstus, ko talkas dalībnieki ierunā, pēc iespējas skatāmies, lai parādītos latviešu valodā biežāk lietotie vārdi, lai tiktu iekļauti teikumi ar atšķirīgu sintaktisko un komunikatīvo struktūru u. tml. Tāpat talkas dalībniekiem atgādinām, ka vienlīdz svarīgi ir pārbaudīt jau ierunātos teikumus. Starp citu, ir ļoti patīkami klausīties, kā (ar kādu izteiksmi, intonācijām) teikumus ir ierunājuši talkas dalībnieki."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kāds varētu būt tālākais solis, lai uzlabotu valodu tehnoloģijas?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kā jau minēju, ir svarīgi dažādot ielasāmo teikumu kopu, raudzīties, lai tiek pievienoti garāki teikumi (protams, ievērojot Common Voice ierobežojumu – līdz 14 vārdiem). Tāpat būtu vērtīgi, ka paplašinātos “Balsu talkas” dalībnieku skaits – lai korpusā būtu pēc iespējas vairāk dažādu runas paraugu. Un, protams, jau ierakstīto datu pārbaudīšana ir tikpat nozīmīga kā balss ierakstīšana."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vai Jūs redzat citas valstis vai projektus, kas varētu kalpot par paraugu vai iedvesmu “Balsu talkai”?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Protams, domājot par runas datu vākšanu, mēs paši analizējām citu valstu pieredzi, kā runas datu vākšanā iesaistīt plašāku sabiedrību. Visiespaidīgākais šķita somu projekts “Donate Speech” (no šī projekta vēlāk iedvesmojušies arī igauņi), bet viņi neizmanto Mozilla Common Voice platformu un vāc spontānu runu, nevis lūdz ielasīt teikumus. Tas nozīmē, ka viņi sākotnēji iegūst runas ierakstus bez transkripcijām. Bet tieši transkripcijas ir sarežģītākais posms runas korpusu izveidē. Līdzīgi kā mēs, runas ierakstus vāc arī islandieši."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pateicamies Baibai Saulītei par veltīto laiku mums un par ieguldījumu runas datu vākšanas projektā!"
+      },
+      {
+        "type": "section",
+        "text": "Informācija par projektu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekts “Valodu tehnoloģiju iniciatīva” jeb VTI tiek īstenots Eiropas Savienības Atveseļošanas un noturības mehānisma plāna investīcijas “Augsta līmeņa digitālo prasmju apguves nodrošināšana” ietvaros."
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta Nr.: 2.3.1.1.i.0/1/22/I/CFLA/002"
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta īstenošanas periods: 01.07.2022. - 30.06.2026."
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta kopējais finansējums: 5 140 000 EUR"
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta finansētāji: Eiropas Savienība, Nacionālais attīstības plāns"
+      },
+      {
+        "type": "list_item",
+        "text": "Projekta partneri: Latvijas Universitāte, Rīgas Tehniskā universitāte, Latvijas Universitātes Matemātikas un informātikas institūts, Rīgas Stradiņa universitāte, Latvijas Universitātes Literatūras, folkloras un mākslas institūts, Sabiedrība ar ierobežotu atbildību “Tilde”."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection"
+          }
+        ],
+        "text": "Kontaktinformācija: [email protected]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta vadītājs: Māris Bušs"
+      },
+      {
+        "type": "section",
+        "text": "Kopsavilkums"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta mērķis ir veicināt inovācijas valodu tehnoloģiju jomā, radot augstākās izglītības, zinātnes un industrijas sinerģiju, īstenojot pētniecību un sagatavojot speciālistus ar augsta līmeņa digitālajām prasmēm valodu tehnoloģiju jomā. Projekta laikā paredzēts sagatavot vismaz 5 studiju moduļus valodu tehnoloģiju jomā un nodrošināt iespējas apgūt zināšanas un augsta līmeņa digitālās prasmes valodu tehnoloģijās vairāk nekā 800 LU, RTU un RSU studentiem, kā arī publiskā un privātā sektora speciālistiem. Projektā tiek īstenota pētniecība piecos valodu tehnoloģiju virzienos: (1) nacionālie valodas resursi un to izmantošanas un analīzes platformas; (2) valodas modeļi un rīkkopas teksta automātiskai analīzei un sintēzei; (3) valodas tehnoloģijas audiovizuālo materiālu apstrādei; (4) tehnoloģijas, rīki un infrastruktūras valodas tehnoloģiju prasmju apguvei un iekļaujošas izglītības sekmēšanai; (5) tulkošanas procesa automatizācijas platforma tulkošanas tehnoloģiju izstrādes un izmantošanas apmācībai."
+      },
+      {
+        "type": "section",
+        "text": "Projekta institūcijas"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/vti/03.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/vti/04.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/vti/05.png"
+      }
+    ]
+  },
+  "en": {
+    "id": "vti",
+    "acronym": "VTI",
+    "years": "2022–2026",
+    "status": "completed",
+    "title": "Language Technology Initiative",
+    "description": "An initiative supporting advanced digital skills, language technologies and inter-institutional cooperation.",
+    "tags": [
+      "Language technology",
+      "Education"
+    ],
+    "image": "/assets/projects/vti.jpg",
+    "imageStyle": "cover",
+    "order": 3,
+    "detail_enabled": true,
+    "detail_title": "Language Technology Initiative",
+    "blocks": [
+      {
+        "type": "section",
+        "text": "Events"
+      },
+      {
+        "type": "section",
+        "text": "Information about the project"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Language Technology Initiative project is implemented under the European Union's Recovery and Resilience Investment Plan \"High level digital skills\"."
+      },
+      {
+        "type": "list_item",
+        "text": "Project No: 2.3.1.1.i.0/1/22/I/CFLA/002"
+      },
+      {
+        "type": "list_item",
+        "text": "Implementation period: 01.07.2022 - 30.06.2026."
+      },
+      {
+        "type": "list_item",
+        "text": "Project funding: EUR 5 140 000"
+      },
+      {
+        "type": "list_item",
+        "text": "Funded by: European Union, National Development Plan"
+      },
+      {
+        "type": "list_item",
+        "text": "Project partners: University of Latvia, Riga Technical University, Institute of Mathematics and Informatics (University of Latvia), Riga Stradiņš University, Institute of Literature, Folklore and Art (University of Latvia), LLC \"Tilde\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "[email protected]"
+      },
+      {
+        "type": "subheading",
+        "text": "Summary"
+      },
+      {
+        "type": "paragraph",
+        "text": "The aim of this project is to promote innovation in the field of language technology by bolstering cooperation between higher education, science, and industry. Such synergy can be achieved through research and by training specialists in high-level digital skills related to language technology. The project further aims to prepare at least five language technology study modules and to provide opportunities to acquire high-level digital skills in language technologies for more than 800 students from the University of Latvia, Riga Technical University and Riga Stradiņš University as well as professionals from the public and private sectors. The project is carrying out research in five areas of language technology: (1) national language resources and platforms for their use and analysis; (2) language models and toolkits for automatic text analysis and synthesis; (3) language technologies for audiovisual material processing; (4) technologies, tools and infrastructures for language technology literacy and inclusive education; (5) a translation automation platform for training in the development and use of translation technologies."
+      },
+      {
+        "type": "section",
+        "text": "Project institutions"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/vti/01.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 6,
+    "video": "WSv3riyhrcY",
+    "title": "Apdraudētās kopienas: lībieši un DH",
+    "description": "Saruna par digitālo resursu nozīmi lībiešu valodas un kultūras dokumentēšanā, pētniecībā, standartizācijā un pieejamības nodrošināšanā.",
+    "image": "/assets/podcast/episode-06.jpg",
+    "status": "published",
+    "guest": "Valts Ernštreits",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 6,
+    "video": "WSv3riyhrcY",
+    "title": "Endangered Communities: The Livonians and Digital Humanities",
+    "description": "A conversation about the role of digital resources in documenting, researching and standardising the Livonian language and culture, and making them accessible.",
+    "image": "/assets/podcast/episode-06.jpg",
+    "status": "published",
+    "guest": "Valts Ernštreits",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

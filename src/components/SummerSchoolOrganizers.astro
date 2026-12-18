@@ -1,0 +1,11 @@
+---
+import { safeContentUrl } from '../utils/structured-content.mjs';
+const { school } = Astro.props;
+const { organizations = [], supporters = [], contact = {}, logos = [] } = school;
+---
+{(organizations.length > 0 || supporters.length > 0 || contact.name || logos.length > 0) && <div class="legacy-bssdh-content bssdh-organization">
+  {organizations.length > 0 && <div class="bssdh-info-group"><h3>Institutions and organizers</h3><div class="bssdh-affiliation-list">{organizations.map(org => <article><h4>{org.url ? <a href={safeContentUrl(org.url)} target="_blank" rel="noopener">{org.name}</a> : org.name}</h4><ul>{org.members.map(name => <li>{name}</li>)}</ul></article>)}</div></div>}
+  {supporters.length > 0 && <div class="bssdh-info-group"><h3>Supporters</h3><div class="bssdh-supporter-list">{supporters.map(item => <div class:list={['bssdh-supporter-entry', item.reference && 'bssdh-supporter-project']}>{item.url ? <a href={safeContentUrl(item.url)} target="_blank" rel="noopener">{item.name}</a> : <span>{item.name}</span>}{item.reference && <small>{item.reference}</small>}</div>)}</div></div>}
+  {(contact.name || contact.email) && <div class="bssdh-info-group"><h3>Contact</h3><p>{contact.name}<br/>{contact.email && <a href={safeContentUrl(`mailto:${contact.email}`)}>{contact.email}</a>}</p></div>}
+  {logos.length > 0 && <div class="bssdh-logo-collection" aria-label="Organizers and supporters">{logos.map(logo => logo.dark_src ? <picture><source media="(prefers-color-scheme: dark)" srcset={safeContentUrl(logo.dark_src, { image: true })}/><img src={safeContentUrl(logo.src, { image: true })} alt={logo.alt} loading="lazy"/></picture> : <img class={logo.class_name || undefined} src={safeContentUrl(logo.src, { image: true })} alt={logo.alt} loading="lazy"/>)}</div>}
+</div>}

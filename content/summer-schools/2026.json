@@ -1,0 +1,1906 @@
+{
+  "lv": {
+    "year": "2026",
+    "edition": "8th",
+    "dates": "3–7 August 2026",
+    "place": "National Library of Latvia, Riga",
+    "theme": "Cultural Data Analytics and Meaning",
+    "image": "/assets/bssdh/bssdh-2026-banner.webp",
+    "topics": [
+      "OpenRefine",
+      "Orange Data Mining",
+      "LLMs via API",
+      "Network analysis",
+      "Flourish"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b></b></p><br>8th Baltic Summer School of Digital Humanities<b><i>\nCultural Data Analytics and Meaning</i></b>\n<p><i></i></p><p></p><i><b></b></i><p></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <p></p>\n<p>\n</p>\n\n<p></p><p><b>When</b>: 3 August - 7 August 2026<br><b>Where</b>: Riga, National Library of Latvia<br><b>Language</b>: English<br><b>Duration</b>: 5 days<br><b>Fee</b>: 60 EUR</p><p>----</p><p></p><p>Welcome to the annual Baltic Summer School of Digital Humanities (BSSDH 2026)!</p><p>The 8th Baltic Summer School for Digital Humanities will take place in Riga at the National Library of Latvia on August 3–7. This year’s Summer School, titled “Cultural Data Analytics and Meaning,” will focus on structured cultural data, data modelling, and achieving results that are meaningful for humanities research. Particular attention will be given to museum and library metadata, which represent an important form of structured data in cultural heritage research.</p><p>The lectures will address the creation of meaning and the interpretation of cultural and humanities data, while the workshops will focus on the technical aspects of data preparation, cleaning, modelling, and analysis. Two workshops from last year’s programme – network analysis and working with large language models via API – are returning in updated form<b>, </b>as these skills remain an important part of the digital humanities toolset.</p><p>The workshops will cover:</p><ul><li><p>Data cleaning with OpenRefine</p></li><li><p>Working with Orange Data Mining, an accessible environment for understanding data-processing workflows</p></li><li><p>Using large language models via API for the analysis of humanities data</p></li><li><p>Network analysis with Gephi</p></li><li><p>Data visualisation with Flourish (including network visualisation)</p></li></ul><br><p><b>PARTICIPANTS</b></p><p>There are no prerequisites for participation, as the workshops do not require any prior knowledge of Digital Humanities computing. The summer school is aimed at humanities researchers and students who have interest in digital methods, with beginner to intermediate skills in digital humanities. Learning computers and new technologies for humanists can be a demanding task. Building on the experience of previous years, BSSDH strives to create a community where participants can share their challenges, their findings and their know-how with each other. For that reason we plan daily wrap-up and sharing sessions – to process what was experienced during the day, what has been learned, and what needs to be addressed again.</p><p><b>REGISTRATION FEE</b></p><p>The fee for the Summer School is 60 EUR. Payment is due upon receipt of confirmation of acceptance. The registration fee covers access to all workshops, lectures, receptions, and refreshments as outlined in the programme. Participants are responsible for organizing their own accommodation, travel arrangements, and covering these expenses.</p><p>ECTS points or micro-credentials will be awarded upon completion of all requirements.</p><p>Please note that we do not provide visas for travel.</p><p><b>REGISTRATION FORM</b><br></p>\n<p><b>Registration is now closed.</b></p><p>Events marked as Open Lectures will be available online and do not require registration.</p><p>For inquiries, please contact us at: <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a></p>\n\n<p></p>"
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>\n</b></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 3 (Monday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.30-13.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.45-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Opening of the Summer School",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 1<br><a class=\"bssdh-live-link\" href=\"https://youtube.com/live/aX9BK13p7ok?feature=share\" target=\"_blank\" rel=\"noopener\">Watch live stream <span aria-hidden=\"true\">↗</span></a> <br><strong><a class=\"bssdh-session-link\" href=\"#aldis-erglis\">Beyond the Canvas: Multimodal Interpretation of Art Masterpieces via Google Nano Banana 2</a></strong><br><i>Aldis Ērglis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00-16.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Pre-workshop session<br></b><i> Anda Baklāne, Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.00-19.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Reception and networking (Level 11)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 4 (Tuesday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1<br><b><a class=\"bssdh-session-link\" href=\"#lars-kjaer\">Data Cleaning with Open Refine</a></b><br><i>Lars Kjaer</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1<br><b><a class=\"bssdh-session-link\" href=\"#lars-kjaer\">Data Cleaning with Open Refine</a><br></b><i>Lars Kjaer</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2<br><b><a class=\"bssdh-session-link\" href=\"#lars-kjaer\">Analysis and Visualization with Orange Data Mining</a> </b><br>Lars Kjaer",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00-17.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 2<br><a class=\"bssdh-live-link\" href=\"https://youtube.com/live/dHpnbmdrb4A?feature=share\" target=\"_blank\" rel=\"noopener\">Watch live stream <span aria-hidden=\"true\">↗</span></a><br><b><a class=\"bssdh-session-link\" href=\"#sonja-dorfbauer-simon-mayer\">Structured Data Approaches to Historical Collections: Methods and Insights</a></b><br><i>Sonja Dorfbauer, Simon Mayer </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 5 (Wednesday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2<br><b><a class=\"bssdh-session-link\" href=\"#lars-kjaer\">Analysis and Visualization with Orange Data Mining</a> </b><br><i>Lars Kjaer</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 3<br><a class=\"bssdh-live-link\" href=\"https://youtube.com/live/D1sKyNMTqLA?feature=share\" target=\"_blank\" rel=\"noopener\">Watch live stream <span aria-hidden=\"true\">↗</span></a><br><b><a class=\"bssdh-session-link\" href=\"#robert-peter\">Decoding 18th-century British Masonic Print Culture: Press Trends, Publication Networks, and Constitutional Authorship Attribution</a></b><br><i>Róbert Péter</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br><b><a class=\"bssdh-session-link\" href=\"#giovanni-pietro-vitali\">Network Analysis for Humanists</a><br></b><i>Giovanni Pietro Vitali</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-15.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Short Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.40-17.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br><b><a class=\"bssdh-session-link\" href=\"#giovanni-pietro-vitali\">Network Analysis for Humanists</a></b><br><i>Giovanni Pietro Vitali</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 6 (Thursday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 4<br><a class=\"bssdh-live-link\" href=\"https://youtube.com/live/SXfm8pgJeW0?feature=share\" target=\"_blank\" rel=\"noopener\">Watch live stream <span aria-hidden=\"true\">↗</span></a><br><b><a class=\"bssdh-session-link\" href=\"#tessa-gengnagel\">Computer as Archive, Computer as Agent: Tracing the Evolution of the Digital Humanities from the 1960s to an Uncertain Future</a><br></b><i>Tessa Gengnagel&nbsp;</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br><b><a class=\"bssdh-session-link\" href=\"#valdis-saulespurens\">Using LLMs in Humanities Research via API</a><br></b><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4 <br><b><a class=\"bssdh-session-link\" href=\"#valdis-saulespurens\">Using LLMs in Humanities Research via API</a><br></b><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-15.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Short Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.40-17.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4 <br><b><a class=\"bssdh-session-link\" href=\"#valdis-saulespurens\">Using LLMs in Humanities Research via API</a><br></b><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.30-...",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Social programme",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 7 (Friday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 5<br><b><a class=\"bssdh-session-link\" href=\"#anda-baklane\">Data Visualization for Public-Facing Research</a><br></b><i>Anda Baklāne</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 5<br><b><a class=\"bssdh-session-link\" href=\"#anda-baklane\">Data Visualization for Public-Facing Research</a><br></b><i>Anda Baklāne</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-13.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Short Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.10-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Post-workshop session<br><i>Anda Baklāne, Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee and Summer School Closing",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "<b>\n\n</b>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n            \n            \n            \n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "<b><p><b><span id=\"aldis-erglis\">Beyond the Canvas: Multimodal Interpretation of Art Masterpieces via Google Nano Banana 2</span></b></p>\n\n</b>",
+        "level": "h2",
+        "body": "<p><b></b></p><p></p><p><i>Aldis Ērglis</i></p>\n            \n\n                    <p>How does a cutting-edge vision model \"experience\" the brushstrokes of Van Gogh or the symmetry of Da Vinci? This session investigates the frontier of art analysis using Nano Banana 2, moving past traditional metadata into the realm of generative insight. By utilizing advanced multimodal prompting, we demonstrate how GenAI can synthesize historical context, analyze color theory, and interpret complex iconographies in real-time. We explore the model’s ability to detect subtle emotional undertones and stylistic anomalies that define a master’s \"visual signature.\" This project showcases a shift from rigid data processing to fluid, intelligent dialogue with art, proving that GenAI is not just a tool for creation, but a sophisticated engine for cultural deconstruction and archival discovery.</p><p><b>Aldis Ērglis</b>, a seasoned professional in the IT industry, and ways in which IT technologies could help companies achieve their strategic goals. He thrives on staying at the forefront of innovations, understanding the impact of Intelligent Automation, AI/ML and Data &amp; Analytics. Over a 25+ year career, Aldis worked in different roles in the Software Development and Engineering Consulting domain as an expert and in different level management positions. Always been active in building local technology communities. His passion is data visualization.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"tessa-gengnagel\">Computer as Archive, Computer as Agent: Tracing the Evolution of the Digital Humanities from the 1960s to an Uncertain Future</span></b>",
+        "level": "h2",
+        "body": "<p><b>\n\n</b></p><p></p><p><i>Tessa Gengnagel</i></p>\n            \n\n                    <p>In order to understand the current state of the digital humanities, we must look towards its past. Although some histories have been written, much remains undiscovered and underdiscussed. This lecture will propose a narrative of the field’s trajectory through the lens of ‘ideologies of knowledge work’. Starting with the international symposium for literary and linguistic computing in Tübingen in 1960, the lecture will spotlight both global and local developments with a particular focus on discourses split between East and West Germany during the Cold War. Leading up to present times, the lecture will reflect on meaning-making in DH and the challenges that arise from frameworks of operation beyond academic control. This includes agentic AI and the question of interdependence.</p><p><b>Dr. Tessa Gengnagel</b> is managing co-director of the Cologne Center for eHumanities (CCeH) at the University of Cologne. After completing her B.A. in History and Latin Philology of the Middle Ages at the University of Freiburg, she studied European Multimedia Arts &amp; Cultural Heritage Studies at the Universities of Cologne and Graz. During her M.A., she began working at the CCeH in 2013 as a student assistant. She defended her doctoral thesis, supervised by Prof. Manfred Thaller, in January 2021. It was published as a monograph in February 2024 and awarded with the Offermann-Hergarten-Prize. Her research interests are the digital scholarly edition of multimodal cultural heritage, modelling theory, and the epistemology and history of the digital humanities.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"robert-peter\">Decoding 18th-century British Masonic Print Culture: Press Trends, Publication Networks, and Constitutional Authorship Attribution</span></b>",
+        "level": "h2",
+        "body": "<p><b></b></p><p></p><p><i>Róbert Péter</i></p>\n            \n\n                    <p>In this lecture I present a set of case studies on 18th-century British Freemasonry. I show how combining newspaper text analysis with metadata visualisations–using, for example, topic modelling and n-gram analysis–can surface previously unnoticed patterns. This approach led to new discoveries, including an influential theatrical performance and a Masonic newspaper editor who helped shape public perceptions of the movement for decades. I also discuss joint work with Alejandro N. Jawerbaum on the 1723 <i>Constitutions</i>, where stylometric analysis shows how authorship attribution can challenge long-standing historical assumptions, and why cross-checking results across different methods and parameter choices leads to more reliable conclusions. Throughout, I will share practical lessons–and the failures–that made these workflows better.</p><p><b>Róbert Peter </b>is Associate Professor in the Department of English at the University of Szeged, Hungary, where he is also the founding head of the Digital Humanities Laboratory. He holds Master’s degrees in English and Mathematics. His research centres on eighteenth-century studies, digital humanities methods, and the development of research tools, including <a href=\"https://avobmat.hu/\" target=\"_blank\" rel=\"noopener\">AVOBMAT </a>(Analysis and Visualization of Bibliographic Metadata and Texts). He is a founding editor of <i>Digitális Bölcsészet</i> (<i>Digital Humanities</i>) and a member of the DARIAH Bibliographic Data Working Group. He also served as general editor of the five-volume primary source collection <i>British Freemasonry, 1717–1813</i> (Routledge, 2016).</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<p><b><span id=\"sonja-dorfbauer-simon-mayer\">Structured Data Approaches to Historical Collections: Methods and Insights</span></b></p>\n\n",
+        "level": "h2",
+        "body": "<p></p><i>Sonja Dorfbauer, Simon Mayer</i>\n            \n\n                    \n<p>This lecture showcases three projects using structured data to explore historical collections. Participants will see how interactive Jupyter notebooks, machine learning-assisted OCR, and data-driven visualization can transform textual and image-based sources, from pamphlets to private libraries. Each project approaches different materials and research questions, yet together they demonstrate the diverse ways structured datasets and computational methods can illuminate cultural heritage. The lecture emphasizes both common methodological frameworks and the unique challenges of analyzing and visualizing varied historical sources, offering a practical and engaging perspective on the potentials of structured data in digital humanities research.</p><p><b>Sonja Dorfbauer </b>is a software developer at the ONB labs. She develops and refines technically driven Jupyter notebooks that build a bridge between computational methods and digital humanities.</p><p><b>Simon Mayer </b>is a software developer at the Austrian National Library. He works on the design, development and implementation of projects that leverage artificial intelligence and machine learning for the cultural heritage sector.</p>\n\n\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"lars-kjaer\">Data Cleaning, Analysis, and Visualization with OpenRefine and Orange</span></b>",
+        "level": "h2",
+        "body": "<p></p><p><i>Lars Kjær</i></p><i>\n\n</i>\n\n\n            <p></p>\n            \n\n                    \n<p>This two-day workshop covers working with datasets using computer programs.</p><p>On the first day, we focus on messy datasets that may be easy for humans to read but difficult for computers, and learn how to improve datasets using OpenRefine. OpenRefine is open-source and a practical tool for improving data quality in Excel or CSV files.</p><p>On the second day, we focus on well-organised datasets for analysis and visualisation using Orange Data Mining. Orange is also open-source and helps understand data science concepts such as filtering, analysis, visualisation, and machine learning; it can also assist with everyday tasks.</p><p><b>Lars </b><b>Kjær</b> is Special Advisor in Digital Humanities at Copenhagen University Library | Royal Danish Library. He holds an academic background in history from the University of Copenhagen and has completed examinations in Digital Data Analysis and Data Mining from the IT University of Copenhagen. Lars is skilled in Python programming, linguistic software, natural language processing, text and data mining, photogrammetry, and GIS tools. Through his work in facilitating workshops and providing guidance at Copenhagen University Library, he assists students and researchers at Copenhagen University in acquiring new digital humanities skills. Additionally, by building new cultural heritage datasets, he helps the Royal Danish Library transform its collections into research data packages.</p>\n\n\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"giovanni-pietro-vitali\">Network Analysis for Humanists</span></b>",
+        "level": "h2",
+        "body": "<p><i>Giovanni Pietro Vitali</i>\n            </p>\n            \n\n                    <p>This course is designed to introduce participants to the fundamental concepts of network analysis. It is structured into three main sections, progressively guiding learners from basic examples to practical application using Gephi, a network visualization tool.</p><p><b>Examples of Network Analysis</b> – this section provides an introduction to network analysis through real-world examples. Participants will explore various types of data visualization applied to network structures.</p><p><b>Preparing Your Data </b>– data preparation is a crucial step in network analysis. This part covers formatting data for visualization and ensuring its usability in network modeling.</p><p><b>Building Your Own Network</b> – a hands-on tutorial on creating a network using Gephi. Participants will learn how to visualize and analyze network structures through the software.</p><p><b>Giovanni Pietro Vitali</b> is Associate Professor in Cultural History and Digital Humanities at Versailles Saint-Quentin-en-Yvelines University – Paris-Saclay University. Previously he was Marie Curie Research Fellow at University College Cork in collaboration with the University of Reading and New York University. His MSCA project, Last Letters from the World Wars: Forming Italian Language, Identity and Memory in Texts of Conflict, dealt with a linguistic and thematic analysis of the last letters of people sentenced to death during the First and the Second World Wars. From 2014 to 2018, he worked in France as a lecturer of Italian Studies at the University of Lorraine and the University of Poitiers. In 2018 he became an associate researcher at University of Oxford where he is the Digital Humanities advisor of the Prismatic Translation project.<br>This course is designed to introduce participants to the fundamental concepts of network analysis. It is structured into three main sections, progressively guiding learners from basic examples to practical application using Gephi, a network visualization tool.</p><p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"valdis-saulespurens\">Using LLMs in Humanities Research via API</span></b>",
+        "level": "h2",
+        "body": "<p><i>Valdis Saulespurēns</i></p>\n            \n\n                    <p>In this workshop, participants will learn how to access large language models via API and utilize them for bulk data analysis using Python. Through practical examples, we will explore prompt engineering techniques for tasks such as concept mining and named entity recognition in textual data. Additionally, we will examine challenges associated with historical digitized texts, including optical character recognition (OCR) errors, which may affect compatibility with language models. Participants will gain insights into how these models can be leveraged for error correction and translation, enhancing the usability of imperfect textual data.</p><p>The workshop is designed for researchers, data analysts, and professionals in text analysis, digital humanities, and computational linguistics. Only a basic familiarity with Python is required, which can be gained by attending introductory workshops at the summer school or reviewing the provided preparatory materials.</p><p><b>Valdis Saulespurēns</b> works as a researcher and developer at the National Library of Latvia. Additionally, he is a lecturer at Riga Technical University, where he teaches Python, JavaScript, and other computer science subjects. Valdis has a specialization in Machine Learning and Data Analysis, and he enjoys transforming disordered data into structured knowledge. With more than 30 years of programming experience, Valdis began his professional career by writing programs for quantum scientists at the University of California, Santa Barbara. Before moving into teaching, he developed software for a radio broadcast equipment manufacturer. Valdis holds a Master's degree in Computer Science from the University of Latvia. When not working or spending time with his family, Valdis enjoys biking and playing chess, sometimes even at the same time.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><h2><b><span id=\"anda-baklane\">Data Visualization for Public-Facing Research</span></b></h2>\n\n</b>",
+        "level": "h2",
+        "body": "<p><i>Anda Baklāne</i></p>\n            \n\n                    <p>The workshop introduces the basic principles of data visualization shared across data analytics and the digital humanities. It presents examples of visualizations and visual storytelling drawn from digital humanities projects, and discusses the methods used to create them. Exploratory and academic visualizations are often produced using tools such as Excel, Python, or R, where precision and accuracy are the primary goals. Academic work also tends to rely on static formats, as interactive visualizations are not always feasible. However, simple aesthetic graphs are often not sufficient to communicate data effectively to broader audiences or to support public-facing scholarship and science communication. The practical part of the workshop focuses on creating graphs, maps, networks, and interactive visual stories using the data visualization platform Flourish.</p><p><b>Anda Baklāne</b> is a researcher and curator of digital research services at the National Library of Latvia. She teaches digital humanities, data analysis, and visualization at the University of Latvia. With a background in literary studies and philosophy, she has increasingly focused on promoting digital research skills in the humanities. Over the past decade, she has organized six summer schools and a hackathon dedicated to advancing these practices.</p><br>\n            "
+      }
+    ],
+    "venue": "\n  <h2>HOW TO REACH RIGA</h2>\n  <h3><i>By air</i></h3>\n  <p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by <a href=\"https://saraksti.lv/#bus/22/b-a/en\" target=\"_blank\" rel=\"noopener\">public transport</a> or <a href=\"https://www.riga-airport.com/en/taxi-service\" target=\"_blank\" rel=\"noopener\">taxi</a>. It offers routes to 95 destinations, including most European capitals and transfer hubs.</p>\n  <h3><i>By land</i></h3>\n  <p>There is a bus service between Riga and many European countries. This route is served by Lux Express, FlixBus, Ecolines, and others.</p>\n  <h2>HOW TO REACH THE VENUE</h2>\n  <p><a href=\"https://maps.app.goo.gl/B8dXTxqb9tDnLbkt6\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a> is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the center by public transport, taxi or walking. Trams (e. g. No. 1, No. 5 and No. 8) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p>\n  <p>Bus: #3, #4, #7, #8, #10, #21, #22, #23, #25, #26, #32, #38, #39, #43, #55, #57, #63</p>\n  <p>Tram: #1, #5, #8, #10, #14</p>\n  <p>Trolley Bus: #9, #27</p>\n  <p><a href=\"https://www.rigassatiksme.lv/en/tickets-and-e-ticket/\" target=\"_blank\" rel=\"noopener\">Ticket price</a> 1.50 EUR (one 90-minute ticket)</p>\n",
+    "registration": "\n                    <p></p>\n\n\n\n\n\n\n\n\n<p></p>\n<p><b>Registration is now closed.</b></p><p>Events marked as Open Lectures will be available online and do not require registration.</p><p>For inquiries, please contact us at: <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a></p>\n\n<p></p>\n\n\n            ",
+    "gallery": [],
+    "organizations": [
+      {
+        "name": "National Library of Latvia",
+        "url": "https://lnb.gov.lv/",
+        "members": [
+          "Anda Baklāne",
+          "Viktorija Piščikova",
+          "Signe Ābola"
+        ]
+      },
+      {
+        "name": "Faculty of Humanities of the University of Latvia",
+        "url": "https://www.hzf.lu.lv/en/",
+        "members": [
+          "Sanita Reinsone"
+        ]
+      },
+      {
+        "name": "Institute of Literature, Folklore and Art, University of Latvia",
+        "url": "https://lulfmi.lv/en/",
+        "members": [
+          "Ieva Vīvere",
+          "Eva Eglāja-Kristsone",
+          "Ilze Ļaksa-Timinska"
+        ]
+      }
+    ],
+    "supporters": [
+      {
+        "name": "State Culture Capital Foundation",
+        "url": "https://www.kkf.lv/index/english.html",
+        "reference": ""
+      },
+      {
+        "name": "University of Latvia and Institutes in the European Research Area – Excellence in Research and Collaboration",
+        "url": "https://lulfmi.lv/en/research/projects/university-of-latvia-and-institutes-in-the-european-research-area-excellence-in-research-and-collaboration",
+        "reference": "Project No. 1.1.1.5/3/25/I/011"
+      },
+      {
+        "name": "State Research Programme project “Latvian History of the 20th–21st Century: Social Morphogenesis, Legacy and Challenges”",
+        "url": "",
+        "reference": "VPP-IZM-Vēsture-2023/1-0003"
+      }
+    ],
+    "contact": {
+      "name": "Coordinator Anda Baklāne",
+      "email": "dh@lnb.lv"
+    },
+    "logos": [
+      {
+        "src": "/assets/bssdh/2026-logos/lnb.png",
+        "dark_src": "",
+        "alt": "National Library of Latvia",
+        "class_name": "bssdh-monochrome-logo"
+      },
+      {
+        "src": "/assets/support/lu-en-light.png",
+        "dark_src": "/assets/support/lu-en-dark.png",
+        "alt": "University of Latvia",
+        "class_name": ""
+      },
+      {
+        "src": "/assets/bssdh/2026-logos/ilfa.png",
+        "dark_src": "",
+        "alt": "Institute of Literature, Folklore and Art, University of Latvia",
+        "class_name": "bssdh-monochrome-logo"
+      },
+      {
+        "src": "/assets/bssdh/2026-logos/vkkf.jpg",
+        "dark_src": "",
+        "alt": "State Culture Capital Foundation",
+        "class_name": "bssdh-vkkf-logo"
+      },
+      {
+        "src": "/assets/bssdh/2026-logos/eu-nap-en-light.png",
+        "dark_src": "/assets/bssdh/2026-logos/eu-nap-en-dark.png",
+        "alt": "European Union and National Development Plan",
+        "class_name": ""
+      }
+    ]
+  },
+  "en": {
+    "year": "2026",
+    "edition": "8th",
+    "dates": "3–7 August 2026",
+    "place": "National Library of Latvia, Riga",
+    "theme": "Cultural Data Analytics and Meaning",
+    "image": "/assets/bssdh/bssdh-2026-banner.webp",
+    "topics": [
+      "OpenRefine",
+      "Orange Data Mining",
+      "LLMs via API",
+      "Network analysis",
+      "Flourish"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b></b></p><br>8th Baltic Summer School of Digital Humanities<b><i>\nCultural Data Analytics and Meaning</i></b>\n<p><i></i></p><p></p><i><b></b></i><p></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <p></p>\n<p>\n</p>\n\n<p></p><p><b>When</b>: 3 August - 7 August 2026<br><b>Where</b>: Riga, National Library of Latvia<br><b>Language</b>: English<br><b>Duration</b>: 5 days<br><b>Fee</b>: 60 EUR</p><p>----</p><p></p><p>Welcome to the annual Baltic Summer School of Digital Humanities (BSSDH 2026)!</p><p>The 8th Baltic Summer School for Digital Humanities will take place in Riga at the National Library of Latvia on August 3–7. This year’s Summer School, titled “Cultural Data Analytics and Meaning,” will focus on structured cultural data, data modelling, and achieving results that are meaningful for humanities research. Particular attention will be given to museum and library metadata, which represent an important form of structured data in cultural heritage research.</p><p>The lectures will address the creation of meaning and the interpretation of cultural and humanities data, while the workshops will focus on the technical aspects of data preparation, cleaning, modelling, and analysis. Two workshops from last year’s programme – network analysis and working with large language models via API – are returning in updated form<b>, </b>as these skills remain an important part of the digital humanities toolset.</p><p>The workshops will cover:</p><ul><li><p>Data cleaning with OpenRefine</p></li><li><p>Working with Orange Data Mining, an accessible environment for understanding data-processing workflows</p></li><li><p>Using large language models via API for the analysis of humanities data</p></li><li><p>Network analysis with Gephi</p></li><li><p>Data visualisation with Flourish (including network visualisation)</p></li></ul><br><p><b>PARTICIPANTS</b></p><p>There are no prerequisites for participation, as the workshops do not require any prior knowledge of Digital Humanities computing. The summer school is aimed at humanities researchers and students who have interest in digital methods, with beginner to intermediate skills in digital humanities. Learning computers and new technologies for humanists can be a demanding task. Building on the experience of previous years, BSSDH strives to create a community where participants can share their challenges, their findings and their know-how with each other. For that reason we plan daily wrap-up and sharing sessions – to process what was experienced during the day, what has been learned, and what needs to be addressed again.</p><p><b>REGISTRATION FEE</b></p><p>The fee for the Summer School is 60 EUR. Payment is due upon receipt of confirmation of acceptance. The registration fee covers access to all workshops, lectures, receptions, and refreshments as outlined in the programme. Participants are responsible for organizing their own accommodation, travel arrangements, and covering these expenses.</p><p>ECTS points or micro-credentials will be awarded upon completion of all requirements.</p><p>Please note that we do not provide visas for travel.</p><p><b>REGISTRATION FORM</b><br></p>\n<p><b>Registration is now closed.</b></p><p>Events marked as Open Lectures will be available online and do not require registration.</p><p>For inquiries, please contact us at: <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a></p>\n\n<p></p>"
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>\n</b></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 3 (Monday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.30-13.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.45-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Opening of the Summer School",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 1<br><a class=\"bssdh-live-link\" href=\"https://youtube.com/live/aX9BK13p7ok?feature=share\" target=\"_blank\" rel=\"noopener\">Watch live stream <span aria-hidden=\"true\">↗</span></a> <br><strong><a class=\"bssdh-session-link\" href=\"#aldis-erglis\">Beyond the Canvas: Multimodal Interpretation of Art Masterpieces via Google Nano Banana 2</a></strong><br><i>Aldis Ērglis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00-16.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Pre-workshop session<br></b><i> Anda Baklāne, Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.00-19.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Reception and networking (Level 11)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 4 (Tuesday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1<br><b><a class=\"bssdh-session-link\" href=\"#lars-kjaer\">Data Cleaning with Open Refine</a></b><br><i>Lars Kjaer</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1<br><b><a class=\"bssdh-session-link\" href=\"#lars-kjaer\">Data Cleaning with Open Refine</a><br></b><i>Lars Kjaer</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2<br><b><a class=\"bssdh-session-link\" href=\"#lars-kjaer\">Analysis and Visualization with Orange Data Mining</a> </b><br>Lars Kjaer",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-16.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "16.00-17.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 2<br><a class=\"bssdh-live-link\" href=\"https://youtube.com/live/dHpnbmdrb4A?feature=share\" target=\"_blank\" rel=\"noopener\">Watch live stream <span aria-hidden=\"true\">↗</span></a><br><b><a class=\"bssdh-session-link\" href=\"#sonja-dorfbauer-simon-mayer\">Structured Data Approaches to Historical Collections: Methods and Insights</a></b><br><i>Sonja Dorfbauer, Simon Mayer </i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 5 (Wednesday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2<br><b><a class=\"bssdh-session-link\" href=\"#lars-kjaer\">Analysis and Visualization with Orange Data Mining</a> </b><br><i>Lars Kjaer</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 3<br><a class=\"bssdh-live-link\" href=\"https://youtube.com/live/D1sKyNMTqLA?feature=share\" target=\"_blank\" rel=\"noopener\">Watch live stream <span aria-hidden=\"true\">↗</span></a><br><b><a class=\"bssdh-session-link\" href=\"#robert-peter\">Decoding 18th-century British Masonic Print Culture: Press Trends, Publication Networks, and Constitutional Authorship Attribution</a></b><br><i>Róbert Péter</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br><b><a class=\"bssdh-session-link\" href=\"#giovanni-pietro-vitali\">Network Analysis for Humanists</a><br></b><i>Giovanni Pietro Vitali</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-15.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Short Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.40-17.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br><b><a class=\"bssdh-session-link\" href=\"#giovanni-pietro-vitali\">Network Analysis for Humanists</a></b><br><i>Giovanni Pietro Vitali</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 6 (Thursday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Open Lecture 4<br><a class=\"bssdh-live-link\" href=\"https://youtube.com/live/SXfm8pgJeW0?feature=share\" target=\"_blank\" rel=\"noopener\">Watch live stream <span aria-hidden=\"true\">↗</span></a><br><b><a class=\"bssdh-session-link\" href=\"#tessa-gengnagel\">Computer as Archive, Computer as Agent: Tracing the Evolution of the Digital Humanities from the 1960s to an Uncertain Future</a><br></b><i>Tessa Gengnagel&nbsp;</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br><b><a class=\"bssdh-session-link\" href=\"#valdis-saulespurens\">Using LLMs in Humanities Research via API</a><br></b><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4 <br><b><a class=\"bssdh-session-link\" href=\"#valdis-saulespurens\">Using LLMs in Humanities Research via API</a><br></b><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.30-15.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Short Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "15.40-17.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4 <br><b><a class=\"bssdh-session-link\" href=\"#valdis-saulespurens\">Using LLMs in Humanities Research via API</a><br></b><i>Valdis Saulespurēns</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "17.30-...",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Social programme",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": true,
+            "cells": [
+              {
+                "body": "August 7 (Friday)<br>Conference Centre (Level -1)",
+                "header": false,
+                "colspan": 2,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.00-9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "9.30-11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 5<br><b><a class=\"bssdh-session-link\" href=\"#anda-baklane\">Data Visualization for Public-Facing Research</a><br></b><i>Anda Baklāne</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.00-11.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "11.30-13.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 5<br><b><a class=\"bssdh-session-link\" href=\"#anda-baklane\">Data Visualization for Public-Facing Research</a><br></b><i>Anda Baklāne</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.00-13.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Short Break",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "13.10-14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Post-workshop session<br><i>Anda Baklāne, Haralds Matulis</i>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "14.00-15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee and Summer School Closing",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "<b>\n\n</b>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n            \n            \n            \n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "<b><p><b><span id=\"aldis-erglis\">Beyond the Canvas: Multimodal Interpretation of Art Masterpieces via Google Nano Banana 2</span></b></p>\n\n</b>",
+        "level": "h2",
+        "body": "<p><b></b></p><p></p><p><i>Aldis Ērglis</i></p>\n            \n\n                    <p>How does a cutting-edge vision model \"experience\" the brushstrokes of Van Gogh or the symmetry of Da Vinci? This session investigates the frontier of art analysis using Nano Banana 2, moving past traditional metadata into the realm of generative insight. By utilizing advanced multimodal prompting, we demonstrate how GenAI can synthesize historical context, analyze color theory, and interpret complex iconographies in real-time. We explore the model’s ability to detect subtle emotional undertones and stylistic anomalies that define a master’s \"visual signature.\" This project showcases a shift from rigid data processing to fluid, intelligent dialogue with art, proving that GenAI is not just a tool for creation, but a sophisticated engine for cultural deconstruction and archival discovery.</p><p><b>Aldis Ērglis</b>, a seasoned professional in the IT industry, and ways in which IT technologies could help companies achieve their strategic goals. He thrives on staying at the forefront of innovations, understanding the impact of Intelligent Automation, AI/ML and Data &amp; Analytics. Over a 25+ year career, Aldis worked in different roles in the Software Development and Engineering Consulting domain as an expert and in different level management positions. Always been active in building local technology communities. His passion is data visualization.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"tessa-gengnagel\">Computer as Archive, Computer as Agent: Tracing the Evolution of the Digital Humanities from the 1960s to an Uncertain Future</span></b>",
+        "level": "h2",
+        "body": "<p><b>\n\n</b></p><p></p><p><i>Tessa Gengnagel</i></p>\n            \n\n                    <p>In order to understand the current state of the digital humanities, we must look towards its past. Although some histories have been written, much remains undiscovered and underdiscussed. This lecture will propose a narrative of the field’s trajectory through the lens of ‘ideologies of knowledge work’. Starting with the international symposium for literary and linguistic computing in Tübingen in 1960, the lecture will spotlight both global and local developments with a particular focus on discourses split between East and West Germany during the Cold War. Leading up to present times, the lecture will reflect on meaning-making in DH and the challenges that arise from frameworks of operation beyond academic control. This includes agentic AI and the question of interdependence.</p><p><b>Dr. Tessa Gengnagel</b> is managing co-director of the Cologne Center for eHumanities (CCeH) at the University of Cologne. After completing her B.A. in History and Latin Philology of the Middle Ages at the University of Freiburg, she studied European Multimedia Arts &amp; Cultural Heritage Studies at the Universities of Cologne and Graz. During her M.A., she began working at the CCeH in 2013 as a student assistant. She defended her doctoral thesis, supervised by Prof. Manfred Thaller, in January 2021. It was published as a monograph in February 2024 and awarded with the Offermann-Hergarten-Prize. Her research interests are the digital scholarly edition of multimodal cultural heritage, modelling theory, and the epistemology and history of the digital humanities.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"robert-peter\">Decoding 18th-century British Masonic Print Culture: Press Trends, Publication Networks, and Constitutional Authorship Attribution</span></b>",
+        "level": "h2",
+        "body": "<p><b></b></p><p></p><p><i>Róbert Péter</i></p>\n            \n\n                    <p>In this lecture I present a set of case studies on 18th-century British Freemasonry. I show how combining newspaper text analysis with metadata visualisations–using, for example, topic modelling and n-gram analysis–can surface previously unnoticed patterns. This approach led to new discoveries, including an influential theatrical performance and a Masonic newspaper editor who helped shape public perceptions of the movement for decades. I also discuss joint work with Alejandro N. Jawerbaum on the 1723 <i>Constitutions</i>, where stylometric analysis shows how authorship attribution can challenge long-standing historical assumptions, and why cross-checking results across different methods and parameter choices leads to more reliable conclusions. Throughout, I will share practical lessons–and the failures–that made these workflows better.</p><p><b>Róbert Peter </b>is Associate Professor in the Department of English at the University of Szeged, Hungary, where he is also the founding head of the Digital Humanities Laboratory. He holds Master’s degrees in English and Mathematics. His research centres on eighteenth-century studies, digital humanities methods, and the development of research tools, including <a href=\"https://avobmat.hu/\" target=\"_blank\" rel=\"noopener\">AVOBMAT </a>(Analysis and Visualization of Bibliographic Metadata and Texts). He is a founding editor of <i>Digitális Bölcsészet</i> (<i>Digital Humanities</i>) and a member of the DARIAH Bibliographic Data Working Group. He also served as general editor of the five-volume primary source collection <i>British Freemasonry, 1717–1813</i> (Routledge, 2016).</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<p><b><span id=\"sonja-dorfbauer-simon-mayer\">Structured Data Approaches to Historical Collections: Methods and Insights</span></b></p>\n\n",
+        "level": "h2",
+        "body": "<p></p><i>Sonja Dorfbauer, Simon Mayer</i>\n            \n\n                    \n<p>This lecture showcases three projects using structured data to explore historical collections. Participants will see how interactive Jupyter notebooks, machine learning-assisted OCR, and data-driven visualization can transform textual and image-based sources, from pamphlets to private libraries. Each project approaches different materials and research questions, yet together they demonstrate the diverse ways structured datasets and computational methods can illuminate cultural heritage. The lecture emphasizes both common methodological frameworks and the unique challenges of analyzing and visualizing varied historical sources, offering a practical and engaging perspective on the potentials of structured data in digital humanities research.</p><p><b>Sonja Dorfbauer </b>is a software developer at the ONB labs. She develops and refines technically driven Jupyter notebooks that build a bridge between computational methods and digital humanities.</p><p><b>Simon Mayer </b>is a software developer at the Austrian National Library. He works on the design, development and implementation of projects that leverage artificial intelligence and machine learning for the cultural heritage sector.</p>\n\n\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"lars-kjaer\">Data Cleaning, Analysis, and Visualization with OpenRefine and Orange</span></b>",
+        "level": "h2",
+        "body": "<p></p><p><i>Lars Kjær</i></p><i>\n\n</i>\n\n\n            <p></p>\n            \n\n                    \n<p>This two-day workshop covers working with datasets using computer programs.</p><p>On the first day, we focus on messy datasets that may be easy for humans to read but difficult for computers, and learn how to improve datasets using OpenRefine. OpenRefine is open-source and a practical tool for improving data quality in Excel or CSV files.</p><p>On the second day, we focus on well-organised datasets for analysis and visualisation using Orange Data Mining. Orange is also open-source and helps understand data science concepts such as filtering, analysis, visualisation, and machine learning; it can also assist with everyday tasks.</p><p><b>Lars </b><b>Kjær</b> is Special Advisor in Digital Humanities at Copenhagen University Library | Royal Danish Library. He holds an academic background in history from the University of Copenhagen and has completed examinations in Digital Data Analysis and Data Mining from the IT University of Copenhagen. Lars is skilled in Python programming, linguistic software, natural language processing, text and data mining, photogrammetry, and GIS tools. Through his work in facilitating workshops and providing guidance at Copenhagen University Library, he assists students and researchers at Copenhagen University in acquiring new digital humanities skills. Additionally, by building new cultural heritage datasets, he helps the Royal Danish Library transform its collections into research data packages.</p>\n\n\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"giovanni-pietro-vitali\">Network Analysis for Humanists</span></b>",
+        "level": "h2",
+        "body": "<p><i>Giovanni Pietro Vitali</i>\n            </p>\n            \n\n                    <p>This course is designed to introduce participants to the fundamental concepts of network analysis. It is structured into three main sections, progressively guiding learners from basic examples to practical application using Gephi, a network visualization tool.</p><p><b>Examples of Network Analysis</b> – this section provides an introduction to network analysis through real-world examples. Participants will explore various types of data visualization applied to network structures.</p><p><b>Preparing Your Data </b>– data preparation is a crucial step in network analysis. This part covers formatting data for visualization and ensuring its usability in network modeling.</p><p><b>Building Your Own Network</b> – a hands-on tutorial on creating a network using Gephi. Participants will learn how to visualize and analyze network structures through the software.</p><p><b>Giovanni Pietro Vitali</b> is Associate Professor in Cultural History and Digital Humanities at Versailles Saint-Quentin-en-Yvelines University – Paris-Saclay University. Previously he was Marie Curie Research Fellow at University College Cork in collaboration with the University of Reading and New York University. His MSCA project, Last Letters from the World Wars: Forming Italian Language, Identity and Memory in Texts of Conflict, dealt with a linguistic and thematic analysis of the last letters of people sentenced to death during the First and the Second World Wars. From 2014 to 2018, he worked in France as a lecturer of Italian Studies at the University of Lorraine and the University of Poitiers. In 2018 he became an associate researcher at University of Oxford where he is the Digital Humanities advisor of the Prismatic Translation project.<br>This course is designed to introduce participants to the fundamental concepts of network analysis. It is structured into three main sections, progressively guiding learners from basic examples to practical application using Gephi, a network visualization tool.</p><p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><span id=\"valdis-saulespurens\">Using LLMs in Humanities Research via API</span></b>",
+        "level": "h2",
+        "body": "<p><i>Valdis Saulespurēns</i></p>\n            \n\n                    <p>In this workshop, participants will learn how to access large language models via API and utilize them for bulk data analysis using Python. Through practical examples, we will explore prompt engineering techniques for tasks such as concept mining and named entity recognition in textual data. Additionally, we will examine challenges associated with historical digitized texts, including optical character recognition (OCR) errors, which may affect compatibility with language models. Participants will gain insights into how these models can be leveraged for error correction and translation, enhancing the usability of imperfect textual data.</p><p>The workshop is designed for researchers, data analysts, and professionals in text analysis, digital humanities, and computational linguistics. Only a basic familiarity with Python is required, which can be gained by attending introductory workshops at the summer school or reviewing the provided preparatory materials.</p><p><b>Valdis Saulespurēns</b> works as a researcher and developer at the National Library of Latvia. Additionally, he is a lecturer at Riga Technical University, where he teaches Python, JavaScript, and other computer science subjects. Valdis has a specialization in Machine Learning and Data Analysis, and he enjoys transforming disordered data into structured knowledge. With more than 30 years of programming experience, Valdis began his professional career by writing programs for quantum scientists at the University of California, Santa Barbara. Before moving into teaching, he developed software for a radio broadcast equipment manufacturer. Valdis holds a Master's degree in Computer Science from the University of Latvia. When not working or spending time with his family, Valdis enjoys biking and playing chess, sometimes even at the same time.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><h2><b><span id=\"anda-baklane\">Data Visualization for Public-Facing Research</span></b></h2>\n\n</b>",
+        "level": "h2",
+        "body": "<p><i>Anda Baklāne</i></p>\n            \n\n                    <p>The workshop introduces the basic principles of data visualization shared across data analytics and the digital humanities. It presents examples of visualizations and visual storytelling drawn from digital humanities projects, and discusses the methods used to create them. Exploratory and academic visualizations are often produced using tools such as Excel, Python, or R, where precision and accuracy are the primary goals. Academic work also tends to rely on static formats, as interactive visualizations are not always feasible. However, simple aesthetic graphs are often not sufficient to communicate data effectively to broader audiences or to support public-facing scholarship and science communication. The practical part of the workshop focuses on creating graphs, maps, networks, and interactive visual stories using the data visualization platform Flourish.</p><p><b>Anda Baklāne</b> is a researcher and curator of digital research services at the National Library of Latvia. She teaches digital humanities, data analysis, and visualization at the University of Latvia. With a background in literary studies and philosophy, she has increasingly focused on promoting digital research skills in the humanities. Over the past decade, she has organized six summer schools and a hackathon dedicated to advancing these practices.</p><br>\n            "
+      }
+    ],
+    "venue": "\n  <h2>HOW TO REACH RIGA</h2>\n  <h3><i>By air</i></h3>\n  <p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by <a href=\"https://saraksti.lv/#bus/22/b-a/en\" target=\"_blank\" rel=\"noopener\">public transport</a> or <a href=\"https://www.riga-airport.com/en/taxi-service\" target=\"_blank\" rel=\"noopener\">taxi</a>. It offers routes to 95 destinations, including most European capitals and transfer hubs.</p>\n  <h3><i>By land</i></h3>\n  <p>There is a bus service between Riga and many European countries. This route is served by Lux Express, FlixBus, Ecolines, and others.</p>\n  <h2>HOW TO REACH THE VENUE</h2>\n  <p><a href=\"https://maps.app.goo.gl/B8dXTxqb9tDnLbkt6\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a> is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the center by public transport, taxi or walking. Trams (e. g. No. 1, No. 5 and No. 8) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p>\n  <p>Bus: #3, #4, #7, #8, #10, #21, #22, #23, #25, #26, #32, #38, #39, #43, #55, #57, #63</p>\n  <p>Tram: #1, #5, #8, #10, #14</p>\n  <p>Trolley Bus: #9, #27</p>\n  <p><a href=\"https://www.rigassatiksme.lv/en/tickets-and-e-ticket/\" target=\"_blank\" rel=\"noopener\">Ticket price</a> 1.50 EUR (one 90-minute ticket)</p>\n",
+    "registration": "\n                    <p></p>\n\n\n\n\n\n\n\n\n<p></p>\n<p><b>Registration is now closed.</b></p><p>Events marked as Open Lectures will be available online and do not require registration.</p><p>For inquiries, please contact us at: <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a></p>\n\n<p></p>\n\n\n            ",
+    "gallery": [],
+    "organizations": [
+      {
+        "name": "National Library of Latvia",
+        "url": "https://lnb.gov.lv/",
+        "members": [
+          "Anda Baklāne",
+          "Viktorija Piščikova",
+          "Signe Ābola"
+        ]
+      },
+      {
+        "name": "Faculty of Humanities of the University of Latvia",
+        "url": "https://www.hzf.lu.lv/en/",
+        "members": [
+          "Sanita Reinsone"
+        ]
+      },
+      {
+        "name": "Institute of Literature, Folklore and Art, University of Latvia",
+        "url": "https://lulfmi.lv/en/",
+        "members": [
+          "Ieva Vīvere",
+          "Eva Eglāja-Kristsone",
+          "Ilze Ļaksa-Timinska"
+        ]
+      }
+    ],
+    "supporters": [
+      {
+        "name": "State Culture Capital Foundation",
+        "url": "https://www.kkf.lv/index/english.html",
+        "reference": ""
+      },
+      {
+        "name": "University of Latvia and Institutes in the European Research Area – Excellence in Research and Collaboration",
+        "url": "https://lulfmi.lv/en/research/projects/university-of-latvia-and-institutes-in-the-european-research-area-excellence-in-research-and-collaboration",
+        "reference": "Project No. 1.1.1.5/3/25/I/011"
+      },
+      {
+        "name": "State Research Programme project “Latvian History of the 20th–21st Century: Social Morphogenesis, Legacy and Challenges”",
+        "url": "",
+        "reference": "VPP-IZM-Vēsture-2023/1-0003"
+      }
+    ],
+    "contact": {
+      "name": "Coordinator Anda Baklāne",
+      "email": "dh@lnb.lv"
+    },
+    "logos": [
+      {
+        "src": "/assets/bssdh/2026-logos/lnb.png",
+        "dark_src": "",
+        "alt": "National Library of Latvia",
+        "class_name": "bssdh-monochrome-logo"
+      },
+      {
+        "src": "/assets/support/lu-en-light.png",
+        "dark_src": "/assets/support/lu-en-dark.png",
+        "alt": "University of Latvia",
+        "class_name": ""
+      },
+      {
+        "src": "/assets/bssdh/2026-logos/ilfa.png",
+        "dark_src": "",
+        "alt": "Institute of Literature, Folklore and Art, University of Latvia",
+        "class_name": "bssdh-monochrome-logo"
+      },
+      {
+        "src": "/assets/bssdh/2026-logos/vkkf.jpg",
+        "dark_src": "",
+        "alt": "State Culture Capital Foundation",
+        "class_name": "bssdh-vkkf-logo"
+      },
+      {
+        "src": "/assets/bssdh/2026-logos/eu-nap-en-light.png",
+        "dark_src": "/assets/bssdh/2026-logos/eu-nap-en-dark.png",
+        "alt": "European Union and National Development Plan",
+        "class_name": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+---
+import SpecialEventDetail from '../../../../components/SpecialEventDetail.astro';
+import { getConferences } from '../../../../data/conferences-content';
+export function getStaticPaths() {
+  return getConferences('en').map(event => ({ params: { event: event.slug }, props: { kind: event.id } }));
+}
+const { kind } = Astro.props;
+---
+<SpecialEventDetail kind={kind} lang="en" />

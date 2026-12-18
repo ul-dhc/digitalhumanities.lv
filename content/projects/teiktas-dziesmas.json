@@ -1,0 +1,166 @@
+{
+  "lv": {
+    "id": "teiktas-dziesmas",
+    "acronym": "Teiktās dziesmas",
+    "visualAcronym": "TD",
+    "years": "2026–2028",
+    "status": "active",
+    "title": "Teiktās dziesmas: kompozīcijas un improvizācijas algoritmi",
+    "description": "Starpdisciplinārs pētījums par teikto dziesmu kompozīcijas un improvizācijas principiem, izmantojot digitālas pētniecības metodes.",
+    "tags": [
+      "Kultūras mantojums",
+      "Datu analīze"
+    ],
+    "image": "/assets/projects/teiktas-dziesmas.png",
+    "imageStyle": "logo",
+    "url": "https://lulfmi.lv/en/research/projects/spoken-songs-algorithms-of-composition-and-improvisation",
+    "order": 2,
+    "detail_enabled": true,
+    "detail_title": "Teiktās dziesmas: kompozīcijas un improvizācijas algoritmi",
+    "blocks": [
+      {
+        "type": "image",
+        "alt": "picture-1-1310x700-resize__1_.png",
+        "src": "/assets/project-details/lv/teiktas-dziesmas/01.png"
+      },
+      {
+        "type": "title",
+        "text": "Informācija par projektu"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection"
+          }
+        ],
+        "text": "Projekta Nr.: lzp-2025/1-0252\nProjekta īstenošana: 2026. gada 1. janvāris – 2028. gada 31. decembris\nProjekta kopējais finansējums: 300 000 EUR\nProjekta finansētājs: LR Izglītības un zinātnes ministrijas Latvijas Zinātnes padome\nProjekta īstenotājs: Latvijas Universitātes Literatūras, folkloras un mākslas institūts\nProjekta vadītāja: Ieva Vīvere\nKontaktinformācija: [email protected]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kopsavilkums"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projektā tiks pētītas teiktās dziesmas – latviešu tradicionālās vokālās mūzikas senākais slānis, ko raksturo teksta ietekmētas šaura diapazona melodijas un improvizatoriskums. Apvienojot algoritmiskās un kvalitatīvās metodes, projekta mērķis ir saprast kompozīcijas un improvizācijas principus, kas ilgu laiku zinātniskajos darbos tikuši ignorēti melodijas un teksta nošķīruma un fragmentēšanas dēļ. Starpdisciplināra pētnieku grupa pārveidos kodā melodijas un tekstus, veiks algoritmisko analīzi un kvalitatīvu gadījumu izpēti, lai identificētu un kartētu kompozīcijas un improvizācijas prasmes un paņēmienus, fokusējoties uz teksta un melodijas mijiedarbību un lokālajām īpatnībām. Projekts turpinās attīstīt Baltijas un Ziemeļvalstu sadarbību un veicinās digitālās muzikoloģijas un folkloristikas klātbūtni Latvijas pētniecības ainavā. Projekta novitāte būs MI metožu lietošana analīzē, mūzikas studijas saiknē ar teksta prosodiju un ieguldījums digitālajā izglītībā. Projekta rezultāti ietvers septiņus zinātniskus rakstus, publiski pieejamas datu kopas un korpusus, tematisku mājaslapu, ES projekta pieteikumu, vismaz septiņas konferenču prezentācijas, izglītojošus un publicitātes pasākumus un studentu iesaisti, veicinot mantojuma saglabāšanu un prasmju veidošanu digitālo humanitāro zinātņu jomā."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "ŠEIT",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSexz8kYk4Qx4zmCRxi0Qw1VZtbP3_jWM6C_QHbXE2zzVAUkbw/viewform"
+          }
+        ],
+        "text": "Pieteikties vēstkopai, lai uzzinātu projekta jaunumus: ŠEIT."
+      },
+      {
+        "type": "image",
+        "alt": "LULFMI-logo-pilns-ar_laukumu.jpg",
+        "src": "/assets/project-details/lv/teiktas-dziesmas/02.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "Logo | Latvijas Zinātnes padome",
+        "src": "https://www.lzp.gov.lv/lv/media/2408/download?attachment"
+      },
+      {
+        "type": "section",
+        "text": "Projekta institūcijas"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/teiktas-dziesmas/03.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/teiktas-dziesmas/04.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/teiktas-dziesmas/05.png"
+      }
+    ]
+  },
+  "en": {
+    "id": "teiktas-dziesmas",
+    "acronym": "Spoken Songs",
+    "visualAcronym": "SS",
+    "years": "2026–2028",
+    "status": "active",
+    "title": "Spoken Songs: Algorithms of Composition and Improvisation",
+    "description": "An interdisciplinary study of composition and improvisation in spoken songs using digital research methods.",
+    "tags": [
+      "Cultural heritage",
+      "Data analysis"
+    ],
+    "image": "/assets/projects/teiktas-dziesmas.png",
+    "imageStyle": "logo",
+    "url": "https://lulfmi.lv/en/research/projects/spoken-songs-algorithms-of-composition-and-improvisation",
+    "order": 2,
+    "detail_enabled": true,
+    "detail_title": "Spoken Songs: Algorithms of Composition and Improvisation",
+    "blocks": [
+      {
+        "type": "image",
+        "alt": "picture-1-1310x700-resize__1_.png",
+        "src": "/assets/project-details/en/teiktas-dziesmas/01.png"
+      },
+      {
+        "type": "title",
+        "text": "Project information"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection"
+          }
+        ],
+        "text": "Project No.: lzp-2025/1-0252\nProject implementation: 1 January 2026 – 31 December 2028\nTotal project funding: 300 000 EUR\nProject funder: Latvian Science Council of the Ministry of Education and Science of the Republic of Latvia\nProject implementer: Institute of Literature, Folklore and Art of the University of Latvia\nProject leader: Ieva Vīvere\nContact information: [email protected]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Summary"
+      },
+      {
+        "type": "paragraph",
+        "text": "The project focuses on spoken songs, the oldest layer of Latvian traditional vocal music, characterized by narrow-range melodies shaped by the text and by improvisation. By combining algorithmic and qualitative methods, the project aims to understand principles of composition and improvisation that have long been neglected in scholarly research due to the separation and fragmentation of melody and text. An interdisciplinary team of researchers will encode melodies and texts, conduct algorithmic analysis and qualitative case studies, and identify and map compositional and improvisational skills and techniques, focusing on the interaction between text and melody and on local specificities. The project will further develop Baltic and Nordic cooperation and strengthen the presence of digital musicology and folkloristics in Latvia’s research landscape. Its innovations include the use of AI methods in analysis, the integration of music studies with textual prosody, and contributions to digital education. Project outputs will include seven scholarly articles, publicly accessible datasets and corpora, a thematic website, an EU project application, at least seven conference presentations, educational and outreach activities, and student involvement, thereby promoting heritage preservation and skills development in the field of digital humanities."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "HERE",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSexz8kYk4Qx4zmCRxi0Qw1VZtbP3_jWM6C_QHbXE2zzVAUkbw/viewform"
+          }
+        ],
+        "text": "Sign up for the newsletter to learn about project news: HERE."
+      },
+      {
+        "type": "image",
+        "alt": "LULFMI-logo-pilns-ar_laukumu.jpg",
+        "src": "/assets/project-details/en/teiktas-dziesmas/02.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "Logo | Latvian Science Council",
+        "src": "https://www.lzp.gov.lv/lv/media/2408/download?attachment"
+      },
+      {
+        "type": "section",
+        "text": "Project institutions"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/teiktas-dziesmas/03.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2598 @@
+{
+  "lv": {
+    "year": "2023",
+    "edition": "5th",
+    "dates": "25–28 July 2023",
+    "place": "National Library of Latvia and online",
+    "theme": "Discourse Analysis and Digital Literary Studies",
+    "image": "/assets/bssdh/2023.jpeg",
+    "topics": [
+      "Python",
+      "Web scraping",
+      "Tableau",
+      "Gephi",
+      "Digital literary studies"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b>Baltic Summer School of Digital Humanities\n</b><i>Discourse Analysis and Digital Literary Studies</i></p><i><b></b></i><p></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <b></b>\n<p>\n</p><b></b>\n<b>When</b>: 25 July - 28 July 2023<b>Where</b>: Riga, National Library of Latvia and Online<b>Language</b>: English<b>Duration</b>: 4 days<b>Credits</b>: 3 ECTS<b>Fee</b>: 30 EUR*<p></p><hr><p></p><p></p><p>Welcome to the annual Baltic Summer School of Digital Humanities (BSSDH 2023)!</p><p>This year’s programme offers must-have introductory courses for digital humanists and digital social scientists who wish to come to grips with programming with Python, collecting web data, and network visualization. For the first time, an advanced Python class is also available. The course is co-taught by an international team of researchers and practitioners of digital humanities and digital social sciences coming from Latvia, Finland, Sweden, and Poland. As always, this will be a great opportunity to meet colleagues and mentors from other countries and explore different perspectives!</p><p>The programme includes workshops and lectures in:</p><ul><li><p>programming with Python (basic and advanced tracks)</p></li><li><p>discourse analysis</p></li><li><p>digital literary studies</p></li><li><p>collecting web data</p></li><li><p>network visualisation</p></li><li><p>food computing</p></li><li><p>reading studies</p></li><li><p>DH infrastructures</p><p></p></li></ul><p></p><p></p><p></p><b><b>PARTICIPANTS </b></b><p>The Baltic Summer School of Digital Humanities is aimed at students and researchers of humanities and social sciences, library, and archives professionals. There are no prerequisites for participation, as the course does not require any background in DH computing. The working language of the summer school is English. After successful completion of the summer course, students will be awarded 3 ECTS by the University of Latvia. </p><p><b>REGISTRATION FEE* <br></b>30 EUR includes: Full access to all lectures and workshops, onsite or online. Food and drinks during lunch and coffee breaks for onsite students.&nbsp;<b>Access is free of charge for assistants of workshops and other volunteers</b>. Contact <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a> to apply! </p><p><b>REGISTRATION FORM <br></b><a href=\"https://reg.lnb.lv\" target=\"_blank\" rel=\"noopener\">https://reg.lnb.lv </a></p><p></p><p><b></b><b>SUPPORTERS</b><b><br></b>State Research programme<br><a href=\"https://dhlv.mozello.com/projects/DHELI-en/\" target=\"_blank\" rel=\"noopener\">Nr. VPP-IZM-DH-2020/1-0002 </a></p><p>\n</p>State Cultural Capital Foundation<p>Nr. 2023-2-STP080</p><p></p><p><b>ORGANIZERS <br></b>BSSDH 2023 is organized by a joint effort of the <a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>, <a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art (University of Latvia)</a>, <a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Social Sciences</a>&nbsp;of the University of Latvia. </p><p></p><b>CONTACT US</b>Coordinator Anda Baklāne<a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>+371 29 143 299 \n\n<p></p><p></p><p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p><b>PROGRAMME </b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>25–28 JULY, 2023</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location</b>: National Library of Latvia, Conference centre (level -1)</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b><br>25 JULY</b>&nbsp;<br><br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 09.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b> Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.10 – 09.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p></p><i>Anda Baklāne</i><b><b>Opening</b></b><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20 – 10.50&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i><p></p><p><b>Open lecture 1<br></b><i>Maija Kāle<br></i><b>The language of food: insights into the future of food computing</b></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;10.50&nbsp;– 11.00 \n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p></p><p><i>Uldis Bojārs<br></i><b>Python Beginners. Python Essentials and Text Analysis with NLTK (A)</b></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p></p><p><i>Valdis Saulespurēns<br></i><b>Python Advanced. Introduction to Text Content Analysis and Preprocessing (B)</b></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 1 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 1 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.20 – 16.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 1 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "17.00&nbsp;\n– 18.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Reception (level 11)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b> 26 JULY</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 09.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20&nbsp;&nbsp;– 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 2</b><i>Karl Berglund</i><b>“The most difficult stage to study”? Expanding reading studies through streaming data</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i><p></p><p><i>Uldis Bojārs<br></i><b>Python Beginners. Data Manipulation and Visualization with Pandas and Matplotlib (A)</b></p><p></p><b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p><i><br>Valdis Saulespurēns<br></i><b>Python Advanced. Advanced Discourse Analysis, Machine Learning, and Visualization (B)</b></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 2 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 2 A<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.20 – 16.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 2 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b> 27 JULY</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 9.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;9.20&nbsp;\n– 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 3</b><p><i>Maciej Maryl<br></i><b>Studying cultural transformation on the basis of bibliographical data</b></p>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " <b>Workshop 3</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i><p></p><i>Marija Isupova</i><b>Collecting Web Data for Humanities Research</b><p></p><b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b><br>Workshop 4<br></b><table><tbody></tbody></table><br>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Haralds Matulis</i><br>\n<b>Students' Poster Session\n\n<br></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.20 – 16.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b> 28&nbsp; JULY <br></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "9.00 – 9.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "9.20&nbsp;\n– 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 4</b><p><i>Antti Kanner<br></i><b>More meaning or less? Fitting computational methods in humanities research goals</b></p>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 5</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p><i>Nika Aleksejeva<br></i><b>Visualizing data with Tableau and building network visualizations with Gephi</b><br></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 5",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "12.30 – 14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 5<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "14.00 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee and Summer school closing<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "\n\n\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "",
+        "level": "h2",
+        "body": "\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 1 (Python Beginners).</b>",
+        "level": "h2",
+        "body": "<h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Python Essentials and Text Analysis with NLTK</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Uldis Bojārs&nbsp;</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n<p></p>\n<p>In this introductory session, students will become acquainted with the versatile Jupyter Notebooks platform for Python programming. We will begin by exploring Python's fundamental data structures, including lists, dictionaries, and tuples. Next, we will delve into text analysis by learning how to read, filter, and convert text files, as well as work with folders. By introducing the Natural Language Toolkit (NLTK) library, students will gain hands-on experience in processing and analyzing textual data. This comprehensive first day will provide a strong foundation in Python and set the stage for more advanced topics on Day 2.</p><p><b><i>Uldis Bojārs</i></b> is a computer scientist interested in the fields of Semantic Web, Open Data and Digital Libraries. He has a Ph.D. in Computer Science from the National University of Ireland, Galway, focusing on the Semantic Web and its applications. Uldis is an Associate Professor at the Faculty of Computing, University of Latvia, where he shares his knowledge and expertise with students, and a Data Semantics Development Manager at the National Library of Latvia, where he works on library linked data projects, enhancing information accessibility and resource sharing. At the University of Latvia, Uldis' teaching activities include the Python programming language, emphasizing its practical applications in diverse areas, including natural language processing.</p><p></p>\n\n<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 2 (Python Beginners).<br></b>",
+        "level": "h2",
+        "body": "<p>\n</p><h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Data Manipulation and Visualization with Pandas and Matplotlib</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Uldis Bojārs&nbsp;</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n<p></p>\n<p>Building upon the foundation established on Day 1, this session will focus on data manipulation and visualization using the powerful libraries Pandas and Matplotlib. Students will learn how to load, filter, and transform data using Pandas DataFrames, as well as perform basic statistical analysis. We will then explore data visualization techniques, such as bar charts, scatter plots, and line graphs, by leveraging the capabilities of the Matplotlib library. By the end of Day 2, participants will have gained valuable skills in Python programming, enabling them to analyze and visualize real-world data sets with confidence and ease.</p>\n\n\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 1 (Python Advanced).<br></b>",
+        "level": "h2",
+        "body": "<p></p><h2><b><i></i></b></h2><h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Introduction to Text Content Analysis and Preprocessing</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Valdis Saulespurēns</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>On the first day, participants will be introduced to the fundamentals of text content analysis, focusing on techniques to preprocess and analyze textual data. The session will cover text cleaning, tokenization, stemming, and lemmatization using libraries such as Gensim and Pandas. Attendees will learn how to convert raw text into structured data, suitable for further analysis. The day will conclude with an introduction to text feature extraction methods, including Bag-of-Words (BoW) and Term Frequency-Inverse Document Frequency (TF-IDF), to prepare participants for Day 2's machine learning applications.<br>\n</p><p>Participants of the workshop should have basic knowledge of Python: strings, lists, dictionaries, and and control structures. Experience with Jupyter Notebooks through Google Colab, Visual Studio Code or PyCharm would be helpful but not required.</p><p></p><p><b>Valdis Saulespurēns</b> works as a researcher and developer at the National Library of Latvia. Additionally, he is a lecturer at Riga Technical University, where he teaches Python, JavaScript, and other computer science subjects. Valdis has a specialization in Machine Learning and Data Analysis, and he enjoys transforming disordered data into structured knowledge. With more than 30 years of programming experience, Valdis began his professional career by writing programs for quantum scientists at the University of California, Santa Barbara. Before moving into teaching, he developed software for a radio broadcast equipment manufacturer. Valdis holds a Master's degree in Computer Science from the University of Latvia. When not working or spending time with his family, Valdis enjoys biking and playing chess, sometimes even at the same time.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 2 (Python Advanced).<br></b>",
+        "level": "h2",
+        "body": "<p></p><h2><b><i></i></b></h2><h2><b><i></i></b></h2><h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i> Advanced Discourse Analysis, Machine Learning, and Visualization</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Valdis Saulespurēns</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>Building on Day 1's foundation, the second day will delve into advanced discourse analysis techniques and machine learning applications, utilizing Scikit-learn and Gensim. Participants will explore various algorithms for topic modeling, such as Latent Dirichlet Allocation (LDA), and sentiment analysis, including Naïve Bayes and Support Vector Machines (SVM). Attendees will learn how to evaluate and fine-tune their models for optimal performance. The workshop will culminate in the creation of interactive visualizations using the Plotly library, empowering participants to effectively communicate their findings and insights to a broader audience.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 3&nbsp;</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i><p><b><i>Collecting Web Data for Humanities Research</i></b></p>\n\n</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Marija Isupova</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>In order to analyse large amounts of data, we need to collect and store it first. This workshop will focus on collecting data from the Web using several methods: Web Scraping with Python, API to get access to the data directly, and different tools that help automate this process. During the workshop, we will extract data from web sites, and news articles.</p><p><b><i>Marija Isupova</i></b> is a software engineer at NATO StratCom COE, where she is researching methods of understanding the information environment landscape in online and social media. She has a statistics and data analytics background using Python and R. She holds a Master's degree in Computer Science from the University of Latvia.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 4</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i><p><b><i>Students’ Poster Session</i></b></p>\n\n</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><p><b>Haralds Matulis</b></p></b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>Students’ Poster Session will give an opportunity for BSSDH 2023 students to present their work, projects, and research ideas to get feedback from BSSDH organisers. Students are encouraged to present ideas and work in progress where there is most urgency to get feedback, although it is possible to present completed projects as well. The poster presentation should be contained in one slide and take up to 5 minutes of presentation, which will be followed by 10 minutes of feedback from organizers and questions from the audience.</p><p><b> </b></p><p><b>Haralds Matulis</b> is a Digital Humanities (DH) projects coordinator at Institute of Literature, Folklore and Art of the University of Latvia (ILFA). Having background in philosophy, social anthropology and literature, he is now working with computational methods and their application to humanities and culture domain data, as well as advancing and developing DH Tools and Resources infrastructure in Latvia. Currently he is studying digital humanities at Helsinki university master program and researching diaries with computational methods.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 5&nbsp;<br></b>",
+        "level": "h2",
+        "body": "<p></p><h2><b><i></i></b></h2><h2><b><i></i></b></h2><h2><b><i></i></b></h2><h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Visualizing data with Tableau and building network visualizations with Gephi</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>\n<p><b>Nika Aleksejeva</b></p>\n\n</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>The session aims to showcase basic functionality of two free tools: Tableau Public for tabular data visualization and Gephi for network visualization. First, the session will guide participants step-by-step through each tool based on particular data sets. Then participants will independently work on similar data sets aiming to replicate the demonstrated approaches and perfecting the visualizations. The session is suitable for participants who have not worked with the tools before. More advanced participants will benefit from feedback about their individual work. Both softwares should be pre-installed on participant's laptops. Tablet computers and netbooks are not suitable devices for the session. Install<a href=\"https://public-pantheon.tableau.com/\" target=\"_blank\" rel=\"noopener\"> Tableau Public</a>. Install<a href=\"https://gephi.org/\" target=\"_blank\" rel=\"noopener\"> Gephi</a>.</p><p></p><b><i>Nika Aleksejeva </i></b>is <b>data visualisation, data storytelling and data journalism trainer</b>. She has worked at Infogram, a popular data visualization service doing workshops, webinars, and building global Infogram Ambassador network. In 2016 Nika became a School of Data fellow with a mission to introduce data journalism in the Baltic states. She used her fellowship to establish the School of Data local chapter. Its mission is to help society make more data-driven decisions by enhancing overall data literacy. Nika is also a data journalism trainer with the Baltic Centre of Media excellence. Her full time job is disinformation research at the Atlantic Council's DFRLab, a US-based international think-tank.School of Data Latvia or “Datu skola” is a regional chapter of the global School of Data network whose mission is to enhance data literacy in civil societies worldwide. In Latvia, “Datu skola” works as a community building platform that unites data providers with programmers, data analysts, journalists and civil society activists and ensures skill and knowledge sharing through annual hackathons, monthly meetups and occasional cross-organization initiatives. Practical data literacy trainings is the core product that “Datu skola” offers to its partners. As of today, “Datu skola” has a reach to over two thousand qualified professionals in data analysis, programming, journalism and data-driven activism in Latvia and beyond.<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><i>The language of food: insights into the future of food computing</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Maija Kāle</b>",
+        "level": "h2",
+        "body": "<p><br></p>\n            \n\n                    <p>In her upcoming talk, Maija Kāle will explore how the language we use to talk about food influences our perceptions of it through the lens of food computing, which uses computational methods to analyse food-related data. Maija will discuss the obstacles that the global community and the environment face in establishing sustainable food systems, and how food computing can provide a comprehensive infrastructure for food that benefits all stakeholders. Maija's talk will focus on the future of food computing and the challenges of creating tailored solutions for complex food systems. With high levels of misinformation and disinformation around food and nutrition, trust is a crucial element in finding solutions to health problems. Food computing can provide personalised solutions that can dispel myths and falsehoods or detect inaccuracies and fraud in food systems. Maija will outline her vision for the future of food computing to address these challenges and build more trustworthy food systems.</p><p><b><i>Maija Kāle </i></b>is a Latvian researcher, recently received her PhD from the Faculty of Computer Science at the University of Latvia. Her main research interests are in the area of food computing, which includes the analysis of food systems, big data related to food, and the language used to describe food. Maija's work aims to improve the understanding of food-related data and its impact on society, both from an environmental and personal health perspective. In her day-to-day work, Maija works at the Nordic Council of Ministers office in Latvia as a sustainability and digitalisation advisor, working on topics such as the future of urban agriculture, the bio-economy and digital inclusion.</p>\n            \n\n                    <h2></h2>\n<h2></h2>"
+      },
+      {
+        "heading": "<b><i>“The most difficult stage to study”? Expanding reading studies through streaming data</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Karl Berglund</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n\n<p></p>\n<p>Up until recently, reading practices have been hard to map, especially if one is interested in investigating larger patterns. Robert Darnton once famously claimed: “Reading remains the most difficult stage to study in the circuit followed by books.” With the emergence of digital reading data, however, this is about to change. In this talk, I will show how data from the commercial book streaming platform Storytel can be used to track audiobook reading practices simultaneously at scale (~430,000 readers) and in detail (per hour). By investigating nearly 75 million logged sessions of book streaming during one year, I analyse how the current boom in streamed audiobooks are affecting our contemporary book and reading culture.</p>\n\n<p><b><i></i></b>\n</p><p><b><i>Karl Berglund</i></b> is an assistant professor in literature at Uppsala University, Sweden. He has engaged mainly in computational methods for large-scale research on book and reading culture, and in merging such methods with perspectives derived from the longer traditions of sociology of literature and book history. Berglund has published three books in Swedish, and articles in e.g. PMLA (forthcoming) LOGOS, Cultural Analytics, and European Journal of Cultural Studies. His forthcoming book Reading Audio Readers: Book Consumption in the Streaming Age will be published by Bloomsbury in late 2023/early 2024.</p>\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><i>\n<p><b><i>More meaning or less? Fitting computational methods in humanities research goals</i></b></p></i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>\n<p><b>Antti Kanner</b></p>\n\n</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>Many Digital Humanities studies rely on a limited number of established, widely used computational tools, such as Word Embeddings, Topic Modelling or Sentiment Analysis. While the statistical performance of these methods is reliably evaluated from computational perspective, it is often overlooked how the methods fit with the research goals in humanities or social sciences. This can lead to a difficulty in interpreting and evaluating the results. The keynote discusses and shows examples of finding a use for novel computational methods within a research workflow to overcome the limitations of generic computational tools.</p><p><b><i>Antti Kanner</i></b> is a long-standing member of the team behind the Digital Humanities Hackathon in Helsinki and gives courses in digital methods in the University of Helsinki. His dissertation “Meaning in Distributions – A study on computational methods in lexical semantics” (2022) builds on experience from collaboration with computer scientists, historians, political scientists, and media scholars and examines what is the locus of linguistic semantic theories in common Digital Humanities workflows. He is currently involved in the projects FILTER which studies Finnic oral poetry with digital methods and RETOSTRA which studies rhetorical strategies in social media platforms.</p><br>\n            \n\n                    <h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Studying cultural transformation on the basis of bibliographical data</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b><b>Maciej Maryl</b>\n\n</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>This presentation will discuss using metadata of documents, such as title, genre, author, and publication date, to visualise and interpret literary transformation on the example of Polish Literary Bibliography. One of the major claims concerning Polish literary life is that after 1989 we witnessed its sudden de-centralisation and dispersion, followed, in the mid-1990s, by a subsequent re-centralisation of the capitalist book market. We may capture this evolution through basic statistics, i.e. the number of book publishers and the books they publish per year, or the number of literary journals. I will discuss different ways of mapping this process through basic statistics and network analysis of literary worlds, based on bibliographical relationships. </p><p><b><i>Dr Maciej Maryl</i></b> is an assistant professor and founding Director of the Digital Humanities Centre at the Institute of Literary Research of the Polish Academy of Sciences. He is involved in European research infrastructures for digital humanities as a member of OPERAS Executive Assembly, SSH Open Cluster Governing Board,&nbsp; and co-chair of DARIAH Digital Methods and Practices Observatory WG. His interests include data science applied to cultural data, innovation in scholarly communication and meta-research on digital practices in the humanities.</p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1>THE VENUE</h1><p>The Summer School will take place in the building of the&nbsp;<a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>&nbsp;(Mūkusalas street 3, Riga) where the&nbsp;<a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia) is also located.<br></p><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as congresses, conferences, workshops, concerts, presentations, receptions, and exhibitions. All reading rooms and event spaces are accessible to people with reduced mobility. Visually impaired visitors may be accompanied by guide dogs.<br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.50 EUR (one 90-minute ticket)<br>\n\n</p>\n            ",
+    "registration": "\n                    <p></p>\n\n\n\n\n\n<p><b>REGISTRATION IS CLOSED</b></p><p>The registration is now closed. If you would like to be added to the waiting list, please contact us at&nbsp;<a>[email&nbsp;protected]</a></p><p></p><p>Open lectures are available free of charge without registration.</p><p></p>\n            ",
+    "gallery": [],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  },
+  "en": {
+    "year": "2023",
+    "edition": "5th",
+    "dates": "25–28 July 2023",
+    "place": "National Library of Latvia and online",
+    "theme": "Discourse Analysis and Digital Literary Studies",
+    "image": "/assets/bssdh/2023.jpeg",
+    "topics": [
+      "Python",
+      "Web scraping",
+      "Tableau",
+      "Gephi",
+      "Digital literary studies"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b>Baltic Summer School of Digital Humanities\n</b><i>Discourse Analysis and Digital Literary Studies</i></p><i><b></b></i><p></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <b></b>\n<p>\n</p><b></b>\n<b>When</b>: 25 July - 28 July 2023<b>Where</b>: Riga, National Library of Latvia and Online<b>Language</b>: English<b>Duration</b>: 4 days<b>Credits</b>: 3 ECTS<b>Fee</b>: 30 EUR*<p></p><hr><p></p><p></p><p>Welcome to the annual Baltic Summer School of Digital Humanities (BSSDH 2023)!</p><p>This year’s programme offers must-have introductory courses for digital humanists and digital social scientists who wish to come to grips with programming with Python, collecting web data, and network visualization. For the first time, an advanced Python class is also available. The course is co-taught by an international team of researchers and practitioners of digital humanities and digital social sciences coming from Latvia, Finland, Sweden, and Poland. As always, this will be a great opportunity to meet colleagues and mentors from other countries and explore different perspectives!</p><p>The programme includes workshops and lectures in:</p><ul><li><p>programming with Python (basic and advanced tracks)</p></li><li><p>discourse analysis</p></li><li><p>digital literary studies</p></li><li><p>collecting web data</p></li><li><p>network visualisation</p></li><li><p>food computing</p></li><li><p>reading studies</p></li><li><p>DH infrastructures</p><p></p></li></ul><p></p><p></p><p></p><b><b>PARTICIPANTS </b></b><p>The Baltic Summer School of Digital Humanities is aimed at students and researchers of humanities and social sciences, library, and archives professionals. There are no prerequisites for participation, as the course does not require any background in DH computing. The working language of the summer school is English. After successful completion of the summer course, students will be awarded 3 ECTS by the University of Latvia. </p><p><b>REGISTRATION FEE* <br></b>30 EUR includes: Full access to all lectures and workshops, onsite or online. Food and drinks during lunch and coffee breaks for onsite students.&nbsp;<b>Access is free of charge for assistants of workshops and other volunteers</b>. Contact <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a> to apply! </p><p><b>REGISTRATION FORM <br></b><a href=\"https://reg.lnb.lv\" target=\"_blank\" rel=\"noopener\">https://reg.lnb.lv </a></p><p></p><p><b></b><b>SUPPORTERS</b><b><br></b>State Research programme<br><a href=\"https://dhlv.mozello.com/projects/DHELI-en/\" target=\"_blank\" rel=\"noopener\">Nr. VPP-IZM-DH-2020/1-0002 </a></p><p>\n</p>State Cultural Capital Foundation<p>Nr. 2023-2-STP080</p><p></p><p><b>ORGANIZERS <br></b>BSSDH 2023 is organized by a joint effort of the <a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>, <a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art (University of Latvia)</a>, <a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Social Sciences</a>&nbsp;of the University of Latvia. </p><p></p><b>CONTACT US</b>Coordinator Anda Baklāne<a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>+371 29 143 299 \n\n<p></p><p></p><p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p><b>PROGRAMME </b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>25–28 JULY, 2023</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location</b>: National Library of Latvia, Conference centre (level -1)</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b><br>25 JULY</b>&nbsp;<br><br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 09.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b> Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.10 – 09.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p></p><i>Anda Baklāne</i><b><b>Opening</b></b><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20 – 10.50&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i><p></p><p><b>Open lecture 1<br></b><i>Maija Kāle<br></i><b>The language of food: insights into the future of food computing</b></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;10.50&nbsp;– 11.00 \n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p></p><p><i>Uldis Bojārs<br></i><b>Python Beginners. Python Essentials and Text Analysis with NLTK (A)</b></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p></p><p><i>Valdis Saulespurēns<br></i><b>Python Advanced. Introduction to Text Content Analysis and Preprocessing (B)</b></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 1 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 1 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.20 – 16.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 1 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "17.00&nbsp;\n– 18.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Reception (level 11)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b> 26 JULY</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 09.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20&nbsp;&nbsp;– 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 2</b><i>Karl Berglund</i><b>“The most difficult stage to study”? Expanding reading studies through streaming data</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i><p></p><p><i>Uldis Bojārs<br></i><b>Python Beginners. Data Manipulation and Visualization with Pandas and Matplotlib (A)</b></p><p></p><b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p><i><br>Valdis Saulespurēns<br></i><b>Python Advanced. Advanced Discourse Analysis, Machine Learning, and Visualization (B)</b></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 2 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 2 A<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.20 – 16.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " Workshop 2 A",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 B",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b> 27 JULY</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 9.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;9.20&nbsp;\n– 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 3</b><p><i>Maciej Maryl<br></i><b>Studying cultural transformation on the basis of bibliographical data</b></p>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " <b>Workshop 3</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i><p></p><i>Marija Isupova</i><b>Collecting Web Data for Humanities Research</b><p></p><b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b><br>Workshop 4<br></b><table><tbody></tbody></table><br>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>Haralds Matulis</i><br>\n<b>Students' Poster Session\n\n<br></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.20 – 16.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b> 28&nbsp; JULY <br></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "9.00 – 9.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "9.20&nbsp;\n– 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture 4</b><p><i>Antti Kanner<br></i><b>More meaning or less? Fitting computational methods in humanities research goals</b></p>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 5</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p><i>Nika Aleksejeva<br></i><b>Visualizing data with Tableau and building network visualizations with Gephi</b><br></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 5",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "12.30 – 14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 5<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "14.00 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee and Summer school closing<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": " ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "\n\n\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "",
+        "level": "h2",
+        "body": "\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 1 (Python Beginners).</b>",
+        "level": "h2",
+        "body": "<h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Python Essentials and Text Analysis with NLTK</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Uldis Bojārs&nbsp;</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n<p></p>\n<p>In this introductory session, students will become acquainted with the versatile Jupyter Notebooks platform for Python programming. We will begin by exploring Python's fundamental data structures, including lists, dictionaries, and tuples. Next, we will delve into text analysis by learning how to read, filter, and convert text files, as well as work with folders. By introducing the Natural Language Toolkit (NLTK) library, students will gain hands-on experience in processing and analyzing textual data. This comprehensive first day will provide a strong foundation in Python and set the stage for more advanced topics on Day 2.</p><p><b><i>Uldis Bojārs</i></b> is a computer scientist interested in the fields of Semantic Web, Open Data and Digital Libraries. He has a Ph.D. in Computer Science from the National University of Ireland, Galway, focusing on the Semantic Web and its applications. Uldis is an Associate Professor at the Faculty of Computing, University of Latvia, where he shares his knowledge and expertise with students, and a Data Semantics Development Manager at the National Library of Latvia, where he works on library linked data projects, enhancing information accessibility and resource sharing. At the University of Latvia, Uldis' teaching activities include the Python programming language, emphasizing its practical applications in diverse areas, including natural language processing.</p><p></p>\n\n<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 2 (Python Beginners).<br></b>",
+        "level": "h2",
+        "body": "<p>\n</p><h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Data Manipulation and Visualization with Pandas and Matplotlib</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Uldis Bojārs&nbsp;</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n<p></p>\n<p>Building upon the foundation established on Day 1, this session will focus on data manipulation and visualization using the powerful libraries Pandas and Matplotlib. Students will learn how to load, filter, and transform data using Pandas DataFrames, as well as perform basic statistical analysis. We will then explore data visualization techniques, such as bar charts, scatter plots, and line graphs, by leveraging the capabilities of the Matplotlib library. By the end of Day 2, participants will have gained valuable skills in Python programming, enabling them to analyze and visualize real-world data sets with confidence and ease.</p>\n\n\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 1 (Python Advanced).<br></b>",
+        "level": "h2",
+        "body": "<p></p><h2><b><i></i></b></h2><h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Introduction to Text Content Analysis and Preprocessing</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Valdis Saulespurēns</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>On the first day, participants will be introduced to the fundamentals of text content analysis, focusing on techniques to preprocess and analyze textual data. The session will cover text cleaning, tokenization, stemming, and lemmatization using libraries such as Gensim and Pandas. Attendees will learn how to convert raw text into structured data, suitable for further analysis. The day will conclude with an introduction to text feature extraction methods, including Bag-of-Words (BoW) and Term Frequency-Inverse Document Frequency (TF-IDF), to prepare participants for Day 2's machine learning applications.<br>\n</p><p>Participants of the workshop should have basic knowledge of Python: strings, lists, dictionaries, and and control structures. Experience with Jupyter Notebooks through Google Colab, Visual Studio Code or PyCharm would be helpful but not required.</p><p></p><p><b>Valdis Saulespurēns</b> works as a researcher and developer at the National Library of Latvia. Additionally, he is a lecturer at Riga Technical University, where he teaches Python, JavaScript, and other computer science subjects. Valdis has a specialization in Machine Learning and Data Analysis, and he enjoys transforming disordered data into structured knowledge. With more than 30 years of programming experience, Valdis began his professional career by writing programs for quantum scientists at the University of California, Santa Barbara. Before moving into teaching, he developed software for a radio broadcast equipment manufacturer. Valdis holds a Master's degree in Computer Science from the University of Latvia. When not working or spending time with his family, Valdis enjoys biking and playing chess, sometimes even at the same time.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 2 (Python Advanced).<br></b>",
+        "level": "h2",
+        "body": "<p></p><h2><b><i></i></b></h2><h2><b><i></i></b></h2><h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i> Advanced Discourse Analysis, Machine Learning, and Visualization</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Valdis Saulespurēns</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>Building on Day 1's foundation, the second day will delve into advanced discourse analysis techniques and machine learning applications, utilizing Scikit-learn and Gensim. Participants will explore various algorithms for topic modeling, such as Latent Dirichlet Allocation (LDA), and sentiment analysis, including Naïve Bayes and Support Vector Machines (SVM). Attendees will learn how to evaluate and fine-tune their models for optimal performance. The workshop will culminate in the creation of interactive visualizations using the Plotly library, empowering participants to effectively communicate their findings and insights to a broader audience.</p><br>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 3&nbsp;</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i><p><b><i>Collecting Web Data for Humanities Research</i></b></p>\n\n</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Marija Isupova</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>In order to analyse large amounts of data, we need to collect and store it first. This workshop will focus on collecting data from the Web using several methods: Web Scraping with Python, API to get access to the data directly, and different tools that help automate this process. During the workshop, we will extract data from web sites, and news articles.</p><p><b><i>Marija Isupova</i></b> is a software engineer at NATO StratCom COE, where she is researching methods of understanding the information environment landscape in online and social media. She has a statistics and data analytics background using Python and R. She holds a Master's degree in Computer Science from the University of Latvia.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 4</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><i><p><b><i>Students’ Poster Session</i></b></p>\n\n</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b><p><b>Haralds Matulis</b></p></b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>Students’ Poster Session will give an opportunity for BSSDH 2023 students to present their work, projects, and research ideas to get feedback from BSSDH organisers. Students are encouraged to present ideas and work in progress where there is most urgency to get feedback, although it is possible to present completed projects as well. The poster presentation should be contained in one slide and take up to 5 minutes of presentation, which will be followed by 10 minutes of feedback from organizers and questions from the audience.</p><p><b> </b></p><p><b>Haralds Matulis</b> is a Digital Humanities (DH) projects coordinator at Institute of Literature, Folklore and Art of the University of Latvia (ILFA). Having background in philosophy, social anthropology and literature, he is now working with computational methods and their application to humanities and culture domain data, as well as advancing and developing DH Tools and Resources infrastructure in Latvia. Currently he is studying digital humanities at Helsinki university master program and researching diaries with computational methods.</p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b>Workshop 5&nbsp;<br></b>",
+        "level": "h2",
+        "body": "<p></p><h2><b><i></i></b></h2><h2><b><i></i></b></h2><h2><b><i></i></b></h2><h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Visualizing data with Tableau and building network visualizations with Gephi</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>\n<p><b>Nika Aleksejeva</b></p>\n\n</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>The session aims to showcase basic functionality of two free tools: Tableau Public for tabular data visualization and Gephi for network visualization. First, the session will guide participants step-by-step through each tool based on particular data sets. Then participants will independently work on similar data sets aiming to replicate the demonstrated approaches and perfecting the visualizations. The session is suitable for participants who have not worked with the tools before. More advanced participants will benefit from feedback about their individual work. Both softwares should be pre-installed on participant's laptops. Tablet computers and netbooks are not suitable devices for the session. Install<a href=\"https://public-pantheon.tableau.com/\" target=\"_blank\" rel=\"noopener\"> Tableau Public</a>. Install<a href=\"https://gephi.org/\" target=\"_blank\" rel=\"noopener\"> Gephi</a>.</p><p></p><b><i>Nika Aleksejeva </i></b>is <b>data visualisation, data storytelling and data journalism trainer</b>. She has worked at Infogram, a popular data visualization service doing workshops, webinars, and building global Infogram Ambassador network. In 2016 Nika became a School of Data fellow with a mission to introduce data journalism in the Baltic states. She used her fellowship to establish the School of Data local chapter. Its mission is to help society make more data-driven decisions by enhancing overall data literacy. Nika is also a data journalism trainer with the Baltic Centre of Media excellence. Her full time job is disinformation research at the Atlantic Council's DFRLab, a US-based international think-tank.School of Data Latvia or “Datu skola” is a regional chapter of the global School of Data network whose mission is to enhance data literacy in civil societies worldwide. In Latvia, “Datu skola” works as a community building platform that unites data providers with programmers, data analysts, journalists and civil society activists and ensures skill and knowledge sharing through annual hackathons, monthly meetups and occasional cross-organization initiatives. Practical data literacy trainings is the core product that “Datu skola” offers to its partners. As of today, “Datu skola” has a reach to over two thousand qualified professionals in data analysis, programming, journalism and data-driven activism in Latvia and beyond.<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><i>The language of food: insights into the future of food computing</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b>Maija Kāle</b>",
+        "level": "h2",
+        "body": "<p><br></p>\n            \n\n                    <p>In her upcoming talk, Maija Kāle will explore how the language we use to talk about food influences our perceptions of it through the lens of food computing, which uses computational methods to analyse food-related data. Maija will discuss the obstacles that the global community and the environment face in establishing sustainable food systems, and how food computing can provide a comprehensive infrastructure for food that benefits all stakeholders. Maija's talk will focus on the future of food computing and the challenges of creating tailored solutions for complex food systems. With high levels of misinformation and disinformation around food and nutrition, trust is a crucial element in finding solutions to health problems. Food computing can provide personalised solutions that can dispel myths and falsehoods or detect inaccuracies and fraud in food systems. Maija will outline her vision for the future of food computing to address these challenges and build more trustworthy food systems.</p><p><b><i>Maija Kāle </i></b>is a Latvian researcher, recently received her PhD from the Faculty of Computer Science at the University of Latvia. Her main research interests are in the area of food computing, which includes the analysis of food systems, big data related to food, and the language used to describe food. Maija's work aims to improve the understanding of food-related data and its impact on society, both from an environmental and personal health perspective. In her day-to-day work, Maija works at the Nordic Council of Ministers office in Latvia as a sustainability and digitalisation advisor, working on topics such as the future of urban agriculture, the bio-economy and digital inclusion.</p>\n            \n\n                    <h2></h2>\n<h2></h2>"
+      },
+      {
+        "heading": "<b><i>“The most difficult stage to study”? Expanding reading studies through streaming data</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Karl Berglund</b>",
+        "level": "h2",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n\n<p></p>\n<p>Up until recently, reading practices have been hard to map, especially if one is interested in investigating larger patterns. Robert Darnton once famously claimed: “Reading remains the most difficult stage to study in the circuit followed by books.” With the emergence of digital reading data, however, this is about to change. In this talk, I will show how data from the commercial book streaming platform Storytel can be used to track audiobook reading practices simultaneously at scale (~430,000 readers) and in detail (per hour). By investigating nearly 75 million logged sessions of book streaming during one year, I analyse how the current boom in streamed audiobooks are affecting our contemporary book and reading culture.</p>\n\n<p><b><i></i></b>\n</p><p><b><i>Karl Berglund</i></b> is an assistant professor in literature at Uppsala University, Sweden. He has engaged mainly in computational methods for large-scale research on book and reading culture, and in merging such methods with perspectives derived from the longer traditions of sociology of literature and book history. Berglund has published three books in Swedish, and articles in e.g. PMLA (forthcoming) LOGOS, Cultural Analytics, and European Journal of Cultural Studies. His forthcoming book Reading Audio Readers: Book Consumption in the Streaming Age will be published by Bloomsbury in late 2023/early 2024.</p>\n\n<p></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<b><i>\n<p><b><i>More meaning or less? Fitting computational methods in humanities research goals</i></b></p></i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>\n<p><b>Antti Kanner</b></p>\n\n</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>Many Digital Humanities studies rely on a limited number of established, widely used computational tools, such as Word Embeddings, Topic Modelling or Sentiment Analysis. While the statistical performance of these methods is reliably evaluated from computational perspective, it is often overlooked how the methods fit with the research goals in humanities or social sciences. This can lead to a difficulty in interpreting and evaluating the results. The keynote discusses and shows examples of finding a use for novel computational methods within a research workflow to overcome the limitations of generic computational tools.</p><p><b><i>Antti Kanner</i></b> is a long-standing member of the team behind the Digital Humanities Hackathon in Helsinki and gives courses in digital methods in the University of Helsinki. His dissertation “Meaning in Distributions – A study on computational methods in lexical semantics” (2022) builds on experience from collaboration with computer scientists, historians, political scientists, and media scholars and examines what is the locus of linguistic semantic theories in common Digital Humanities workflows. He is currently involved in the projects FILTER which studies Finnic oral poetry with digital methods and RETOSTRA which studies rhetorical strategies in social media platforms.</p><br>\n            \n\n                    <h2><b><i></i></b></h2>\n"
+      },
+      {
+        "heading": "<b><i>Studying cultural transformation on the basis of bibliographical data</i></b>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "<b><b>Maciej Maryl</b>\n\n</b>",
+        "level": "h2",
+        "body": "\n            \n\n                    <p>This presentation will discuss using metadata of documents, such as title, genre, author, and publication date, to visualise and interpret literary transformation on the example of Polish Literary Bibliography. One of the major claims concerning Polish literary life is that after 1989 we witnessed its sudden de-centralisation and dispersion, followed, in the mid-1990s, by a subsequent re-centralisation of the capitalist book market. We may capture this evolution through basic statistics, i.e. the number of book publishers and the books they publish per year, or the number of literary journals. I will discuss different ways of mapping this process through basic statistics and network analysis of literary worlds, based on bibliographical relationships. </p><p><b><i>Dr Maciej Maryl</i></b> is an assistant professor and founding Director of the Digital Humanities Centre at the Institute of Literary Research of the Polish Academy of Sciences. He is involved in European research infrastructures for digital humanities as a member of OPERAS Executive Assembly, SSH Open Cluster Governing Board,&nbsp; and co-chair of DARIAH Digital Methods and Practices Observatory WG. His interests include data science applied to cultural data, innovation in scholarly communication and meta-research on digital practices in the humanities.</p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1>THE VENUE</h1><p>The Summer School will take place in the building of the&nbsp;<a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>&nbsp;(Mūkusalas street 3, Riga) where the&nbsp;<a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia) is also located.<br></p><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as congresses, conferences, workshops, concerts, presentations, receptions, and exhibitions. All reading rooms and event spaces are accessible to people with reduced mobility. Visually impaired visitors may be accompanied by guide dogs.<br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.50 EUR (one 90-minute ticket)<br>\n\n</p>\n            ",
+    "registration": "\n                    <p></p>\n\n\n\n\n\n<p><b>REGISTRATION IS CLOSED</b></p><p>The registration is now closed. If you would like to be added to the waiting list, please contact us at&nbsp;<a>[email&nbsp;protected]</a></p><p></p><p>Open lectures are available free of charge without registration.</p><p></p>\n            ",
+    "gallery": [],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  }
+}

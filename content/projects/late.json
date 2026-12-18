@@ -1,0 +1,1506 @@
+{
+  "lv": {
+    "id": "late",
+    "acronym": "LATE",
+    "years": "2022–2024",
+    "status": "completed",
+    "title": "Mūsdienu latviešu valodas izpēte un valodas tehnoloģiju attīstība",
+    "description": "Mūsdienu latviešu valodas izpēte un digitālu valodas resursu un tehnoloģiju attīstība.",
+    "tags": [
+      "Valodniecība",
+      "Valodu tehnoloģijas"
+    ],
+    "image": "/assets/projects/late.jpg",
+    "imageStyle": "cover",
+    "order": 5,
+    "detail_enabled": true,
+    "detail_title": "Mūsdienu latviešu valodas izpēte un valodas tehnoloģiju attīstība",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "LATE"
+      },
+      {
+        "type": "section",
+        "text": "Notikumi"
+      },
+      {
+        "type": "paragraph",
+        "text": "VPP “Letonika latviskas un eiropeiskas sabiedrības attīstībai” projekts “Mūsdienu latviešu valodas izpēte un valodas tehnoloģiju attīstība” (LATE; VPP-LETONIKA-2021/1-0006) noslēdzies ar labi padarīta darba sajūtu, kā arī vairākām iestrādnēm un neskaitāmām jaunām idejām."
+      },
+      {
+        "type": "image",
+        "alt": "IMG_2096.JPG",
+        "src": "/assets/project-details/lv/late/01.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "projekta komandu, pētījumu virzieniem un galvenajiem sasniegumiem",
+            "url": "https://drive.google.com/file/d/1DSKc9I0WqqjwVY5SvfrkoJjstKsnnrsL/view?usp=sharing"
+          },
+          {
+            "text": "Gramatika un tās saskarjomas – korpusos balstīti pētījumi",
+            "url": "https://drive.google.com/file/d/1JZQJD8JHy3LK8ot_vOJCwBP2rembJSMW/view?usp=sharing"
+          },
+          {
+            "text": "Eksperimentāli mūsdienu latviešu valodas pētījumi",
+            "url": "https://drive.google.com/file/d/1V8he4Cbnr7gsZf4NFUn8tEOStTTnYWSW/view?usp=sharing"
+          },
+          {
+            "text": "Latviešu zīmju valodas digitalizācija: izaicinājumi un risinājumi",
+            "url": "https://drive.google.com/file/d/1qgsDYEbvvWplin5Ojuqh21lU59cFPWjR/view?usp=sharing"
+          },
+          {
+            "text": "zināmām funkcijām platformā Tēzaurs.lv",
+            "url": "https://drive.google.com/file/d/17wttZSPui8e2ej5ZpymzqIdK306d_z0P/view?usp=sharing"
+          },
+          {
+            "text": "“Mūsdienu latviešu valodas vārdnīcas” izveides procesu",
+            "url": "https://drive.google.com/file/d/1XYRouApNyA0ZSpvkmQ_dgwl7O-OHmOTq/view?usp=sharing"
+          }
+        ],
+        "text": "2024. gada 19. decembrī notika projekta noslēguma seminārs “Pēcpusdienas LATE: sarunas par latviešu valodu un tehnoloģijām”, kur pulcējās projekta partneri no Latvijas Universitātes (LU) Matemātikas un informātikas institūta (LU MII), LU Latviešu valodas institūta (LU LaVI), LU Humanitāro zinātņu fakultātes (LU HZF), LU Literatūras, folkloras un mākslas institūta (LU HZF) un RTU Liepājas akadēmijas (RTU Liepāja). Semināru apmeklēja interesenti no Izglītības un zinātnes ministrijas, Latviešu valodas aģentūras, Latvijas Okupācijas muzeja, Latvijas Nedzirdīgo savienības, Latvijas Zinātnes padomes, Latvijas Atvērto tehnoloģiju asociācijas un citām institūcijām.\nAtklājot semināru, projekta vadītāja Ilze Auziņa (LU MII) pastāstīja par projekta komandu, pētījumu virzieniem un galvenajiem sasniegumiem, kā arī uzsvēra, ka šo trīs gadu laikā ir tapuši plaši un kvalitatīvi digitālie latviešu valodas resursi, valodas pētniecības infrastruktūra, kas ir pieejama dažādu nozaru pārstāvjiem un izmantojama padziļinātai mūsdienu runātas un rakstītas latviešu valodas izpētei. Ir aizsākti nozīmīgi fonētiskās, leksiskās un gramatiskās sistēmas pētījumi, kas būtu jāturpina.\nAndra Kalnača (LU HZF) savā ziņojumā “Gramatika un tās saskarjomas – korpusos balstīti pētījumi” iepazīstināja ar valodas datos balstītiem vārddarināšanas, semantikas, pragmatikas u. c. pētījumiem. Dažādi korpusi ir vitāli svarīgi mūsdienīgā pētniecībā visdažādākajās valodniecības jomās, turklāt šādi ērti pieejami un izmantojami valodas dati ļauj arī pētniecībā ieinteresēt un iesaistīt dažādu līmeņu studentus, tādējādi veicinot pētnieku ataudzi.\nLU LaVI pētnieki Edmunds Trumpa, Anete Ozola un Laura Paula Jansone referātā “Eksperimentāli mūsdienu latviešu valodas pētījumi” informēja par modernām runas analīzes metodēm latviešu literārās valodas līdzskaņu kvantitātes pētījumos.\nDina Bethere (RTU Liepāja) priekšlasījumā “Latviešu zīmju valodas digitalizācija: izaicinājumi un risinājumi” skaidroja, kas ir nedzirdīgo zīmju valoda, kāpēc tās digitalizācija ir aktuāla un kādi ir galvenie latviešu zīmju valodas digitalizācijas problēmjautājumi.\nLai semināra dalībniekus rosinātu izmantot valodas datus turpmākos pētījumos, tika demonstrēti arī projekta laikā papildinātie valodas resursi – vārdnīcas un korpusi – un izveidotie rīki.\nAgute Klints (LU MII) pievērsās, iespējams, mazāk zināmām funkcijām platformā Tēzaurs.lv un parādīja, cik daudz dažādas informācijas var iegūt atsevišķos “Tēzaura” šķirkļos, kas arvien tiek papildināti, veidojot latviešu valodas leksisko tīklu. Savukārt Ieva Auziņa (LU LaVI) iepazīstināja ar “Mūsdienu latviešu valodas vārdnīcas” izveides procesu."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "sintaktiski marķēti dati",
+            "url": "https://drive.google.com/file/d/1MAHctAtKemmBZT1ECymIR7qYw_aaYtSf/view?usp=sharing"
+          },
+          {
+            "text": "Korpuss.lv",
+            "url": "https://korpuss.lv/?tag=sintakse"
+          },
+          {
+            "text": "LATE jaunie korpusi: runas korpusi un zīmju valodas korpuss",
+            "url": "https://drive.google.com/file/d/1_1_D_SXSCEjxGs7U9zhQIcH9hDz7_JY5/view?usp=sharing"
+          },
+          {
+            "text": "LATE sarunu korpuss",
+            "url": "https://korpuss.lv/id/LATE-sarunas"
+          },
+          {
+            "text": "LATE plašsaziņas līdzekļu korpuss",
+            "url": "https://korpuss.lv/id/LATE-mediji"
+          },
+          {
+            "text": " LATE fonētiski marķēts runas korpuss",
+            "url": "https://korpuss.lv/id/fonLATE"
+          },
+          {
+            "text": "runas sintēzes sistēmu",
+            "url": "https://drive.google.com/file/d/1-ArZNfiuSASq26ftgq3sJkQjUSV5nqyF/view?usp=sharing"
+          },
+          {
+            "text": "runas atpazīšanas (transkribēšanas) rīks LATE",
+            "url": "https://late.ailab.lv/"
+          }
+        ],
+        "text": "Baiba Saulīte (LU MII) parādīja, kādi sintaktiski marķēti dati ir pieejami Korpuss.lv un kā tos izmantot, kā arī parādīja, kā un kādēļ sintaktiski tiek marķētas “Tēzaurā” iekļautās vairākvārdu leksēmas. Gunas Rābantes-Bušas (LU MII) prezentācija “LATE jaunie korpusi: runas korpusi un zīmju valodas korpuss” ļāva ieskatīties zīmju valodas korpusā un trīs jaunos, mūsdienīgos runas korpusos, kas izveidoti šajā projektā: LATE sarunu korpuss, LATE plašsaziņas līdzekļu korpuss un LATE fonētiski marķēts runas korpuss.\nSemināra nobeigumā Roberts Darģis (LU MII) demonstrēja projekta laikā izstrādāto runas sintēzes sistēmu un piedāvāja noklausīties, kā skan šīs sistēmas sintezētā balss, savukārt LU LFMI pētnieces Ilze Ļaksa-Timinska un Elīna Gailīte demonstrēja, kā LU MII radītais latviešu valodas runas atpazīšanas (transkribēšanas) rīks LATE tiek izmantots audio ierakstu atšifrēšanā un apstrādē – rīkā augšuplādēts audioieraksts tika diezgan precīzi atpazīts un jau pēc īsa brīža bija pieejams kā transkribēts teksts tālākai apstrādei – rediģēšanai un saglabāšanai."
+      },
+      {
+        "type": "image",
+        "alt": "tempImageR3LDKO.jpg",
+        "src": "/assets/project-details/lv/late/02.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "IMG_2093.JPG",
+        "src": "/assets/project-details/lv/late/03.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rezultāti un turpmākie pētījumu virzieni"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CLARIN-LV repozitorijā",
+            "url": "https://repository.clarin.lv/"
+          },
+          {
+            "text": "https://doi.org/10.22364/vnf.14",
+            "url": "https://doi.org/10.22364/vnf.14"
+          }
+        ],
+        "text": "Projektā tika attīstīta digitālā infrastruktūra valodas pētniecībai, izveidoti jauni un papildināti esošie valodas resursi (korpusi un vārdnīcas), kas iekļauti CLARIN-LV repozitorijā. Izstrādātas arī vairāk nekā 30 zinātniskās publikācijas (25 no tām indeksētas Web of Science un/vai Scopus datubāzē), daļa no tām iekļautas arī tematiskā rakstu krājumā – Valoda: nozīme un forma 14. Gramatika un korpusa pētījumi. Kalnača, Andra (sast. un red.). LU Akadēmiskais apgāds, 2023. https://doi.org/10.22364/vnf.14. Par pētījuma rezultātiem sagatavoti gandrīz 80 referāti un ziņots 32 starptautiskajās zinātniskajās konferencēs."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "WordNet2",
+            "url": "https://wordnet.ailab.lv/project2"
+          },
+          {
+            "text": "LVMVMD",
+            "url": "https://www.dlmdm.lu.lv/"
+          },
+          {
+            "text": "Norma",
+            "url": "https://norma.korpuss.lv/"
+          }
+        ],
+        "text": "Projekts īstenots sinerģijā ar VPP projektu “Atvērtas un FAIR principiem atbilstīgas digitālo humanitāro zinātņu ekosistēmas attīstība Latvijā (DHELI)” (VPP-IZM-DH-2022/1-0002) un “Valodu tehnoloģiju iniciatīva” (2.3.1.1.i.0/1/22/I/CFLA/002) (VTI), bet atsevišķi projekta virzieni turpinās Latvijas Zinātnes padomes FLPP projektos, piemēram, “Latviešu valodas skaitļojamo leksisko resursu attīstīšana dabiskās valodas sapratnei un tekstradei (WordNet2)” (lzp-2022/1-0443), “Latviešu valodas morfēmu un vārddarināšanas modeļu datubāze” (LVMVMD) (lzp-2022/1-0013), “Biežākās kļūdas latviešu valodā: korpusā balstīta kļūdu analīze un teksta labošana (Norma)” (lzp-2023/1-0481), “Mūsdienu latviešu valodas pareizrunas standartizācija” (lzp-2024/1-0613)."
+      },
+      {
+        "type": "paragraph",
+        "text": "2024. gada 19. decembrī plkst. 12.00–15.00 Rīgā, Kalpaka bulvārī 4, notiks seminārs “Pēcpusdienas LATE: sarunas par latviešu valodu un tehnoloģijām”, kurā tiks prezentēti VPP “Letonika latviskas un eiropeiskas sabiedrības attīstībai” projekta “Mūsdienu latviešu valodas izpēte un valodas tehnoloģiju attīstība” (VPP-LETONIKA-2021/1-0006) rezultāti, kā arī demonstrēti projekta laikā tapušie digitālie rīki un resursi."
+      },
+      {
+        "type": "image",
+        "alt": "LATE2024-1.jpg",
+        "src": "/assets/project-details/lv/late/04.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projektu īsteno zinātnieki ar kompetenci valodniecībā, datorlingvistikā un digitālajās humanitārajās zinātnēs no Latvijas Universitātes (LU) Matemātikas un informātikas institūta, LU Latviešu valodas institūta, LU Humanitāro zinātņu fakultātes, LU Literatūras, folkloras un mākslas institūta un RTU Liepājas akadēmijas (iepriekš – Liepājas Universitāte). Tā mērķis ir veikt dažādus datorlingvistikas un korpuslingvistikas pētījumus, kā arī nodrošināt, lai plaši un kvalitatīvi digitālie latviešu valodas resursi dažādu nozaru pārstāvjiem būtu pieejami jau tagad un lai sagatavotos datus varētu integrēt citu platformu un lietotņu tālākā izstrādē."
+      },
+      {
+        "type": "paragraph",
+        "text": "Semināru atklās projekta vadītāja Ilze Auziņa (LU MII), kura iepazīstinās ar projekta virzieniem un projektā sasniegto. Pirmajā daļā iekļauti priekšlasījumi par korpusos balstītiem pētījumiem un korpusu izveides metodiku. Andra Kalnača (LU HZF) analizēs jautājumus, kas saistīti ar gramatiku un tās saskarjomām, Anete Ozola (LU LVI) stāstīs par datos balstītiem fonētikas pētījumiem, bet Dina Bethere (RTU LA) iztirzās latviešu zīmju valodas digitalizācijas problēmjautājumus."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Tēzaurs.lv",
+            "url": "https://tezaurs.lv/"
+          },
+          {
+            "text": "Mūsdienu latviešu valodas vārdnīcas",
+            "url": "https://mlvv.tezaurs.lv/"
+          },
+          {
+            "text": "LATE sarunu korpuss",
+            "url": "https://korpuss.lv/id/LATE-sarunas"
+          },
+          {
+            "text": "LATE plašsaziņas līdzekļu korpuss",
+            "url": "https://korpuss.lv/id/LATE-mediji"
+          },
+          {
+            "text": "runas atpazīšanas (transkribēšanas) rīks LATE",
+            "url": "https://late.ailab.lv/"
+          }
+        ],
+        "text": "Pasākuma otrajā daļā iecerēts demonstrēt papildinātos un no jauna izveidotos rīkus un resursus. Būs iespēja izzināt vārdnīcu platformas Tēzaurs.lv funkcijas un “Mūsdienu latviešu valodas vārdnīcas” papildināšanas principus. Tiks parādīts latviešu zīmju valodas korpuss un divi mūsdienīgi runas korpusi – LATE sarunu korpuss un LATE plašsaziņas līdzekļu korpuss, kas no jauna tapuši projekta laikā. Semināra nobeigumā LU LFMI pētnieces demonstrēs, kā LU MII radītais latviešu valodas runas atpazīšanas (transkribēšanas) rīks LATE tiek izmantots audio ierakstu atšifrēšanā un apstrādē. Tiks demonstrēta arī projekta laikā izstrādātā runas sintēzes sistēma, ar kuras palīdzību sintezētā balss skan ļoti dabiski."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta rezultāti ir noderīgi pētniekiem, studentiem un ikvienam, kurš interesējas par latviešu valodas digitālajiem resursiem un rīkiem."
+      },
+      {
+        "type": "paragraph",
+        "text": "Reģistrācija semināram līdz 16.12.2024.:"
+      },
+      {
+        "type": "paragraph",
+        "text": "https://ej.uz/seminars_LATE"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Viegli par zinātni",
+            "url": "https://www.viegliparzinatni.lv/tava-valoda/"
+          }
+        ],
+        "text": "2024. gada oktobris\nAr Latvijas Zinātnes padomes atbalstu kampaņā “Viegli par zinātni” sagatavoti vairāki publicitātes materiāli, kas vēsta par projektā paveikto, t. sk. videomateriāls “Zinātnes misija: Tava valoda”:"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CLARIN konferencē",
+            "url": "https://www.clarin.eu/event/2024/clarin-annual-conference-2024"
+          }
+        ],
+        "text": "15.–17.10.2024.\nIlze Auziņa ar referātu \"Language Technology Initiative – Bridging the Gap between Research and Education\" (Barselona) piedalījās ikgadējā CLARIN konferencē."
+      },
+      {
+        "type": "paragraph",
+        "text": "4.–5.10.2024.\nMilans Hoplīčeks (Milan Hoplíček) ar referātu \"Correlation between the Latvian verb prefixe -ie and corresponding verb prefixes in Czech\" piedalījās 11. Starptautiskajā Baltijas studentu konferencē \"Bridges in the Baltics\" (Viļņas Universitātē)."
+      },
+      {
+        "type": "paragraph",
+        "text": "26.–27.09.2024."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Spoken and written language: Synchrony and diachrony",
+            "url": "http://www.jablonskio-konferencija.flf.vu.lt/en/"
+          }
+        ],
+        "text": "Viļņas Universitātē notika starptautiska zinātniska konference \"Spoken and written language: Synchrony and diachrony\", kur Daiga Deksne uzstājās ar referātu \"Adjective word-formation models in Latvian using neo-classical word-parts ULTRA-, MEGA-, HIPER- and SUPER-\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Societas Linguistica Europaea",
+            "url": "https://societaslinguistica.eu/sle2024/"
+          }
+        ],
+        "text": "21.–24.08.2024.\nIlze Lokmane un Andra Kalnača ar referātu \"Compound genitives, noun formation and metonymy in Latvian\" piedalījās “Societas Linguistica Europaea\" 57. konferencē (Helsinku Universitāte)."
+      },
+      {
+        "type": "paragraph",
+        "text": "06.2024.–07.2024.\nProjekta dalībnieki apmeklē vasaras skolas, kas veltītas dažādām tēmām."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Speech Technology Summer School: Charting New Futures",
+            "url": "https://www.rug.nl/education/summer-winter-schools/speech-technology/"
+          }
+        ],
+        "text": "3.–7. jūnijā Guna Rābante-Buša un Viesturs Jūlijs Lasmanis piedalījās Groningenas Universitātes (Rijksuniversiteit Groningen) rīkotajā vasaras skolā “Speech Technology Summer School: Charting New Futures\" (Nīderlande, Leuvardena; tēmas: jaunākie runas tehnoloģiju pētniecības rīki, kvalitatīvu datu izveide, ētikas jautājumi), kā arī viesojās Frīzu akadēmijā (Fryske akademy), kas ir atbildīga par frīzu valodu uzturēšanu un tās rīku attīstīšanu."
+      },
+      {
+        "type": "image",
+        "alt": "IMG-20240607-WA0002.jpg",
+        "src": "/assets/project-details/lv/late/05.jpg"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "UniDive vasaras skolu",
+            "url": "https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:other-events:1st_unidive_training_school"
+          }
+        ],
+        "text": "8.–12. jūlijā Agute Klints apmeklēja UniDive vasaras skolu (Moldova, Kišiņeva), kur apguva vairākvārdu leksēmu marķēšanu un uzzināja vairāk par sintaktiskās marķēšanas aktualitātēm."
+      },
+      {
+        "type": "image",
+        "alt": "GS1wfIIWQAAKxDS.jpg",
+        "src": "/assets/project-details/lv/late/06.jpg"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "https://www.youtube.com/watch?v=oFI3AeidPuk",
+            "url": "https://www.youtube.com/watch?v=oFI3AeidPuk&fbclid=IwZXh0bgNhZW0CMTAAAR1RiiLr1eWXFqwMhZ3G8_cvfpLFW_tNaP78qW6MLfR7KyYJsY5QfIeTpp0_aem_2Z7R0puVi-2_acOenpTg7w"
+          }
+        ],
+        "text": "22.–26. jūlijā vairāki projekta pārstāvji piedalījās 6. Baltijas digitālo humanitāro zinātņu vasaras skolā (Rīga), kas veltīta lielajiem valodas modeļiem. Normunds Grūzītis, Artūrs Znotiņš un Viesturs Jūlijs Lasmanis vadīja praktisko semināru par teksta gramatiskās analīzes automatizāciju un daudzvalodu teksta korpusu izveidi kvantitatīvai valodas pētniecībai: https://www.youtube.com/watch?v=oFI3AeidPuk"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LATE sarunu korpusam",
+            "url": "https://korpuss.lv/id/LATE-sarunas"
+          },
+          {
+            "text": "LATE plašsaziņas līdzekļu korpusam",
+            "url": "https://korpuss.lv/id/LATE-mediji"
+          },
+          {
+            "text": "https://late.ailab.lv",
+            "url": "https://late.ailab.lv/"
+          },
+          {
+            "text": "Korpuss.lv",
+            "url": "https://korpuss.lv/"
+          },
+          {
+            "text": "Balsu talka",
+            "url": "https://balsutalka.lv"
+          }
+        ],
+        "text": "25.04.–26.04.2024.\nBaltijas DH forumā dalībnieki tika informēti arī par LATE projektā sasniegto. Viens no stenda referātiem bija veltīts jaunākajiem LATE runas korpusiem – LATE sarunu korpusam un LATE plašsaziņas līdzekļu korpusam, kā arī to izmantojumam valodas izpētē un rīku izstrādē (sk. automātisko audio ierakstu transkribēšanas un rediģēšanas rīku https://late.ailab.lv). Tika stāstīts arī par platformas Korpuss.lv sniegtajām iespējām valodas izpētē un par kampaņā “Balsu talka” savāktajiem runas datiem."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Korpuss.lv – a versatile platform for digital humanities ",
+            "url": "https://site-512948.mozfiles.com/files/512948/14-poster-Dargis-Baltic-DH-Forum.pdf?1715074431"
+          }
+        ],
+        "text": "Korpuss.lv – a versatile platform for digital humanities"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Crowdsourcing Open Speech Corpora in Latvian and Latgalian",
+            "url": "https://site-512948.mozfiles.com/files/512948/41_Balsu_talka_DH_forums.pdf"
+          }
+        ],
+        "text": "Crowdsourcing Open Speech Corpora in Latvian and Latgalian"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Speech Corpora for Facilitating Linguistic Research and Tool Development",
+            "url": "https://site-512948.mozfiles.com/files/512948/10_Speech_corpora_DH_forum_v2.pdf"
+          }
+        ],
+        "text": "Speech Corpora for Facilitating Linguistic Research and Tool Development"
+      },
+      {
+        "type": "image",
+        "alt": "JK__1019.JPG",
+        "src": "/assets/project-details/lv/late/07.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Sabiedriskā zinātne (Citizen Science) Latvijā\"",
+            "url": "https://www.biblioteka.lu.lv/notikumi/diena/notikums/e/konference-sabiedriska-zinatne-citizen-science-latvija/"
+          }
+        ],
+        "text": "14.03.2024.\nLatvijas Universitātes Bibliotēkā notika LU starptautiskās 82. konferences ietvaros rīkotā konference \"Sabiedriskā zinātne (Citizen Science) Latvijā\", ko līdzorganizēja LATE."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projektu pārstāvēja LU LFMI vadošā pētniece Sanita Reinsone ar priekšlasījumu \"Sabiedriskā zinātne digitālo humanitāro zinātņu kontekstā: digitālie risinājumi, iesaistes metodes un komunikācija\" un LU LVI direktore ar referātu \"Vārdu talkas sabiedriskās zinātnes aspektā\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "COST CA21167",
+            "url": "https://unidive.lisn.upsaclay.fr/doku.php?id=start#unidive_cost_action_ca21167"
+          },
+          {
+            "text": "sanāksmē un semināros",
+            "url": "https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:2nd_unidive_general_meeting#wednesday_7_februarywg1_meeting"
+          },
+          {
+            "text": "Universal Dependencies",
+            "url": "https://universaldependencies.org/"
+          }
+        ],
+        "text": "08.02.–09.02.2024.\nLU MII pētniece Lauma Pretkalniņa piedalījās UniDive (COST CA21167) sanāksmē un semināros, kas notika Itālijā, Neapolē. Tā bija lieliska iespēja iepazīties ar iniciatīvas Universal Dependencies (UD) dalībniekiem un organizatoriem un uzzināt, ar kādām problēmām pētnieki saskaras, piemēram, transformējot Prāgas atkarību korpusu (PDT) uz UD."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Gramatika un valodas elektroniskie resursi",
+            "url": "https://www.hzf.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.hzf.lu.lv/zinas/zinas2024/LU_82_konfer_Gram_val_elektr_resursi_progr_2024.pdf"
+          }
+        ],
+        "text": "31.01.2024.\nNorisinās LU 82. starptautiskās zinātniskās konferences Latviešu un vispārīgās valodniecības sekcija “Gramatika un valodas elektroniskie resursi”, ko līdzorganizē LATEs projekta dalībnieki."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projektu pārstāv LU HZF un LU MII, referātu tēmas:"
+      },
+      {
+        "type": "list_item",
+        "text": "Daiga Deksne \"Korpusa piemēros balstīta substantīvu motivētu verbu un verbālu vārdkopu sinonīmijas analīze\""
+      },
+      {
+        "type": "list_item",
+        "text": "Emīlija Mežale \"Norādāmie vietniekvārdi un to references lauki\""
+      },
+      {
+        "type": "list_item",
+        "text": "Kristīne Levāne-Petrova \"Vārdu secība pasīva konstrukcijās\""
+      },
+      {
+        "type": "list_item",
+        "text": "Ilze Auziņa, Baiba Saulīte, Normunds Grūzītis \"LATE izstrādātie un pilnveidotie resursi un rīki lingvistiskiem pētījumiem\""
+      },
+      {
+        "type": "list_item",
+        "text": "Ilze Auziņa, Guna Rābante-Buša, Roberts Darģis \"Latviešu valodas runas korpuss LATE: izveide, struktūra un lietojums\""
+      },
+      {
+        "type": "list_item",
+        "text": "Baiba Saulīte, Agute Klints, Ilze Lokmane \"Nelokāmā divdabja teicieni \"Latviešu valodas sintaktiski marķētajā korpusā\"\""
+      },
+      {
+        "type": "list_item",
+        "text": "Mikus Grasmanis, Agute Klints, Ilze Lokmane, Gunta Nešpore-Bērzkalne, Laura Rituma, Madara Stāde \"Vairākvārdu leksēmu klasificēšana elektroniskajā vārdnīcā “Tēzaurs.lv\"\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "2023. gada decembris\nIznācis LU HZF Latvistikas un baltistikas nodaļas jaunais rakstu krājums \"Valoda: nozīme un forma 14. Gramatika un korpusa pētījumi\" (Rīga: LU Akadēmiskais apgāds, 2023), krājuma sastādītāja un redaktore – Andra Kalnača."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/08.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "23.11.–24.11.2023.\nGuna Rābante-Buša (LU MII) piedalījās Liepājas Universitātes organizētajā 28. starptautiskajā konferencē \"Vārds un tā pētīšanas aspekti\" ar referātu \"Līdzskaņa 'v' vokalizācija skaņu savienojumos -uv-/-ūv-: korpusā balstīts pētījums\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CLARIN konferencē",
+            "url": "https://clarin.lv/lv/jaunumi/98-regstracija-konferencei"
+          },
+          {
+            "text": "Tēzaurs.lv",
+            "url": "https://tezaurs.lv/"
+          },
+          {
+            "text": "Korpuss.lv",
+            "url": "http://korpuss.lv/"
+          }
+        ],
+        "text": "12.09.2023.\nLU MII pārstāves Inguna Skadiņa, Ilze Auziņa un Baiba Saulīte CLARIN konferencē “Jaunākie valodas resursi un rīki digitālajām humanitārajām zinātnēm” stāsta par jaunumiem CLARIN-LV, Tēzaurs.lv un Korpuss.lv."
+      },
+      {
+        "type": "paragraph",
+        "text": "29.08.–01.09.2023.\nLU HZF pētnieces \"Societas Linguistica Europaea\" 56. konferencē Atēnās: Andra Kalnača un Ilze Lokmane piedalās ar referātu \"Attitude dative in Latvian: speech acts and constructions\", bet Emīlija Mežale – ar referātu \"(Im)polite use of demonstrative pronouns in Latvian and Finnish online texts\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "17.08.2023.\nIlze Auziņa Latviešu valodas aģentūras rīkotajā konferencē tālmācības skolotājiem stāsta par to, kā mācību procesā izmantot datorlingvistikas sasniegumus un mākslīgo intelektu."
+      },
+      {
+        "type": "paragraph",
+        "text": "26.07.2023.\nBaiba Saulīte Latviešu valodas aģentūras rīkotajā Letonistu seminārā informē par latviešu valodas resursu praktisko izmantošanu."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "5. Pasaules latviešu zinātnieku kongresā",
+            "url": "https://www.zinatneskongress.lv/"
+          }
+        ],
+        "text": "27.–29.06.2023.\nLATE pētnieki 5. Pasaules latviešu zinātnieku kongresā:"
+      },
+      {
+        "type": "list_item",
+        "text": "LU HZF pētniece Andra Kalnača stāstīja par Latviešu sinhroniskās valodniecības pētījumiem LU HZF Latvistikas un baltistikas nodaļā;"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Balsu talka",
+            "url": "https://balsutalka.lv/"
+          },
+          {
+            "text": "Korpuss.lv",
+            "url": "http://korpuss.lv/"
+          },
+          {
+            "text": " Tēzaurs.lv",
+            "url": "https://tezaurs.lv/"
+          }
+        ],
+        "text": "LU MII un LU LFMI piedalījās ar trim stenda referātiem – “Balsu talka – ieguldījums atvērtā latviešu runas bankā ”, “Korpuss.lv un Tēzaurs.lv pētniecībai un tehnoloģiju izstrādei”, “Latviešu valoda CLARIN pētniecības infrastruktūrā – nozīmīgs solis pretī valodu digitālai līdztiesībai”."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "eLex 2023: electronic lexicography in the 21st century",
+            "url": "https://elex.link/elex2023/"
+          },
+          {
+            "text": " Tēzaurs.lv",
+            "url": "https://tezaurs.lv/"
+          },
+          {
+            "text": "Tēzaurs.lv – the experience of building a multifunctional lexical resource",
+            "url": "https://elex.link/elex2023/wp-content/uploads/89.pdf"
+          }
+        ],
+        "text": "26.–29.06.2023.\nLauma Pretkalniņa piedalījās konferencē \"eLex 2023: electronic lexicography in the 21st century\" (Brno, Čehijā), kur uzstājās ar ar demonstrāciju par Tēzaurs.lv, prezentējot LU MII publikāciju \"Tēzaurs.lv – the experience of building a multifunctional lexical resource\". Tāpat tika iepazītas jaunākās pētniecības aktualitātes datorleksikogrāfijā, kā arī apmeklēts darbseminārs \"Sketch Engine workshop\" par jaunām un mazāk zināmām SkE platformas iespējām."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "sēdē",
+            "url": "https://www.lza.lv/nodalas/humanitaro-un-socialo-zinatnu-nodala/1518-lza-humanitaro-un-socialo-zinatnu-nodalas-sede-11-maija"
+          }
+        ],
+        "text": "11.05.2023.\nLZA Humanitāro un sociālo zinātņu nodaļas sēdē notiks LZA korespondētājlocekles Ilzes Auziņas priekšlasījums par VPP programmas \"Letonika latviskas un eiropeiskas sabiedrības attīstībai\" projektu \"Mūsdienu latviešu valodas izpēte un valodas tehnoloģiju attīstība\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Latviešu valodas sintaktiski marķētajā korpusā",
+            "url": "https://korpuss.lv/id/LVTB"
+          }
+        ],
+        "text": "16.–17.03.2023.\nNotika 58. prof. Artura Ozola dienas starptautiskā zinātniskā konference “Gramatika un vārddarināšana”. Tajā ar referātiem piedalījās LATE pētnieces no LU HZF un LU MII: Daiga Deksne (“Priedēkļi lietvārdu vārddarināšanas modeļos”), Ilze Lokmane (“Klauzāli subjekti „Latviešu valodas sintaktiski marķētajā korpusā””, sadarbībā ar Baibu Saulīti), Paula Kļaviņa (“Vietniekvārdi TAS / TĀDS un pārsteiguma izteikšana”), Andra Kalnača (“Interjekcijas un vārddarināšana”), Kristīne Levāne-Petrova (“Transitivitāte un pasīva konstrukcijas”), Ilze Auziņa (“Sarunvalodai tipiskie fonētiskie līdzekļi: runas korpusa datu analīze”, kopā ar Gunu Rābanti-Bušu) un Laura Rituma (“Salīdzinājuma konstrukcijas “Latviešu valodas sintaktiski marķētajā korpusā””, kopā ar Guntu Nešpori-Bērzkalni, Laumu Pretkalniņu un Baibu Saulīti)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Nacionālajā korpusu kolekcijā",
+            "url": "https://korpuss.lv/"
+          },
+          {
+            "text": "Latviešu valodas sintaktiski marķētajā korpusā",
+            "url": "https://korpuss.lv/id/LVTB"
+          }
+        ],
+        "text": "Baiba Saulīte un Ilze Lokmane piedalās LU LaVI rīkotajā Jāņa Endzelīna 150. dzimšanas dienas atcerei veltītajā konferencē. Referātā “Infinitīva palīgteikumi un teikuma tipu robežgadījumi “Nacionālajā korpusu kolekcijā”” viņas analizē infinitīva palīgteikumu struktūru un semantiku dažādos korpusos un šo konstrukciju marķējumu “Latviešu valodas sintaktiski marķētajā korpusā”, kā arī aplūko valodas praksē vērojamo nekonsekvenci pieturzīmju lietojumā un pašreizējo interpunkcijas normu pamatotību."
+      },
+      {
+        "type": "paragraph",
+        "text": "Apkopojot vairāk nekā 10 iestāžu izstrādātos latviešu valodas korpusus, izveidota Nacionālā korpusu kolekcija (NKK) ar vienotu meklēšanas sistēmu, kas pieejama platformā"
+      },
+      {
+        "type": "paragraph",
+        "text": "Korpuss.lv"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Vārds un tā pētīšanas aspekti",
+            "url": "https://vards.liepu.lv/lv/program"
+          }
+        ],
+        "text": "24.11.2022.\nNoris Liepājas Universitātes 27. starptautiskā zinātniskā konference \"Vārds un tā pētīšanas aspekti\". LATEs projektu ar priekšlasījumu \"Latviešu zīmju valodas korpusa izstrādes process\" pārstāv Daiga Straupeniece un Elza Ozola (LiepU), ar priekšlasījumu \"Partikulas kaut izrunas varianti dažādos vārdu savienojumos\" – Guna Rābante-Buša (LU MII), ar priekšlasījumu \"Par dažu bezpriedēkļa un priedēkļa verbu saikni ar prievārdiem un adverbiem\" – Ieva Auziņa (LU LVI)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Latviešu valoda Eiropas Savienībā – valodas tehnoloģijas publiskajā pārvaldē un sabiedrībā",
+            "url": "https://www.mfa.gov.lv/lv/jaunums/ikgadeja-konference-diskutes-par-tehnologisko-risinajumu-izmantosanu-valodas-apstrade-un-attistibu-nakotne?utm_source=https%3A%2F%2Ft.co%2F"
+          }
+        ],
+        "text": "04.11.2022.\nIlze Auziņa un Baiba Saulīte piedalās konferencē „Latviešu valoda Eiropas Savienībā – valodas tehnoloģijas publiskajā pārvaldē un sabiedrībā”, sniedzot priekšlasījumu par Nacionālo korpusu kolekciju un tās izmantošanas iespējām."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Human Language Technologies – Baltic Perspective",
+            "url": "https://hlt2022.tilde.eu/conference"
+          }
+        ],
+        "text": "06.10.2022.\nStarptautiskajā konferencē \"Human Language Technologies – Baltic Perspective\" (Baltic HLT), kas norisinās Rīgā, priekšlasījumu \"How Masterly Are People at Playing with Their Vocabulary?\" sniedz Sanita Reinsone (LU LFMI) kopā ar Matīsu Riktertu (Tokijas Universitāte)."
+      },
+      {
+        "type": "paragraph",
+        "text": "04.10.2022.\nNorisinās praktiskais seminārs \"Digitālie resursi valodniekiem\". Par korpusu izmantošanu valodniecības pētījumos stāsta Baiba Saulīte un Ilze Auziņa (LU MII)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "EXPRESSIVES. Theoretical and Experimental Approaches to the Expressive Content. 9th Experimental Pragmatics Conference 2022",
+            "url": "https://sites.google.com/iusspavia.it/xprag2022/pre-conference-workshop"
+          }
+        ],
+        "text": "20.09.2022.\nAndra Kalnača un Ilze Lokmane (LU HZF) piedalās Dženovas Universitātes organizētajā konferencē \"EXPRESSIVES. Theoretical and Experimental Approaches to the Expressive Content. 9th Experimental Pragmatics Conference 2022\", sniedzot priekšlasījumu \"Expressive predicative constructions in Latvian\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "55th Annual Meeting of the Societas Linguistica Europaea",
+            "url": "https://societaslinguistica.eu/sle2022/"
+          }
+        ],
+        "text": "24.08.2022.–27.08.2022.\nAndra Kalnača un Ilze Lokmane (LU HZF) piedalās \"55th Annual Meeting of the Societas Linguistica Europaea\" Bukarestes Universitātē Rumānijā, sniedzot priekšlasījumu \"Syntactic constructions with the verb vajadzēt ‘to need, must’ in Latvian\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Congressus XIII Internationalis Fenno-Ugristarum",
+            "url": "https://cifu13.univie.ac.at/"
+          }
+        ],
+        "text": "21.08.2022\nEmīlija Mežale (LU HZF) piedalās Vīnes Universitātes organizētajā konferencē \"Congressus XIII Internationalis Fenno-Ugristarum\", sniedzot priekšlasījumu \"Article-like usage of demonstrative pronouns: a case of Finnish and Latvian\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.06.2022.–02.07.2022.\nAndra Kalnača, Daiga Deksne un Tatjana Pakalne (LU HZF) piedalās Ģentes Universitātes organizētajā konferencē \"Grammar and Corpora\", sniedzot priekšlasījumu \"Latvian deverbal nouns in -ien- and -um- and derivational productivity: a corpus-based analysis\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LREC 2022",
+            "url": "https://lrec2022.lrec-conf.org/en/"
+          },
+          {
+            "text": " LaVA",
+            "url": "http://www.korpuss.lv/id/LaVA"
+          },
+          {
+            "text": " pašpārbaudes uzdevumu kopa",
+            "url": "http://uzdevumi.riks.korpuss.lv/lv"
+          },
+          {
+            "text": "Tezaurs.lv",
+            "url": "https://tezaurs.lv/"
+          },
+          {
+            "text": "Latvian WordNet",
+            "url": "https://wordnet.ailab.lv"
+          },
+          {
+            "text": "korpuss.lv",
+            "url": "http://www.korpuss.lv/"
+          }
+        ],
+        "text": "20.–25.06.2022.\nNo 20. līdz 25. jūnijam Marseļā notiek LREC 2022 (13th Conference on Language Resources and Evaluation) – lielākā valodas tehnoloģiju resursiem veltītā konference. LU Matemātikas un informātikas institūts tajā piedalās ar trim stenda referātiem.\n21. jūnijā sniegta prezentācija par latviešu valodas apguvēju korpusu LaVA, kurā apkopotas Latvijas augstskolās studējošo valodas apguvēju rakstītās esejas (apjoms – 190 tūkst. vārdlietojumu). Analizējot korpusa tekstos atzīmētās valodas apguvēju kļūdas, izveidota pašpārbaudes uzdevumu kopa.\n22. jūnijā stenda referātā tika prezentēti Tezaurs.lv tiešsaistes vārdnīcas papildinājumi ar vārdu nozīmju sinonīmiem un citām semantiskām saitēm, veidojot Latviešu valodas leksisko tīklu (Latvian WordNet).\n24. jūnijā stenda referātā tika sniegts ieskats par Nacionālajā korpusu kolekcijā korpuss.lv iekļautajiem teksta un runas korpusiem, to gramatisko marķējumu un par vienoto meklēšanu vairāk nekā 20 dažādos korpusos (kopējais apjoms – vairāk nekā 1,3 miljardi tekstvienību)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Speech Matters",
+            "url": "https://spma.lakecomoschool.org/"
+          }
+        ],
+        "text": "16.05.2022.–20.05.2022.\nEmīlija Mežale (LU HZF) piedalās vasaras skolā \"Speech Matters\" Itālijā, Komo, klausoties kursus par jautājumiem, kas saistīti ar runātas valodas izpēti: gramatiku, uzsvara un žestu analīzi, dažādu kopienu valodas īpatnībām, referenci, runas sintēzi, kā arī apgūstot ELAN anotēšanas rīka lietošanas pamatus."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Subjectivity and Intersubjectivity in Language and Culture",
+            "url": "https://www.folklore.ee/CEES/2022/akonve_e.htm"
+          }
+        ],
+        "text": "12.05.2022.\nEmīlija Mežale (LU HZF) piedalās Tartu Universitātes un Igaunijas literatūras muzeja organizētajā konferencē \"Subjectivity and Intersubjectivity in Language and Culture\", sniedzot priekšlasījumu \"(Im)politeness of colloquial language features in Latvian and Finnish\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "30.03.2022.\nIlze Lokmane (LU HZF) un Madara Stāde (LU MII) piedalās LU 80. starptautiskās zinātniskās konferences sekcijā \"Valoda un kultūra digitālajā laikmetā”, sniedzot priekšlasījumu \"Latviešu valodas leksiskais tīkls kā jauns digitālās valodas apstrādes rīks: paveiktais un iecerētais\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "6. Ziemeļvalstu un Baltijas valstu digitālo humanitāro zinātņu konferencē",
+            "url": "https://dhnb.eu/conferences/dhnb2022/"
+          }
+        ],
+        "text": "17.03.2022.\nAndra Kalnača un Tatjana Pakalne (LU HZF) piedalās 6. Ziemeļvalstu un Baltijas valstu digitālo humanitāro zinātņu konferencē (DHNB2022) Upsalas Universitātē Zviedrijā, sniedzot priekšlasījumu \"Assigning meaning to novel productively formed complex words in actual language use: a case of the Latvian agentive suffix -tāj-\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Gramatika un korpusa pētījumi",
+            "url": "https://conferences.lu.lv/event/158/"
+          }
+        ],
+        "text": "10.02.2022.\nNorisinās LU 80. starptautiskās zinātniskās konferences Latviešu un vispārīgās valodniecības sekcija \"Gramatika un korpusa pētījumi\", ko organizē Andra Kalnača un Ilze Lokmane (LU HZF). Tajā piedalās Linda Lauze, Ilze Auziņa, Laura Rituma, Baiba Saulīte, Gunta Nešpore-Bērzkalne, Lauma Pretkalniņa, Ilze Auziņa, Kristīne Levāne-Petrova, Roberts Darģis, Ilze Lokmane, Andra Kalnača, Tatjana Pakalne, Emīlija Mežale. Kopumā šajā konferencē LATEs projekta dalībnieki sniedz 8 priekšlasījumus."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "XXXII Zinātniskie lasījumi",
+            "url": "https://lasijumi.du.lv/lv"
+          }
+        ],
+        "text": "27.–28.01.2022.\nIlze Migla (LU LVI) piedalās starptautiskās zinātniskās konferences „XXXII Zinātniskie lasījumi” sekcijā „Baltu valodas: sinhronija un diahronija\", sniedzot priekšlasījumu \"Leksēma putns latviešu frazeoloģijā\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "18.01.2022.\nLATE projekta atklāšanas sanāksme"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/09.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "18. janvārī notika LATE projekta atklāšanas sanāksme, kurā piedalījās projekta vadības grupas pārstāvji no visām partnerinstitūcijām:\nLU MII: Ilze Auziņa, Baiba Saulīte, Normunds Grūzītis, Inguna Skadiņa, Vita Matule\nLU LVI: Edmunds Trumpa, Agris Timuška, Sanda Rapa, Marita Silkāne\nLU HZF: Andra Kalnača, Ilze Lokmane\nLU LFMI: Sanita Reinsone\nLiepU: Dina Bethere, Airita Lindberga"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "korpuss.lv",
+            "url": "http://korpuss.lv"
+          },
+          {
+            "text": "https://www.clarin.lv/lv/clarin-latvija-seminari/63-praktiskais-seminars-par-par-korpuss-lv-vietne-pieejamajiem-korpusiem",
+            "url": "https://clarin.lv/lv/clarin-latvija-seminari/63-praktiskais-seminars-par-par-korpuss-lv-vietne-pieejamajiem-korpusiem"
+          }
+        ],
+        "text": "12.01.2022.\nLU MII un CLARIN Latvija organizēts praktiskais seminārs par korpuss.lv platformā pieejamajiem korpusiem un meklēšanu tajos. Semināra vadītājas: Ilze Auziņa un Baiba Saulīte.\nhttps://www.clarin.lv/lv/clarin-latvija-seminari/63-praktiskais-seminars-par-par-korpuss-lv-vietne-pieejamajiem-korpusiem"
+      },
+      {
+        "type": "section",
+        "text": "Informācija par projektu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekts \"Mūsdienu latviešu valodas izpēte un valodas tehnoloģiju attīstība\" tiek īstenots Valsts pētījumu programmas \"Letonika latviskas un eiropeiskas sabiedrības attīstībai\" ietvaros."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta Nr.: VPP-LETONIKA-2021/1-0006\nProjekta īstenošana: 20.12.2021.–19.12.2024.\nProjekta finansējums: 1 068 000 EUR\nProjekta finansētājs: LR Izglītības un zinātnes ministrijas Latvijas Zinātnes padome"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Latvijas Universitātes Matemātikas un informātikas institūts",
+            "url": "https://www.lumii.lv/"
+          },
+          {
+            "text": "Latvijas Universitātes Latviešu valodas institūts",
+            "url": "https://lavi.lu.lv/"
+          },
+          {
+            "text": "Latvijas Universitātes Humanitāro zinātņu fakultāte",
+            "url": "https://www.hzf.lu.lv/"
+          },
+          {
+            "text": "Latvijas Universitātes Literatūras, folkloras un mākslas institūts",
+            "url": "http://lulfmi.lv"
+          },
+          {
+            "text": "Liepājas Universitāte",
+            "url": "https://www.liepu.lv/lv"
+          }
+        ],
+        "text": "Projekta partneri: Latvijas Universitātes Matemātikas un informātikas institūts (vadošais partneris), Latvijas Universitāte (Latvijas Universitātes Latviešu valodas institūts un Latvijas Universitātes Humanitāro zinātņu fakultāte), Latvijas Universitātes Literatūras, folkloras un mākslas institūts, Liepājas Universitāte"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection#117d706574517d647c78783f7d67"
+          }
+        ],
+        "text": "Kontaktinformācija: [email protected]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta vadītāja: Ilze Auziņa, Dr. philol."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kopsavilkums\nProjekta “Mūsdienu latviešu valodas izpēte un valodas tehnoloģiju attīstība” (LATE) mērķis ir veikt mūsdienu latviešu valodas fonētiskās, gramatiskās, leksiskās sistēmas, kā arī latviešu zīmju valodas izpēti, izmantojot datos balstītas metodes un attīstot ilgtspējīgus latviešu valodas resursus un rīkus."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lai sasniegtu izvirzīto mērķi, tiks attīstīta digitālā infrastruktūra valodas pētniecībai un tiks izveidoti jauni un papildināti esošie valodas resursi: latviešu valodas runas korpuss, latviešu zīmju valodas paraugkorpuss, leksiskā datubāze Tēzaurs.lv un “Mūsdienu latviešu valodas vārdnīca”. Veicot datos balstītus latviešu valodas pētījumus, tiks pilnveidots gramatiski marķētais latviešu valodas korpuss un fonētiski fonoloģiskās sistēmas apraksts. Projekta laikā izveidotie un pilnveidotie resursi tiks iekļauti vienotajā latviešu valodas digitālās pētniecības infrastruktūrā CLARIN-LV un izmantoti runas transkribēšanas, pēcrediģēšanas un subtitrēšanas platformas LATE izstrādē."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta uzdevumi: (a) digitālās infrastruktūras attīstīšana valodas pētniecībai: latviešu valodas leksisko, fonētisko un akustisko resursu izveide digitālā, mašīnlasāmā tiešsaistes datu formā, tai skaitā transkribētu runas korpusu izstrāde, nodrošinot to integrāciju Eiropas valodas resursu repozitorijos; (b) latviešu valodas skaņu sistēmas akustiskie un auditīvie (uztveres) pētījumi; (c) latviešu valodas gramatikas vienību un to variantu semantiski pragmatiski pētījumi; (d) latviešu nedzirdīgo zīmju valodas pētniecība; (e) runas atpazīšanas un balss sintēzes tehnoloģijas; (f) valodas tehnoloģiju risinājumi cilvēkiem ar īpašām vajadzībām (piemēram, automātiskā subtitrēšana, balss komandas)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta virzieni uzdevumu īstenošanai:\nWP1 Latviešu valodas pētījumu digitālā infrastruktūra\nWP2 Datos balstīta latviešu valodas fonētiskās sistēmas izpēte\nWP3 Datos balstīti latviešu valodas gramatikas pētījumi\nWP4 Datos balstīti latviešu zīmju valodas pētījumi\nWP5 Latviešu valodas runas tehnoloģiju izstrāde"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/10.png"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projekta pētnieciskā grupa: projekta īstenošanā ir iesaistīti 10 galvenie izpildītāji un 33 izpildītāji, t. sk. 14 studējošie."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/11.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "https://lzp.gov.lv/wp-content/uploads/2020/11/vienkarss_bez_laukuma_rgb_v_LV-41-copy-300x300.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/12.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/13.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/14.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/15.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/16.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/17.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/18.png"
+      },
+      {
+        "type": "section",
+        "text": "Projekta institūcijas"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/19.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/20.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/lv/late/21.png"
+      }
+    ]
+  },
+  "en": {
+    "id": "late",
+    "acronym": "LATE",
+    "years": "2022–2024",
+    "status": "completed",
+    "title": "Research on Modern Latvian Language and Development of Language Technology",
+    "description": "Research on modern Latvian and the development of digital language resources and technologies.",
+    "tags": [
+      "Linguistics",
+      "Language technology"
+    ],
+    "image": "/assets/projects/late.jpg",
+    "imageStyle": "cover",
+    "order": 5,
+    "detail_enabled": true,
+    "detail_title": "Research on Modern Latvian Language and Development of Language Technology",
+    "blocks": [
+      {
+        "type": "title",
+        "text": "LATE"
+      },
+      {
+        "type": "section",
+        "text": "Events"
+      },
+      {
+        "type": "paragraph",
+        "text": "October 2024\nWith the support of the Latvian Council of Science, the \"Easy on Science\" campaign has produced several publicity materials on the project's achievements, including the video \"Science Mission: Your Language\":"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CLARIN conference",
+            "url": "https://www.clarin.eu/event/2024/clarin-annual-conference-2024"
+          }
+        ],
+        "text": "October 15–17, 2024\nIlze Auziņa presented her paper \"Language Technology Initiative - Bridging the Gap between Research and Education\" (Barcelona) at the annual CLARIN conference."
+      },
+      {
+        "type": "paragraph",
+        "text": "October 4–5, 2024\nMilan Hoplíček presented his paper \"Correlation between the Latvian verb prefix -ie and corresponding verb prefixes in Czech\" at the 11th International Baltic Student Conference \"Bridges in the Baltics\" (Vilnius University)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Spoken and written language: synchrony and diachrony\"",
+            "url": "http://www.jablonskio-konferencija.flf.vu.lt/en/"
+          }
+        ],
+        "text": "September 26–27, 2024\nAn international scientific conference \"Spoken and written language: synchrony and diachrony\" was held at Vilnius University, where Daiga Deksne presented a paper \"Adjective word-formation models in Latvian using neo-classical word-parts ULTRA-, MEGA-, HIPER- and SUPER-\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "\"Societas Linguistica Europaea\"",
+            "url": "https://societaslinguistica.eu/sle2024/"
+          }
+        ],
+        "text": "August 21–24, 2024\nIlze Lokmane and Andra Kalnača presented their paper \"Compound genitives, noun formation and metonymy in Latvian\" at the 57th \"Societas Linguistica Europaea\" conference (University of Helsinki)."
+      },
+      {
+        "type": "paragraph",
+        "text": "June–July 2024\nParticipants attend summer schools on different themes."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "\"Speech Technology Summer School: Charting New Futures\"",
+            "url": "https://www.rug.nl/education/summer-winter-schools/speech-technology/"
+          }
+        ],
+        "text": "On 3-7 June, Guna Rābante-Buša and Viesturs Jūlijs Lasmanis participated in the \"Speech Technology Summer School: Charting New Futures\" organised by the Rijksuniversiteit Groningen (The Netherlands, Leuvarden; topics: latest speech technology research tools, qualitative data generation, ethical issues) and visited the Fryske Akademy, which is responsible for maintaining and developing the tools of the Frisian language."
+      },
+      {
+        "type": "image",
+        "alt": "IMG-20240607-WA0002.jpg",
+        "src": "/assets/project-details/en/late/01.jpg"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "UniDive Summer School",
+            "url": "https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:other-events:1st_unidive_training_school"
+          }
+        ],
+        "text": "On 8-12 July Agute Klints attended the UniDive Summer School (Moldova, Chișinău), where she learned how to tag multi-word lexemes and learned more about the latest developments in syntactic tagging."
+      },
+      {
+        "type": "image",
+        "alt": "GS1wfIIWQAAKxDS.jpg",
+        "src": "/assets/project-details/en/late/02.jpg"
+      },
+      {
+        "type": "list_item",
+        "text": "On 22-26 July, several project members participated in the 6th Baltic Summer School for Digital Humanities (Riga), dedicated to big language models. Normunds Grūzītis, Artūrs Znotiņš and Viesturs Jūlijs Lasmanis led a workshop on automating grammatical text analysis and building multilingual text corpora for quantitative language research:"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LATE-conversations",
+            "url": "https://korpuss.lv/en/id/LATE-sarunas"
+          },
+          {
+            "text": "LATE-media",
+            "url": "https://korpuss.lv/en/id/LATE-mediji"
+          },
+          {
+            "text": "https://late.ailab.lv",
+            "url": "https://late.ailab.lv/"
+          },
+          {
+            "text": "Korpuss.lv",
+            "url": "https://korpuss.lv/en/"
+          },
+          {
+            "text": "Balsu talka",
+            "url": "https://balsutalka.lv/"
+          }
+        ],
+        "text": "April 25–26, 2024\nProject participants took part in the Baltic DH forum with poster presentations (1) about new speech corpora (LATE-conversations and LATE-media) for facilitating linguistic research and tool development (https://late.ailab.lv); (2) about a versatile platform for digital humanities – Korpuss.lv and (3) about open Latvian and Latgalian speech corpora created from speech data harvested in the campaign “Balsu talka”."
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Korpuss.lv – a versatile platform for digital humanities ",
+            "url": "https://site-512948.mozfiles.com/files/512948/14-poster-Dargis-Baltic-DH-Forum.pdf?1715074431"
+          }
+        ],
+        "text": "Korpuss.lv – a versatile platform for digital humanities"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Crowdsourcing Open Speech Corpora in Latvian and Latgalian",
+            "url": "https://site-512948.mozfiles.com/files/512948/41_Balsu_talka_DH_forums.pdf"
+          }
+        ],
+        "text": "Crowdsourcing Open Speech Corpora in Latvian and Latgalian"
+      },
+      {
+        "type": "list_item",
+        "links": [
+          {
+            "text": "Speech Corpora for Facilitating Linguistic Research and Tool Development",
+            "url": "https://site-512948.mozfiles.com/files/512948/10_Speech_corpora_DH_forum_v2.pdf"
+          }
+        ],
+        "text": "Speech Corpora for Facilitating Linguistic Research and Tool Development"
+      },
+      {
+        "type": "image",
+        "alt": "JK__1019.JPG",
+        "src": "/assets/project-details/en/late/03.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Citizen Science in Latvia\"",
+            "url": "https://www.biblioteka.lu.lv/notikumi/diena/notikums/e/konference-sabiedriska-zinatne-citizen-science-latvija/"
+          }
+        ],
+        "text": "March 14, 2024\nThe conference \"Citizen Science in Latvia\", co-organised by LATE, took place at the University of Latvia Library in the framework of the 82nd International Conference of the University of Latvia."
+      },
+      {
+        "type": "paragraph",
+        "text": "The project was represented by Sanita Reinsone, senior researcher at LU LFMI, and the director of LU LVI."
+      },
+      {
+        "type": "paragraph",
+        "text": "February 8–9, 2024"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "COST CA21167",
+            "url": "https://unidive.lisn.upsaclay.fr/doku.php?id=start#unidive_cost_action_ca21167"
+          },
+          {
+            "text": "meeting and workshops",
+            "url": "https://unidive.lisn.upsaclay.fr/doku.php?id=meetings:general_meetings:2nd_unidive_general_meeting#wednesday_7_februarywg1_meeting"
+          },
+          {
+            "text": "Universal Dependencies",
+            "url": "https://universaldependencies.org/"
+          }
+        ],
+        "text": "Lauma Pretkalniņa (IMCS UL) participated in the UniDive (COST CA21167) meeting and workshops held in Naples, Italy. It was a great opportunity to get to know the members and organizers of Universal Dependencies (UD) and find out what problems researchers face, for example, in transforming the Prague Dependency Treebank (PDT) to UD."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Grammar and Language Electronic Resources,",
+            "url": "https://www.hzf.lu.lv/fileadmin/user_upload/LU.LV/Apaksvietnes/Fakultates/www.hzf.lu.lv/zinas/zinas2024/LU_82_konfer_Gram_val_elektr_resursi_progr_2024.pdf"
+          }
+        ],
+        "text": "January 31, 2024\nThe 82nd International Scientific Conference at the University of Latvia continues with the section \"Grammar and Language Electronic Resources,\" co-organized by LATE project participants. LU MII and LU HZF teams participates with presentations."
+      },
+      {
+        "type": "paragraph",
+        "text": "December 2023\nThe new collection of articles \"Language: Meaning and Form 14. Grammar and Corpus Studies\" (Riga: LU Academic Press, 2023) has been published by LU HZF Department of Latvian and Baltic Studies, compiled and edited by Andra Kalnača."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/04.jpg"
+      },
+      {
+        "type": "paragraph",
+        "text": "November 23–24, 2023\nGuna Rābante-Buša (LU MII) participated in the 28th International Conference \"Word and Its Research Aspects\" organized by Liepāja University with a presentation titled \"Vocalization of 'v' in Consonant Clusters -uv-/-ūv-: A Corpus-Based Study.\""
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "CLARIN conference",
+            "url": "https://clarin.lv/lv/jaunumi/98-regstracija-konferencei"
+          }
+        ],
+        "text": "September 12, 2023\nRepresentatives from LU MII, Inguna Skadiņa, Ilze Auziņa, and Baiba Saulīte, presented updates on CLARIN-LV, Tēzaurs.lv, and Korpuss.lv at the \"Newest Language Resources and Tools for Digital Humanities\" CLARIN conference."
+      },
+      {
+        "type": "paragraph",
+        "text": "August 29–September 1, 2023\nLU HZF researchers participated in the 56th Societas Linguistica Europaea Conference in Athens: Andra Kalnača and Ilze Lokmane presented a paper titled \"Attitude Dative in Latvian: Speech Acts and Constructions,\" while Emīlija Mežale discussed \"(Im)polite Use of Demonstrative Pronouns in Latvian and Finnish Online Texts.\""
+      },
+      {
+        "type": "paragraph",
+        "text": "August 17, 2023\nIlze Auziņa presented at the Latvian Language Agency's conference for distance learning instructors on utilizing achievements in computational linguistics and artificial intelligence in the teaching process."
+      },
+      {
+        "type": "paragraph",
+        "text": "July 26, 2023\nBaiba Saulīte informed participants at the Latvian Language Agency's Letonist Seminar about the practical applications of Latvian language resources."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "5th World Congress of Latvian Scientists",
+            "url": "https://www.zinatneskongress.lv/home"
+          }
+        ],
+        "text": "June 27–29, 2023\nLATE researchers participated in the 5th World Congress of Latvian Scientists:"
+      },
+      {
+        "type": "list_item",
+        "text": "Andra Kalnača from UL FH discussed Synchronic Linguistic Research in Latvian at LU HZF Department of Latvian and Baltic Studies."
+      },
+      {
+        "type": "list_item",
+        "text": "IMCS and ILFA presented three poster presentations: \"Contribution to the Open Latvian Speech Bank with Voice Data,\" \"Korpuss.lv and Tēzaurs.lv for Research and Technology Development,\" and \"Latvian Language in CLARIN Research Infrastructure – A Significant Step Towards Digital Language Equality.\""
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "eLex 2023: Electronic Lexicography in the 21st Century",
+            "url": "https://elex.link/elex2023/"
+          },
+          {
+            "text": "Tēzaurs.lv – The Experience of Building a Multifunctional Lexical Resource",
+            "url": "https://elex.link/elex2023/wp-content/uploads/89.pdf"
+          }
+        ],
+        "text": "June 26–29, 2023\nLauma Pretkalniņa participated in the \"eLex 2023: Electronic Lexicography in the 21st Century\" conference in Brno, Czech Republic, presenting Tēzaurs.lv and LU MII publication \"Tēzaurs.lv – The Experience of Building a Multifunctional Lexical Resource.\" The latest research developments in computer lexicography were also discussed, along with a workshop on new and lesser-known possibilities of the Sketch Engine platform."
+      },
+      {
+        "type": "paragraph",
+        "text": "May 11, 2023\nIn the LZA (Latvian Academy of Sciences) Humanities and Social Sciences Division session, Ilze Auziņa delivered a lecture on the VPP program \"Letonika for the Development of Latvian and European Society\" project \"Contemporary Latvian Language Research and Language Technology Development\" in commemoration of Jānis Endzelīns' 150th birthday."
+      },
+      {
+        "type": "paragraph",
+        "text": "March 16–17, 2023\nThe 58th Prof. Arturs Ozols Days International Scientific Conference \"Grammar and Word Formation\" took place, with LATE researchers from LU HZF and LU MII presenting papers: Daiga Deksne (\"Prefixes in Noun Word Formation Models\"), Ilze Lokmane (\"Clause Subjects in 'Latvian Language Syntactically Annotated Corpus,'\" in collaboration with Baiba Saulīte), Paula Kļaviņa (\"Demonstrative Pronouns TAS / TĀDS and Expressing Surprise\"), Andra Kalnača (\"Interjections and Word Formation\"), Kristīne Levāne-Petrova (\"Transitivity and Passive Constructions\"), Ilze Auziņa (\"Phonetic Means Typical for Spoken Language: Analysis of Spoken Corpus Data,\" in collaboration with Guna Rābante-Buša), and Laura Rituma (\"Comparison Constructions in 'Latvian Language Syntactically Annotated Corpus,'\" in collaboration with Gunta Nešpori-Bērzkalni, Lauma Pretkalniņa, and Baiba Saulīte)."
+      },
+      {
+        "type": "paragraph",
+        "text": "February 23, 2023\nBaiba Saulīte and Ilze Lokmane participated in the conference dedicated to Jānis Endzelīns' 150th birthday organized by LU LaVI. In their presentation titled \"Infinitive Clause Constructions and Sentence Type Boundaries in the National Corpus Collection,\" they analyzed the structure and semantics of infinitive clause constructions in various corpora, as well as examined the observed inconsistency in punctuation usage and the rationale behind current punctuation norms in language practice."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Korpuss.lv",
+            "url": "https://korpuss.lv/en/"
+          }
+        ],
+        "text": "09.02.2023\nThe National Corpus Collection (NCC) has been created, incorporating more than 10 Latvian language corpora developed by various institutions. It is now accessible through the Korpuss.lv platform, which features a unified search system."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Word and Its Aspects of Research",
+            "url": "https://vards.liepu.lv/lv/program"
+          }
+        ],
+        "text": "24.11.2022\nThe 27th International Scientific Conference \"Word and Its Aspects of Research\" was held at Liepaja University, where several presentations were delivered by researchers involved in the LATE project. Daiga Straupeniece and Elza Ozola (LiepU) presented on \"The Development Process of the Latvian Sign Language Corpus\", Guna Rābante-Buša (LU MII) on \"Variations in the Pronunciation of Particles in Different Word Combinations\", and Ieva Auziņa (LU LVI) on \"The Connection between Some Prefix and Adverb Forms with Non-Derivative and Derivative Verbs\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Latvian Language in the European Union - Language Technology in Public Administration and Society",
+            "url": "https://www.mfa.gov.lv/lv/jaunums/ikgadeja-konference-diskutes-par-tehnologisko-risinajumu-izmantosanu-valodas-apstrade-un-attistibu-nakotne?utm_source=https%3A%2F%2Ft.co%2F"
+          }
+        ],
+        "text": "04.11.2022\nIlze Auziņa and Baiba Saulīte presented a paper on the National Corpus Collection and its potential uses at the conference \"Latvian Language in the European Union - Language Technology in Public Administration and Society\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Human Language Technologies - Baltic Perspective",
+            "url": "https://hlt2022.tilde.eu/conference"
+          }
+        ],
+        "text": "06.10.2022\nAt the International conference, \"Human Language Technologies - Baltic Perspective\" (Baltic HLT) held in Riga, Sanita Reinsone (LU LFMI) and Matīss Rikters (University of Tokyo) delivered a presentation on \"How Masterly Are People at Playing with Their Vocabulary?\". The paper was published in the Scopus-indexed Journal of Modern Baltic Computing."
+      },
+      {
+        "type": "paragraph",
+        "text": "04.10.2022\nThe practical seminar \"Digital Resources for Linguists\" featured a presentation by Baiba Saulīte and Ilze Auziņa (LU MII) on the use of corpora in linguistic research."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "EXPRESSIVES. Theoretical and Experimental Approaches to the Expressive Content",
+            "url": "https://sites.google.com/iusspavia.it/xprag2022/pre-conference-workshop"
+          }
+        ],
+        "text": "20.09.2022\nAndra Kalnača and Ilze Lokmane (LU HZF) presented on \"Expressive Predicative Constructions in Latvian\" at the conference \"EXPRESSIVES. Theoretical and Experimental Approaches to the Expressive Content. 9th Experimental Pragmatics Conference 2022\" organized by the University of Genoa."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "55th Annual Meeting of the Societas Linguistica Europaea",
+            "url": "https://cifu13.univie.ac.at/"
+          }
+        ],
+        "text": "24.08.2022-27.08.2022\nAt the 55th Annual Meeting of the Societas Linguistica Europaea held at the University of Bucharest in Romania, Andra Kalnača and Ilze Lokmane (LU HZF) presented on \"Syntactic Constructions with the Verb Vajadzēt 'to Need, Must' in Latvian\"."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Congressus XIII Internationalis Fenno-Ugristarum",
+            "url": "https://cifu13.univie.ac.at/"
+          }
+        ],
+        "text": "21.08.2022\nEmīlija Mežale (LU HZF) presented on \"Article-like Usage of Demonstrative Pronouns: A Case of Finnish and Latvian\" at the conference \"Congressus XIII Internationalis Fenno-Ugristarum\" organized by the University of Vienna."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Grammar and Corpora",
+            "url": "https://www.gac2022.ugent.be/"
+          }
+        ],
+        "text": "30.06.2022-02.07.2022\nAndra Kalnača, Daiga Degsne, and Tatjana Pakalne (LU HZF) presented on \"Latvian Deverbal Nouns in -ien- and -um- and Derivational Productivity: A Corpus-based Analysis\" at the conference \"Grammar and Corpora\" organized by Ghent University."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "LREC 2022",
+            "url": "https://lrec2022.lrec-conf.org/en/"
+          },
+          {
+            "text": " LaVA",
+            "url": "http://www.korpuss.lv/en/id/LaVA"
+          },
+          {
+            "text": " set of self-assessment exercise",
+            "url": "http://uzdevumi.riks.korpuss.lv/en/"
+          },
+          {
+            "text": "Tezaurs.lv",
+            "url": "https://tezaurs.lv/"
+          },
+          {
+            "text": "Latvian WordNet",
+            "url": "https://wordnet.ailab.lv"
+          },
+          {
+            "text": "Latvian National Corpora Collection",
+            "url": "http://www.korpuss.lv/en/"
+          }
+        ],
+        "text": "20.–25.06.2022.\nIMCS UL participates in the LREC 2022 conference\nLREC 2022 (13th Conference on Language Resources and Evaluation) is taking place in Marseille on June 20-25, 2022. LREC is the major event on Language Resources and Evaluation for Human Language Technologies. The Institute of Mathematics and Computer Science, University of Latvia, participates in the conference with three presentations.\nOn June 21, there will be a report on the Latvian Language Learner Corpus LaVA, which includes more than 1000 essays written by language learners studying at Latvian universities (corpus size – 190k words). By analyzing the mistakes of the language learners marked in the texts, a set of self-assessment exercise was created.\nOn June 22, we will present a poster about extending the Tezaurs.lv online dictionary with word sense synonyms and other semantic links, building a new lexico-semantic resource – Latvian WordNet.\nPoster presentation on the Latvian National Corpora Collection (LNCC) - a diverse collection of corpora representing both written and spoken language is planned on Midsummer's Day, June 23. All corpora of LNCC are annotated with a uniform morpho-syntactic annotation scheme, enabling federated search and consistent linguistics analysis in more than 20 corpora (1.3B tokens)."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Speech Matters",
+            "url": "https://www.folklore.ee/CEES/2022/akonve_e.htm"
+          }
+        ],
+        "text": "16.05.2022–20.05.2022\nEmīlija Mežale from LU HZF participated in the summer school \"Speech Matters\" in Como, Italy. The event focused on various issues related to the study of spoken language, including grammar, emphasis and gesture analysis, peculiarities of different community languages, reference, speech synthesis, and the basics of using the ELAN annotation tool."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Subjectivity and Intersubjectivity in Language and Culture",
+            "url": "https://www.folklore.ee/CEES/2022/akonve_e.htm"
+          }
+        ],
+        "text": "12.05.2022\nEmīlija Mežale from LU HZF took part in the conference \"Subjectivity and Intersubjectivity in Language and Culture\", organized by Tartu University and the Estonian Literary Museum. She presented on the topic of \"(Im)politeness of colloquial language features in Latvian and Finnish.\""
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Language and Culture in the Digital Age",
+            "url": "https://dhnb.eu/conferences/dhnb2022/"
+          }
+        ],
+        "text": "30.03.2022\nIlze Lokmane from LU HZF and Madara Stāde from LU MII participated in the section \"Language and Culture in the Digital Age\" at the 80th International Scientific Conference of the University of Latvia. They presented a lecture titled \"Latvian Lexical Network as a Novel Digital Language Processing Tool: Achievements and Prospects.\""
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Nordic and Baltic Digital Humanities Conference",
+            "url": "https://dhnb.eu/conferences/dhnb2022/"
+          }
+        ],
+        "text": "17.03.2022\nAndra Kalnača and Tatjana Pakalne from LU HZF participated in the 6th Nordic and Baltic Digital Humanities Conference (DHNB2022) at Uppsala University in Sweden. They presented on the topic of \"Assigning Meaning to Novel Productively Formed Complex Words in Actual Language Use: A Case of the Latvian Agentive Suffix -tāj-.\""
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Grammar and Corpus Studies",
+            "url": "https://conferences.lu.lv/event/158/"
+          }
+        ],
+        "text": "10.02.2022\nThe 80th International Scientific Conference of Latvian and General Linguistics was held at the University of Latvia took place. The conference featured a section on \"Grammar and Corpus Studies\" which was organized by project participants Andra Kalnača and Ilze Lokmane from the HZF LU. Participants from the project: Linda Lauze, Ilze Auziņa, Laura Rituma, Baiba Saulīte, Gunta Nespore-Bērzkalne, Lauma Pretkalniņa, Ilze Auziņa, Kristīne Levāne-Petrova, Roberts Darģis, Ilze Lokmane, Andra Kalnača, Tatjana Pakalne, and Emīlija Mežale. Altogether, the participants from the LATE project delivered eight presentations during the conference."
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "XXXII Scientific Readings",
+            "url": "https://lasijumi.du.lv/lv"
+          }
+        ],
+        "text": "27.-28.01.2022\nIlze Migla from LU LVI took part in the \"Baltic Languages: synchrony and diachrony\" section of the international scientific conference \"XXXII Scientific Readings.\" She presented on the topic of \"Lexeme putns (bird) in Latvian phraseology.\""
+      },
+      {
+        "type": "paragraph",
+        "text": "18.01.2022\nLATE kick-off meeting"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/05.jpg"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "korpuss.lv",
+            "url": "http://korpuss.lv"
+          },
+          {
+            "text": "https://www.clarin.lv/lv/clarin-latvija-seminari/63-praktiskais-seminars-par-par-korpuss-lv-vietne-pieejamajiem-korpusiem",
+            "url": "https://clarin.lv/lv/clarin-latvija-seminari/63-praktiskais-seminars-par-par-korpuss-lv-vietne-pieejamajiem-korpusiem"
+          }
+        ],
+        "text": "12.01.2022\nOnline hands-on workshop on korpuss.lv platform and searching the corpora, organized by the Institute of Mathematics and Computer Sciences of the University of Latvia in cooperation with CLARIN Latvia. Instructors: Ilze Auziņa and Baiba Saulīte.\nhttps://www.clarin.lv/lv/clarin-latvija-seminari/63-praktiskais-seminars-par-par-korpuss-lv-vietne-pieejamajiem-korpusiem"
+      },
+      {
+        "type": "section",
+        "text": "Information about the project"
+      },
+      {
+        "type": "paragraph",
+        "text": "The project \"Research on Modern Latvian Language and Development of Language Technology” is implemented within the framework of the National Research Programme \"Letonika – Fostering a Latvian and European Society\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "Project No: VPP-LETONIKA-2021/1-0006"
+      },
+      {
+        "type": "paragraph",
+        "text": "Implementation period: 20.12.2021–19.12.2024"
+      },
+      {
+        "type": "paragraph",
+        "text": "Project funding: 1 068 000 EUR"
+      },
+      {
+        "type": "paragraph",
+        "text": "Funded by: Latvian Council of Science of the Ministry of Education and Science"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "Institute of Mathematics and Computer Science of the University of Latvia",
+            "url": "https://www.lumii.lv/"
+          },
+          {
+            "text": "Latvian Language Institute of the University of Latvia",
+            "url": "https://lavi.lu.lv/en/home/"
+          },
+          {
+            "text": "Faculty of Humanities of the University of Latvia",
+            "url": "https://www.hzf.lu.lv/en/"
+          },
+          {
+            "text": "Institute of Literature, Folklore and Art of the University of Latvia",
+            "url": "http://lulfmi.lv/en/news"
+          },
+          {
+            "text": "Liepāja University",
+            "url": "https://www.liepu.lv/en"
+          }
+        ],
+        "text": "Project partners: Institute of Mathematics and Computer Science of the University of Latvia (leading partner), University of Latvia (Latvian Language Institute of the University of Latvia and Faculty of Humanities of the University of Latvia), Institute of Literature, Folklore and Art of the University of Latvia, Liepāja University"
+      },
+      {
+        "type": "paragraph",
+        "links": [
+          {
+            "text": "[email protected]",
+            "url": "https://www.digitalhumanities.lv/cdn-cgi/l/email-protection#fb979a8f9ebb978e969292d5978d"
+          }
+        ],
+        "text": "Contacts: [email protected]"
+      },
+      {
+        "type": "paragraph",
+        "text": "Project leader: Ilze Auziņa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Summary\nThe aim of the project is to advance research on the grammatical, lexical-semantic, phonetic and phonological system of the modern Latvian language, and Latvian sign language using data-driven methods, as well as to develop sustainable Latvian language resources and tools. In order to achieve the goal, the Latvian speech corpus, the pilot corpus of Latvian sign language will be developed, and Tezaurs.lv and “Dictionary of Contemporary Latvian” will be improved. Based on Latvian grammar studies, “Latvian Treebank” will be enhanced. These resources will be integrated into a single Latvian language research infrastructure, as well into the CLARIN-LV repository. During the project, a LATE platform for speech transcription and subtitling will be created."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/06.png"
+      },
+      {
+        "type": "paragraph",
+        "text": "Project's research group: 10 lead participants and 33 participants (including 14 student-participants)."
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/07.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "https://lzp.gov.lv/wp-content/uploads/2020/11/vienkarss_bez_laukuma_rgb_v_LV-41-copy-300x300.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/08.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/09.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/10.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/11.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/12.jpg"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/13.png"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/14.png"
+      },
+      {
+        "type": "section",
+        "text": "Project institutions"
+      },
+      {
+        "type": "image",
+        "alt": "",
+        "src": "/assets/project-details/en/late/15.png"
+      }
+    ]
+  }
+}

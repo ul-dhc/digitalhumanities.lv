@@ -1,0 +1,28 @@
+{
+  "lv": {
+    "number": 6,
+    "video": "ny2RPKbOQjA",
+    "title": "Latviešu seno burtveidolu digitalizācija",
+    "description": "Sērija veltīta latviešu vecās drukas, gotu burtu jeb fraktūras rakstības, vēsturei un digitalizācijai.",
+    "image": "/assets/digital-research-series/episode-06.jpg",
+    "status": "published",
+    "participants": [
+      "Pauls Daija",
+      "Anda Baklāne",
+      "Valdis Saulespurēns"
+    ]
+  },
+  "en": {
+    "number": 6,
+    "video": "ny2RPKbOQjA",
+    "title": "Digitization of Old Latvian Script",
+    "description": "This episode explores the history of the ancient Latvian script, Latvian Gothic or Fraktur writing styles, and the challenges surrounding its digitisation.",
+    "image": "/assets/digital-research-series/episode-06.jpg",
+    "status": "published",
+    "participants": [
+      "Pauls Daija",
+      "Anda Baklāne",
+      "Valdis Saulespurēns"
+    ]
+  }
+}

@@ -3,7 +3,7 @@ import { CalendarDays, Check, ExternalLink, Link2, Play, Search, Users } from '@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBackLink from './HomeBackLink.astro';
 import SheetMarkdown from './SheetMarkdown.astro';
-import seminarEntries from '../data/seminar-entries.json';
+import { seminarEntries } from '../data/editorial-content';
 
 type Language = 'lv' | 'en';
 interface Props { lang: Language; alternateUrl: string; }

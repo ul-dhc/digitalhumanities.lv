@@ -1,0 +1,26 @@
+{
+  "lv": {
+    "number": 1,
+    "video": "KuW8RXjXAkU",
+    "title": "Teksta datoranalīze un vizualizācija",
+    "description": "Šajā sērijā uzzini par teksta datoranalīzi un tā vizualizāciju.",
+    "image": "/assets/digital-research-series/episode-01.jpg",
+    "status": "published",
+    "participants": [
+      "Anda Baklāne",
+      "Valdis Saulespurēns"
+    ]
+  },
+  "en": {
+    "number": 1,
+    "video": "KuW8RXjXAkU",
+    "title": "Computer Analysis and Visualization of Text",
+    "description": "In this episode, learn about computer analysis of text and its visualisation.",
+    "image": "/assets/digital-research-series/episode-01.jpg",
+    "status": "published",
+    "participants": [
+      "Anda Baklāne",
+      "Valdis Saulespurēns"
+    ]
+  }
+}

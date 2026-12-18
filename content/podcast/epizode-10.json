@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 10,
+    "video": "O3UnS9Fm56M",
+    "title": "Datorlingvistikas aizsākumi Latvijā",
+    "description": "Atskats uz datorlingvistikas pirmsākumiem Latvijā, agrīno mašīntulkošanu, lingvistisko statistiku un latviešu publicistikas biežuma vārdnīcas tapšanu.",
+    "image": "/assets/podcast/episode-10.jpg",
+    "status": "published",
+    "guest": "Sarma Kļaviņa",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 10,
+    "video": "O3UnS9Fm56M",
+    "title": "The Beginnings of Computational Linguistics in Latvia",
+    "description": "A look back at the beginnings of computational linguistics in Latvia, early machine translation, linguistic statistics and the creation of a frequency dictionary of Latvian journalistic writing.",
+    "image": "/assets/podcast/episode-10.jpg",
+    "status": "published",
+    "guest": "Sarma Kļaviņa",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

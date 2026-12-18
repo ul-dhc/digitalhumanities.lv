@@ -1,0 +1,24 @@
+{
+  "lv": {
+    "number": 4,
+    "video": "lpz-hpCr-x4",
+    "title": "Sabiedriskā zinātne un DH",
+    "description": "Saruna par sabiedriskās zinātnes jēdzienu un situāciju Latvijā, akciju “Balsu talka”, pētnieku un līdzstrādnieku lomām un datu kvalitāti.",
+    "image": "/assets/podcast/episode-04.jpg",
+    "status": "published",
+    "guest": "Sanita Reinsone",
+    "host": "Haralds Matulis",
+    "support": ""
+  },
+  "en": {
+    "number": 4,
+    "video": "lpz-hpCr-x4",
+    "title": "Citizen Science and Digital Humanities",
+    "description": "A conversation about the concept and current state of citizen science in Latvia, the “Balsu talka” voice crowdsourcing campaign, the roles of researchers and contributors, and data quality.",
+    "image": "/assets/podcast/episode-04.jpg",
+    "status": "published",
+    "guest": "Sanita Reinsone",
+    "host": "Haralds Matulis",
+    "support": ""
+  }
+}

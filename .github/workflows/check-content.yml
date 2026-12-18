@@ -1,0 +1,25 @@
+name: Check content changes
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  content-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Validate content and build the site
+        uses: withastro/action@v6
+        env:
+          SITE_URL: https://digitalhumanities.lv
+          BASE_PATH: /
+        with:
+          node-version: 22
+          package-manager: pnpm@11.9.0
+      - name: Check publication rules
+        run: node --test scripts/*.test.mjs

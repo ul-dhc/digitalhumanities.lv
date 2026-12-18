@@ -1,0 +1,3560 @@
+{
+  "lv": {
+    "year": "2018",
+    "edition": "1st",
+    "dates": "17–20 July 2018",
+    "place": "Riga",
+    "theme": "Text Mining, Mapping and Visualization",
+    "image": "/assets/bssdh/2018.png",
+    "topics": [
+      "Corpus analysis",
+      "Computational stylistics",
+      "Data journalism",
+      "GIS",
+      "Data visualisation"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "",
+        "level": "h2",
+        "body": "\n                    <p></p><p><a href=\"https://www.digitalhumanities.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a><br><a href=\"../2018.html\">About </a>&nbsp; <a href=\"programme/index.html\">Programme</a>&nbsp;&nbsp;<a href=\"lectures-and-workshops/index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"how-to-apply/index.html\">How to apply </a>&nbsp; <a href=\"venue/index.html\">Venue</a>&nbsp;&nbsp;<a href=\"gallery/index.html\">Gallery</a></p>\n            \n\n                    <b>When</b>: 17 July - 20 July 2018<br><b>Where</b>: Riga, Latvia<br><b>Language</b>: English<br><b>Duration</b>: 4 days<br><b>Credits</b>: 3 ECTS<br><b>Fee: </b>50 EUR<p></p><hr><p>The very first Baltic Summer School of Digital Humanities (BSSDH 2018) offers an introductory crash-course to the text mining methods, use of digital tools and resources in humanities and social sciences.&nbsp;The programme is co-taught by an international team of researchers and practitioners of digital humanities and social sciences and is delivered in a form of lectures and practical workshops covering:<br>- corpus analysis<br>- computational stylistics<br>- data journalism<br>- GIS in the Humanities<br>- data visualization.<br><br></p><b>PARTICIPANTS</b><br><p></p><p>The Baltic Summer School of Digital Humanities is aimed at students and researchers of humanities and social sciences, library and archives professionals.&nbsp;There are no prerequisites for participation, as the&nbsp;course does not require any background in DH computing. The working language of the summer school is English.</p><p>After successful completion of the summer course, students will be awarded 3 ECTS by the University of Latvia.<br><br></p><p><b>REGISTRATION FEE</b></p><p>Registration fee for all participants is 50 EUR. It should be paid during the registration from May 2 to June 30 (see <a href=\"https://www.digitalhumanities.lv/bssdh2018/how-to-apply/\" target=\"_blank\" rel=\"noopener\">How to apply</a>).&nbsp;Registration fee includes&nbsp;access to all workshops, lectures, receptions, plus refreshments according to the programme.&nbsp;Participants will need to cover their own lunch and accommodation expenses.<br><br></p><p><b>ORGANIZERS</b><br></p><p>BSSDH 2018 is organized by&nbsp;joint&nbsp;effort of the&nbsp;<a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\"> National Library of Latvia</a>,&nbsp;<a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\"> Institute of Literature, Folklore and Art </a>&nbsp;(University of Latvia),&nbsp;<a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\"> Faculty of Social Sciences </a>&nbsp;and&nbsp;<a href=\"http://hzf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities</a>&nbsp;of the University of Latvia.&nbsp;</p><p><br></p><p><b>CONTACT US</b><br></p><p>Coordinator Anda Baklāne<br><a href=\"mailto:anda.baklane@lnb.lv\">anda.baklane@lnb.lv</a><br><a href=\"tel:+371%2029%20143%20299\"> +371&nbsp;29&nbsp;143&nbsp;299 </a><br>&nbsp;</p><p><b>SUPPORTERS</b></p>"
+      },
+      {
+        "heading": "Netherlands embassy in Riga",
+        "level": "h3",
+        "body": ""
+      },
+      {
+        "heading": "State Culture Capital Foundation&nbsp;",
+        "level": "h3",
+        "body": ""
+      },
+      {
+        "heading": "Company Datorzinibu Centrs",
+        "level": "h3",
+        "body": "\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><a href=\"https://www.digitalhumanities.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a><br><a href=\"../index.html\">About </a>&nbsp;&nbsp;<a href=\"index.html\">Programme</a>&nbsp;&nbsp;<a href=\"../lectures-and-workshops/index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"../how-to-apply/index.html\">How to apply </a>&nbsp;&nbsp;<a href=\"../venue/index.html\">Venue</a>&nbsp;&nbsp;<a href=\"../gallery/index.html\">Gallery</a><br></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b><br></b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<h1>PROGRAMME&nbsp;</h1>"
+      },
+      {
+        "type": "text",
+        "body": "<p>17–20 JULY&nbsp;</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>NATIONAL LIBRARY OF LATVIA, MUKUSALAS STR. 3, CONFERENCE CENTRE (LEVEL -1), ROOM A</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;July 16</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.00 – 18.00 &nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration, technical support&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 17</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;8.30 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.30 – 09.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Opening",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.50 – 11.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Keynote</b> <i>Liina Lindström, Kristel Uiboaed</i>\n<br>&nbsp;<b>Digital Humanities and Small Languages: Expectations\nand Reality\n</b><br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;11.35 – 12.35 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Fredrik Norén</i>\n<br><b>&nbsp;Geography and the Pope: Exploring Digital Tools and\nthe Papal Documents 2013–2016</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;12.35 – 13.35 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Rimvydas Laužikas\n</i><br><b>&nbsp;GIS Application for Understanding of Historical Space:\nA Case Study of the Dubingiai Micro-region in Lithuania</b>\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>&nbsp;Workshop 1</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Nika Aleksejeva\n</i><br>&nbsp;<b>Data Visualisation Basics </b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;14.20 – 15.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lecture 1\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;16.05 – 17.35 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;17.35 – 18.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;18.30&nbsp;–&nbsp;20.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Reception<br>&nbsp;11th floor",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 18</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;9.00 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 2</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Ilze Auziņa, Baiba Saulīte&nbsp;</i><br>&nbsp;<b>Introduction to Corpus Linguistics</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.30 – 11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lecture 2\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;11.15 – 12.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;15.20 – 17.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Kārlis Dagilis\n</i><br>&nbsp;<b>Data Journalism: USA’s Experience</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 19</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;9.00 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 3/4</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Jan Rybicki\n</i><br>&nbsp;<b>Stylometry Day in Riga</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.30 – 11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lecture 3/4\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;11.15 – 12.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 3 (stylo)\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 3 (stylo)\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;15.15 – 16.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 4 (Gephi)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;16.45 – 18.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 4 (Gephi)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 20</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;9.00 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 5</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>&nbsp;Pim van Bree, Geert Kessels</i>\n<br>&nbsp;<b>Nodegoat Data Modelling Workshop</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.30 – 11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lecture 5\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;11.15 – 12.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 5<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 5<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 30 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;15.30 – 17.00 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Elīna Lange Ionatamishvili\n</i><br>&nbsp;<b>Analysing Online Content: How Can We Tell if it is the\nReal Thing?</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;17.10 – 18.00 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Summer school closing",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "",
+        "level": "h2",
+        "body": "\n                    <p></p><p><a href=\"http://dhlv.mozello.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a></p><a href=\"../../2018.html\">About</a>&nbsp;&nbsp;<a href=\"../programme.html\">Programme</a>&nbsp;&nbsp;<a href=\"index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"../how-to-apply/index.html\">How to apply</a>&nbsp;&nbsp;<a href=\"../venue/index.html\">Venue</a>&nbsp;&nbsp;<a href=\"../gallery/index.html\">Gallery</a><br><p></p><p><b><br></b></p><p></p>\n            \n\n                    Keynote<br><b>Digital Humanities and Small Languages: Expectations and Reality</b><br>"
+      },
+      {
+        "heading": "Liina Lindström&nbsp;",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Kristel Uiboaed",
+        "level": "h2",
+        "body": "July 17, 9.50 - 11.20 (1 hr 30 min)\n            \n\n                    <p><b>SUMMARY:</b> Digital humanities are gradually becoming an inseparable part of all branches of humanities research. Methods used in other fields are increasingly implemented in humanities, and new methods are constantly being developed. On the one hand, this is a natural development in interdisciplinary research but on the other hand it is an inevitable outcome of the availability of massive data in the humanities already in digital form. Using digital data presupposes digital methods and skills to handle this data. This creates new opportunities for more versatile research and opens the humanities to greater collaboration with other fields. Objectively, this should suffice to enforce these positive trends in humanities research. However, there are constant obstacles in doing so. Technical skills and know-how for working with data are still generally not part of humanities curricula. Methods and tools developed in other fields cannot always be directly transferred to solving research questions in the humanities and often need to be adapted before implementation. &nbsp;Additional problems may rise when the data comes from poorly-resourced and less studied language. Tools developed for English, for example, cannot be directly transferred to languages with more complex morphology. Furthermore, there are fewer people working in the field and the workload cannot always be distributed as needed, i.e. the researcher should do everything by her/himself. This imposes a restriction on research topics that can be exhaustively studied.<br></p>\n\n<p>In this presentation we discuss\nproblems that are common to digital humanities research, concentrating on\ncharacteristics of research in small and complex languages like Estonian. We\nintroduce data and tools we have implemented in our DH projects at the&nbsp;University\nof Tartu and give an overview of obstacles and problems we have faced in this\nprocess. As our background is in linguistics, we mostly discuss linguistic data and language technology tools. In the end\nwe summarize the main problems and provide some solutions to improve DH\nresearch and mutually lucrative interdisciplinary collaboration.</p><p></p><p><b>Liina Lindström</b> is an associate professor\nof Estonian language at the <a href=\"https://www.ut.ee/en\" target=\"_blank\" rel=\"noopener\">University of Tartu</a>. She has studied Estonian word\norder, syntax of spoken Estonian as well as syntax of Estonian dialects, using linguistic\ncorpora. She has leaded a compilation and annotation of the Corpus of Estonian\nDialects, which is a huge collection of spoken dialect data in digital form.\nMore recently, she has been in charge of developing possibilities to teach and\nlearn digital humanities at the University of Tartu.</p>\n            \n\n                    <b>Geography and the Pope: Exploring Digital Tools and the Papal Documents 2013–2016</b><br>"
+      },
+      {
+        "heading": "Fredrik Norén",
+        "level": "h2",
+        "body": "July 17, 11.35 – 12.35 (1 hr)\n            \n\n                    <b>SUMMARY:</b> This is a method-oriented presentation of a work in progress that seeks to explore what an atlas of the popes would look like. How can geography and the Vatican be studied together through texts? Can one study places in texts to map latent meanings of political and religious ambitions, and anticipate evolving trends? Is spatial analysis a way to better understand a closed institution such as the Holy See? The Vatican is often associated with conservative stability. The papacy has, after all, managed to prevail while states and supranational organizations have come and gone. At the same time, the Vatican has shown remarkable capacity to gradually adapt to scientific paradigms as well as a changing world. What happens when a new pope is elected to the Office of Peter? How does the perception of places change? Does the relationship between cities, countries, and regions constitute fixed patterns, or are these geographical structures evolving as a new pope is elected?<br>The basis of the analysis is all English translated papal documents from Benedict XVI (2005–2013) and Francis (2013–), retrieved from the <a href=\"http://www.vatican.va/holy_father/index.htm\" target=\"_blank\" rel=\"noopener\">Vatican web page</a>. The presentation emphasizes the methodological process as a way to explore geography in text. More specifically, it uses different digital methods and tool to study geographical dimensions of the papal collection. For this purpose, the presentation will discuss methods such as named entity recognition, network clustering, topic modeling, and word embedding.<p></p>Starting in 2014, <b>Fredrik Norén</b> is a doctoral student in media and communication studies, geared towards media history and digital humanities. He has an academic background in film studies and political science from Lund University (2004-2011). After graduation, Norén was employed as a trainee in a program for future leaders and special advisors for the municipal sector, after which he worked as a project manager for the municipality of Klippan (2011-2014).<p></p>\n            \n\n                    <b>GIS application for understanding of historical space: a case study of the Dubingiai micro-region in Lithuania</b><br>"
+      },
+      {
+        "heading": "Rimvydas Laužikas",
+        "level": "h2",
+        "body": "July 17, 12.35 – 13.35 (1 hr)\n            \n\n                    <b>SUMMARY:</b> Understanding space and time is the basic structure for investigating past societies, but our modern geographical knowledge, geographical stereotypes, scientific meta-theories, and historical narratives are powerful firewalls that can get in the way of retrieval, interpretation and reuse of spatial information from historical documents. The article will introduce the GIS application &nbsp;possibilities for understanding of basic concepts of mapping medieval and renaissance territories, borders, micro-regions, and administrative regions, and theoretical approaches to symbolic-iconographic interpretations of medieval and renaissance maps. This paper is based on an interdisciplinary case study of investigations of historical spatiality in the Dubingiai micro-region (near Vilnius, Lithuania) as part of “The Beginnings of Lithuanian Statehood According to the Exploration of Dubingiai micro-region (1st to 15th centuries)” research project.<br><p></p><b>Rimvydas Laužikas</b> is a Professor of digital Social Science and Humanities and the Head of&nbsp;<a href=\"http://www.kf.vu.lt/en/structure/institutes/department-of-museology\" target=\"_blank\" rel=\"noopener\">Department of Museology in the Faculty of Communication of Vilnius University</a>. His education is in the interdisciplinary SSH fields of educational sciences, archaeology and communication and information sciences.&nbsp;Rimvydas’s&nbsp;research interests cover medieval and early modern archaeology, digital SSH, information and communication of cultural heritage, and the history of gastronomy. He has been actively involved in national projects in the fields of his interests and has also participated in several international projects, and been active in international organizations, networks and working groups (such as COST&nbsp;ARKWORK, Digital&nbsp;preservation&nbsp;Europe, Connecting Archaeology and Architecture to Europeana, Local content in a Europeana cloud, Europeana Food and Drink). He has written numerous articles on the archaeology of XV-XVIII century Lithuanian church and manors, using computers in SSH, digitisation, information and communication of cultural heritage, standardization, museology, and history of gastronomy.\n            \n\n                    <b>Data journalism: USA’s experience</b><br>"
+      },
+      {
+        "heading": "Kārlis Dagilis",
+        "level": "h2",
+        "body": "July 18, 15.20 - 16.50 (1 hr 30 min)\n            \n\n                    <p><b>SUMMARY: </b>Some say that there are no bigger lies than statistics. However, for journalists whose main task is to seek the truth numbers are everything. Diving deep into complex data sets can help find a story or reveal a problem otherwise well hidden. While investigative journalists in the United States have been using open data sets for decades, it is now more than ever this method takes a significant role in producing groundbreaking stories about our life in the digital world. Moreover, it has exceeded the borders of journalism or communication science. &nbsp;Nowadays it is a highly interdisciplinary field, impossible to imagine without computer science.<br></p>This lecture will focus on data journalism academic experience at The University of Maryland, give a broader look at data journalism today in the United States and reveal experience working with The Washington Post to uncover Russia's interference into U.S. presidential elections.<br><p><b>Karlis Dagilis</b> is a lecturer in Radio Journalism at the <a href=\"https://www.lu.lv/eng/\" target=\"_blank\" rel=\"noopener\">University of Latvia</a>. For more than 17 years he has been working as a journalist for Latvian national broadcasting organizations Latvijas Radio (LR) and Latvijas Televīzija (LTV). Karlis is also a founder of multimedia radio station for youth Pieci.lv. During his Hubert H. Humphrey fellowship program in 2016/2017, he did extensive studies of data journalism at The University of Maryland, which has one of the leading journalism colleges in United States. Furthermore, he collaborated with the Pulitzer Prize winning journalist Dana Priest from The Washington Post to shed the light of Russia's interference into U.S. presidential elections. As of fall 2018, Karlis will start his PhD studies at The Philip Merrill College of journalism.<br></p>\n            \n\n                    <b>Analysing Online Content: How Can We Tell if it is the Real Thing?</b><br>"
+      },
+      {
+        "heading": "Elīna Lange-Ionatamišvili",
+        "level": "h2",
+        "body": "July 20, 15.30 - 17.00 (1 hr 30 min)\n            \n\n                    <b>SUMMARY:</b> Authenticity of online content is one of the most discussed topics these days, in particular due to rapid technological developments. &nbsp;New technology allows for cheap and widely accessible ways of creating fake discourse and channelling it to audiences without geographic limitations. During this lecture you will get an insight into the work of the NATO Strategic Communications Centre of Excellence on detecting human and robotic activity in creating fake discourse online, including methods to identify organised human trolling, robotic activity mimicking human activity and experimenting with new possibilities to manipulate video material with the purpose of impersonation.<br><p><b>Elīna Lange-Ionatamišvili</b> is a Senior Expert at the NATO Strategic Communications Centre of Excellence (NATO StratCom COE) in Riga, Latvia. She holds MA in Communications Science (2006) and has spent large part of her career working for the Ministry of Defence of Latvia and NATO. Large part of Elīna’s work at the NATO StratCom COE is related to the analysis of Russia’s information confrontation in the context of the new generation warfare and on strategic communications terminology. She is also a Trainer on Behavioural Dynamics Institute’s Target Audience Analysis Methodology.<br></p>\n            \n\n                    <b>Workshop 1. Data visualisation basics</b><br>"
+      },
+      {
+        "heading": "Nika Aleksejeva",
+        "level": "h2",
+        "body": "<p>July 17, 14.20 - 18.20 (3 hr 45 min)<br></p>\n            \n\n                    <b>SUMMARY:</b> The workshop aims to share practical skills of visualizing data in most common cases. It will be achieved by mixing theoretical claims with practical assignments that will help to deal with a final project of a day. The workshop will map out the diverse world of visual communication and pin-point data visualization in it. The main emphasis of the workshop is put on a skill to choose the most appropriate data visualization format or a chart type for a case. It largely depends on the communication goal and the nature of a data set, therefore basic skills of working with data tables will be requested. The workshop will also share some tips and tricks for making successful data-driven story. The practical work during the workshop will focus on data visualization decision-making based on a data set and intended communication goal for a target audience. Depending on participants’ preferences, the actual data visualization can be done with one of digital tools suggested by the trainer or on paper. The expected outcome of the workshop is an evaluation of the final data visualization projects and lessons learned during the workshop.<br><b>Nika Aleksejeva</b> is a data visualization and data journalism trainer. Her workshops cover data storytelling, data visualization and functional information design. Nika has over 10 years of experience in mass media and communication. Her professional background&nbsp;is&nbsp;journalism. After working at a Latvian business magazine Kapitāls, she joined Infogram, a popular data visualization service that empowers non-designers to create beautiful data visualizations. In 2014, she launched an international Infogram Ambassador Network that united about 100 data enthusiasts all over the world. In 2016, she became a School of Data fellow, with a mission to share data literacy and skills to present data-driven stories with European journalists.&nbsp;Currently&nbsp;she works to empower Latvian society with basic data literacy and data visualisation skills at School of Data Latvia.<br>\n            \n\n                    <b>Workshop 2. Introduction to Corpus Linguistics</b><br>"
+      },
+      {
+        "heading": "Ilze Auziņa&nbsp;",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Baiba Saulīte",
+        "level": "h2",
+        "body": "July 18, 9.30 - 15.00 (4 hr 30 min)\n            \n\n                    <b>SUMMARY:</b>&nbsp;This course will introduce summer school participants to language corpora and demonstrate the use of corpus linguistics in the humanities.&nbsp;Following issues are to be discussed:&nbsp;<ul><li>The history of corpus linguistics&nbsp;<br></li><li>Definition and content of a corpus<br></li><li>Types of text corpora (general, specialized, monolingual, parallel, text, speech etc.)<br></li><li>Quantitative data<br></li><li>Corpora and computational linguistics<br></li></ul>We will develop practical skills for extracting, annotating, and analysing corpus data of various kinds, including:<ul><li>The use of corpora for different purposes<br></li><li>Corpus queries and regular expressions<br></li><li>Freely available corpora tools<br></li><li>Morphologically annotated corpora (part of speech analysis and tagging of a corpus)<br></li><li>Searching in morphologically annotated corpora<br></li></ul>The course includes both theory and practice of corpus-based linguistic research.In order to analyze a corpus and search for certain words or phrases a specific corpus software is necessary. Therefore, the students will be introduced to several corpora tools - concordancers, that are freely available, for example, Antconc.<p><b>Ilze Auziņa</b>, PhD, is a leading researcher at the <a href=\"http://lumii.lv/?lang=en\" target=\"_blank\" rel=\"noopener\">Institute of Mathematics and Computer Science</a>, University of Latvia. Ilze is Latvian linguist, defended her PhD thesis on computational phonology investigating syllable structure, grapheme-phoneme correspondences, phonotactics of Latvian. She co-authored “The grammar on modern Latvian” on phonetics and phonology. Ilze has more than 20 years experience in phonological un phonetic analysis of Latvian. Ilze also has an experience in the speech data processing and analysis, development of speech synthesis system and automatic phonetic transcription system. She has carried out several specialized corpora development projects (as the project coordinator and the leading researcher), for example, The Corpus of the Transcripts of the Saeima’s (Parliament of Latvia) Sessions, An annotated longitudinal Latvian children's speech corpus, The Latvian Speech Recognition Corpus. </p><p><b>Baiba Saulīte</b>, PhD, is a leading researcher at the <a href=\"http://lumii.lv/?lang=en\" target=\"_blank\" rel=\"noopener\">Institute of Mathematics and Computer Science</a>, University of Latvia. Baiba is Latvian linguist, defended her PhD thesis on word order and information structure in Latvian. She co-authored “The grammar on modern Latvian” on syntax and information structure. Baiba has over 10 years experience in morphological, syntactic and semantic analysis of Latvian. Her research in computational linguistics focuses on multi-layered semantically annotated language resources for Latvian (anchored in widely acknowledged multilingual representations like AMR, PropBank, FrameNet, Universal Dependencies, etc.) needed for natural language processing. She is currently working on the analysis of deverbal derivatives in Latvian.<br></p>\n            \n\n                    <b>Workshops 3/4.&nbsp;Stylometry Day in Riga</b><br>"
+      },
+      {
+        "heading": "Jan Rybicki",
+        "level": "h2",
+        "body": "July 19, 9.30 - 18.15 (7 hr. 30 min)\n            \n\n                    <b>SUMMARY:</b> “Stylometry Day in Riga” is aimed at introducing participants to the field of computational stylistics. An introductory lecture in the morning will show the main tenets and methods of the field, together with examples of research in authorship attribution and distant reading. In the following hands-on workshop, the participants will be acquainted with stylo, a package for the statistical programming environment R; this package is a way to avoid R’s steep learning curve so that humanists can easily perform advanced quantitative analyses of texts. While stylo has its own built-in visualization tools, the second part of the workshop will also introduce gephi, a piece of network analysis software. In the afternoon session, the participants will be able to perform their first own analyses on their own collections of texts or on those provided for them, beginning with inputting electronic texts through tokenization, distance measure calculation, cluster analysis, all the way to various modes of visualization. No programming skills are required!<br><p>If the participants wish to work on their own computers, they are strongly recommended to download and install R and gephi (and check if they are functioning correctly on their computers).</p><p></p><ol><li>R: <a href=\"https://cran.r-project.org/\" target=\"_blank\" rel=\"noopener\">cran.r-project.org/</a><br></li><li>Gephi: <a href=\"https://gephi.org/\" target=\"_blank\" rel=\"noopener\">gephi.org/</a><br></li><li>Download link for sample text collection for first analysis: <a href=\"http://1drv.ms/u/s!AjWxtkrEXCa7hPVFz9Aw1AKGsNrvkA\" target=\"_blank\" rel=\"noopener\">https://1drv.ms</a><br></li></ol><p></p><p>If the participants plan to try out the new methods on their own texts, these should be in plain text (.txt) format, UTF-8 encoded. Preferably, the file names should follow the pattern: author_title_date.txt (keep the underscores). It makes sense to bring texts by at least five authors, at least two texts each (from short story to novel or full piece of drama) – but the more the merrier.</p><p></p>Dr.&nbsp;<b>Jan Rybicki</b> is Assistant Professor at the&nbsp;<a href=\"http://www.ifa.filg.uj.edu.pl/en_US/jednostka\" target=\"_blank\" rel=\"noopener\">Institute of English Studies of the Jagiellonian University</a>&nbsp;in Kraków, Poland. With a background in literary translation and comparative literature, he now mostly deals with distant reading, stylometry and authorship attribution, and some of his studies in the latter field, namely on Harper Lee and Elena Ferrante, have made headlines in the media. His latest publications range from a distant reading of Polish literature: \"Pierwszy&nbsp;rzut&nbsp;oka&nbsp;na&nbsp;stylometryczną mapę&nbsp;literatury&nbsp;polskiej,\" (Teksty Drugie, 2014) and \"A Second Glance at a Stylometric Map of Polish Literature\" (Forum&nbsp;poetyki, 2017); through a new outlook on the sermons of the American Great Awakening: \"Is God Really Angry at Sinners? A Stylometric Study of Jonathan Edwards's Representations of God,\" (2017, with Michał Choiński); to a study of gender in English literature: \"Vive la différence: Tracing the (Authorial) Gender Signal by Multivariate Analysis of Word Frequencies” (Digital Scholarship in the Humanities, 2016). Together with Maciej Eder and Mike, Kestemont, he is a co-author of&nbsp;stylo, the stylometric package for R (\"Stylometry with R: A Package for Computational Text Analysis,\" R Journal, 2016).\n            \n\n                    <b>Workshop 5. nodegoat Data Modelling Workshop<br></b>"
+      },
+      {
+        "heading": "Pim van Bree&nbsp;",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Geert Kessels (LAB1100)",
+        "level": "h2",
+        "body": "July 20, 9.30 - 15.00 (4 hr 30 min)\n            \n\n                    <p><b>SUMMARY: </b>A well thought-out database for digital history projects allows for various modes of analysis, visualisation, and interconnectivity. Each database with historical data requires a thorough understanding of the underlying conceptual data model and logical data model. Moreover, the interface at hand has to be scrutinised as well. This workshop will deal with the following three distinct levels of any data modelling process:<br>1. Creating a conceptual data model<br>What are the types of information that can be identified in the research process, and how do they relate to one another?<br>2. Creating a logical data model<br>How will different kinds of information be stored and how to deal with vague / ambiguous / uncertain / contradictory / unique / irregular data?<br>3. Using a database application<br>Which options does the database application offer and how can the conceptualised data model best be implemented?<br>During the workshop, we will first focus on getting a good understanding of these three distinct levels and explore how these levels inform each other. After this, participants will be able to create/refine a data model of their own and learn how to implement this in <a href=\"http://nodegoat.net/\" target=\"_blank\" rel=\"noopener\">nodegoat</a>.<br>Requirements<br>No prior knowledge is required to attend this workshop. Participants are required to bring their own laptop to the workshop. No new software has to be installed, as you only need to use a (modern) web-browser.</p><p><b><a href=\"https://lab1100.com/\" target=\"_blank\" rel=\"noopener\">LAB1100</a> </b>is a research and development firm established in <a href=\"https://twitter.com/LAB1100/status/135730435027255296\" target=\"_blank\" rel=\"noopener\">2011</a> by Pim van Bree and Geert Kessels. Their joint skill set in new media, history, and software development allows them to conceptualise and develop complex software applications. Working together with universities, research institutes, and musea, LAB1100 has built the digital research platform <a href=\"http://nodegoat.net/\" target=\"_blank\" rel=\"noopener\"> nodegoat </a> and produces interactive data visualisations.</p><p><b>Pim van Bree</b> received his MA in New Media and Digital Culture at the University of Amsterdam. He graduated with a thesis on the actor network of transnational online dating, investigating the crossroads between the local, national, global, and the online assemblage. His work experience in the field of new media: digital strategist at Tribal DDB Amsterdam and software developer at KIWA.</p><p><b>Geert Kessels</b> received his BA in History from Radboud University Nijmegen and completed the research master program in History at the University of Amsterdam. He graduated with a thesis on the influences of German Idealism on the Slovak romantic intellectual Ľudovit Štúr. During his studies he completed an internship at the Study Platform on Interlocking Nationalisms and worked as a project manager for EUROCLIO - The European Association of History Educators.</p>\n            "
+      }
+    ],
+    "venue": "\n                    <p></p><p><a href=\"https://www.digitalhumanities.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a></p><a href=\"../index.html\">About </a>&nbsp; <a href=\"../programme.html\">Programme</a>&nbsp;&nbsp;<a href=\"../lectures-and-workshops/index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"../how-to-apply/index.html\">How to apply </a>&nbsp; <a href=\"index.html\">Venue</a>&nbsp;&nbsp;<a href=\"../gallery/index.html\">Gallery</a><p></p><p><b><br></b></p><p><br></p><p></p><h1>THE VENUE</h1>The Summer School will take place in the building of the <a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a> (Mūkusalas street 3, Riga) where the <a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a> (University of Latvia) is also located.<br><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as large congresses, conferences, workshops, concerts, presentations, receptions and other. The entire building – all the reading rooms, event spaces and services – is accessible to all visitors, also to people with special needs, including those with reduced mobility. Visually impaired and blind people may be accompanied by their guide dogs.</p><p><br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.15 EUR (single journey), 2.30 EUR (1h ticket) and 5.00 EUR (24h ticket).</p>\n            ",
+    "registration": "\n                    <p></p><p><a href=\"https://www.digitalhumanities.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a><br><a href=\"../../2018.html\">About </a>&nbsp;&nbsp;<a href=\"../programme.html\"> Programme</a>&nbsp;&nbsp;<a href=\"../lectures-and-workshops/index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"index.html\">How to apply </a>&nbsp; <a href=\"../venue/index.html\">Venue</a>&nbsp;&nbsp;<a href=\"../gallery/index.html\">Gallery</a><br>&nbsp;</p><h1>HOW TO APPLY</h1><p>21/06/2018</p><p><b>Registration is closed!</b></p><p><b>&nbsp;</b><br>15/06/2018</p><p><b>Last places available! Contact <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a> for further information!</b></p><p><b><br></b></p><hr><p><b>Step 1: Pre-registration (April 16 - May 1)&nbsp;</b></p><p>Pre-register your interest for the Baltic Summer School of Digital Humanities 2018 below! You will be first to receive registration information!&nbsp;<br>If the number of applications exceeds the maximum number of available places (max. 40 participants for workshops), the preference will be given according to the pre-registration order.&nbsp;&nbsp;<br></p><p>Pre-registration is finished now!</p><p><b>Step 2: Registration (after May 2)<br></b></p><p>Registration is open from May 2 to June 30.&nbsp; Information on how to register is sent to pre-registered participants on May 2.</p><p>Should you have any questions, please, contact Anda Baklāne <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>.</p>\n            ",
+    "gallery": [
+      {
+        "src": "/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/967ceaa8d5-IMG_1128-14d2b94c.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/82865b536c-IMG_1147-91755eb0.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/86c8f5df51-IMG_1156-fc9ef143.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/25966bc0ca-IMG_1158-191e119a.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/4dfe1aae83-IMG_1160-56a8ac5f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/f16b2b0af7-IMG_1162-773944ba.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/d963857e0f-IMG_1167-1cfeff2c.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/5f5def22b7-IMG_1172-f18ab267.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/81b617ba7f-IMG_1174-88a79b14.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/19666b177c-IMG_1175-e0c0dafe.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/adb9cd2880-IMG_1176-8200cf30.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/947b3ed465-IMG_1178-f7f687a1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/8a218f4aa4-IMG_1185-0f8a7449.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/c17329c1d5-IMG_1187-af8b47ca.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ea48aa819f-IMG_1193-8dd647c5.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/d365786b62-IMG_1199-17466ae1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/50a0c83471-IMG_1207-52f5a726.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/b22750d715-IMG_1211-aaacca39.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/2ab0e0fc8f-IMG_1212-baf22071.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/fd9a1b1ac7-IMG_1213-c5551c63.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a313012cee-IMG_1214-89f996dc.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/53f660177e-IMG_1217-ba03be5b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/7c616d05c8-IMG_1218-3c05adb1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ce11debb87-IMG_1220-d5eedfce.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/796797997b-IMG_1232-a034b2b9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/5002f165e6-IMG_1234-1b61a970.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0f7983729e-IMG_1236-fd81cc32.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/eaebf2cae5-IMG_1238-2a5305ed.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/29cbebae24-IMG_1240-19a78514.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6cf30ce9c6-IMG_1241-20b41994.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a51fe57351-IMG_1243-3a11e188.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ccc81a5f80-IMG_1245-d8e06824.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/df9ceb9005-IMG_1248-42ed9792.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/7666a3a852-IMG_1254-5ecd5dfb.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/b6a64b6d8b-IMG_1257-6ea74b64.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/fa5b64354d-IMG_1260-3bbd8716.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/16228ce335-IMG_1263-30af0f93.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/77194a2888-IMG_1264-d5271589.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/89d3310557-IMG_1266-97beedd5.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/924a89148c-IMG_1267-c69f5396.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/2aa13321b9-IMG_1269-a1aaa3a1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/d5ef7a502b-IMG_1272-734e5a05.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/96099595a0-IMG_1277-794c89c6.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/b4db5b3173-IMG_1279-96fc5943.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ce71baf348-IMG_1280-e0b38b85.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/53bd011826-IMG_1282-8d87561b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/9ec5facd1d-IMG_1283-6462f25a.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ba7ce23e23-IMG_1284-6b542110.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/5df442d496-IMG_1286-1561f4d8.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/877427f5ce-IMG_1290-3b5f676b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/9aaa04a0de-IMG_1291-c9eab0d6.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/50ac7a1baf-IMG_1295-9b48833e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/76b3983798-IMG_1297-cb311b27.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6432604e5d-IMG_1312-2ce79ce8.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/cf35b19063-IMG_1314-62c064fa.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a54aef8974-IMG_1317-389abd97.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/bd44a531fd-IMG_1318-e266821f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6474f15cbf-IMG_1319-89744232.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/38346e6c95-IMG_1320-cfc07c63.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/397f40c580-IMG_1321-af3520d4.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/060450733d-IMG_1323-cd9bd742.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/f5e532c1ec-IMG_1326-aff602f1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/dad886ad2a-IMG_1327-5437712b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/c518f9cd34-IMG_1328-f75ce5c4.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/61afa86581-IMG_1332-3b6ada51.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/46cb9a4098-IMG_1334-7ee71b4e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/427368044b-IMG_1337-0fa199f9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/695103bdb2-IMG_1338-8facae94.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/83c487d95d-IMG_1340-12f870e7.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/813683159a-IMG_1343-f11391c7.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a83a08a6d9-IMG_1345-bbeb96ae.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0e30322f53-IMG_1351-af7c9b8a.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0752b0f019-IMG_1353-9763b522.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ffa011d0ec-IMG_1356-5cad146c.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/c8cfb7c8da-IMG_1357-52c7df7b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/628bdf8480-IMG_1359-726ab7b9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/697add404a-IMG_1360-afb6628f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6c248f6c24-IMG_1361-f57c5b36.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/1621c9cd3c-IMG_1363-92e7b0f5.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a62e9a31bf-IMG_1364-9e624c5a.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/83e8d21383-IMG_1365-b50b9772.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/df8cfefbe4-IMG_1368-81a7537c.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0a9790e180-IMG_1369-8e6a9649.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/11e0a1aa6a-IMG_1371-56a4098e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/bcb14e0428-IMG_1373-ec24d751.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/10a38df904-IMG_1374-0b98c77e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/adfa65d96f-IMG_1376-17dcb314.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/bbd4b31d5c-IMG_1379-95656e8f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/64690078c2-IMG_1381-c3f0eb47.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      }
+    ],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  },
+  "en": {
+    "year": "2018",
+    "edition": "1st",
+    "dates": "17–20 July 2018",
+    "place": "Riga",
+    "theme": "Text Mining, Mapping and Visualization",
+    "image": "/assets/bssdh/2018.png",
+    "topics": [
+      "Corpus analysis",
+      "Computational stylistics",
+      "Data journalism",
+      "GIS",
+      "Data visualisation"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "",
+        "level": "h2",
+        "body": "\n                    <p></p><p><a href=\"https://www.digitalhumanities.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a><br><a href=\"../2018.html\">About </a>&nbsp; <a href=\"programme/index.html\">Programme</a>&nbsp;&nbsp;<a href=\"lectures-and-workshops/index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"how-to-apply/index.html\">How to apply </a>&nbsp; <a href=\"venue/index.html\">Venue</a>&nbsp;&nbsp;<a href=\"gallery/index.html\">Gallery</a></p>\n            \n\n                    <b>When</b>: 17 July - 20 July 2018<br><b>Where</b>: Riga, Latvia<br><b>Language</b>: English<br><b>Duration</b>: 4 days<br><b>Credits</b>: 3 ECTS<br><b>Fee: </b>50 EUR<p></p><hr><p>The very first Baltic Summer School of Digital Humanities (BSSDH 2018) offers an introductory crash-course to the text mining methods, use of digital tools and resources in humanities and social sciences.&nbsp;The programme is co-taught by an international team of researchers and practitioners of digital humanities and social sciences and is delivered in a form of lectures and practical workshops covering:<br>- corpus analysis<br>- computational stylistics<br>- data journalism<br>- GIS in the Humanities<br>- data visualization.<br><br></p><b>PARTICIPANTS</b><br><p></p><p>The Baltic Summer School of Digital Humanities is aimed at students and researchers of humanities and social sciences, library and archives professionals.&nbsp;There are no prerequisites for participation, as the&nbsp;course does not require any background in DH computing. The working language of the summer school is English.</p><p>After successful completion of the summer course, students will be awarded 3 ECTS by the University of Latvia.<br><br></p><p><b>REGISTRATION FEE</b></p><p>Registration fee for all participants is 50 EUR. It should be paid during the registration from May 2 to June 30 (see <a href=\"https://www.digitalhumanities.lv/bssdh2018/how-to-apply/\" target=\"_blank\" rel=\"noopener\">How to apply</a>).&nbsp;Registration fee includes&nbsp;access to all workshops, lectures, receptions, plus refreshments according to the programme.&nbsp;Participants will need to cover their own lunch and accommodation expenses.<br><br></p><p><b>ORGANIZERS</b><br></p><p>BSSDH 2018 is organized by&nbsp;joint&nbsp;effort of the&nbsp;<a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\"> National Library of Latvia</a>,&nbsp;<a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\"> Institute of Literature, Folklore and Art </a>&nbsp;(University of Latvia),&nbsp;<a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\"> Faculty of Social Sciences </a>&nbsp;and&nbsp;<a href=\"http://hzf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities</a>&nbsp;of the University of Latvia.&nbsp;</p><p><br></p><p><b>CONTACT US</b><br></p><p>Coordinator Anda Baklāne<br><a href=\"mailto:anda.baklane@lnb.lv\">anda.baklane@lnb.lv</a><br><a href=\"tel:+371%2029%20143%20299\"> +371&nbsp;29&nbsp;143&nbsp;299 </a><br>&nbsp;</p><p><b>SUPPORTERS</b></p>"
+      },
+      {
+        "heading": "Netherlands embassy in Riga",
+        "level": "h3",
+        "body": ""
+      },
+      {
+        "heading": "State Culture Capital Foundation&nbsp;",
+        "level": "h3",
+        "body": ""
+      },
+      {
+        "heading": "Company Datorzinibu Centrs",
+        "level": "h3",
+        "body": "\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><a href=\"https://www.digitalhumanities.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a><br><a href=\"../index.html\">About </a>&nbsp;&nbsp;<a href=\"index.html\">Programme</a>&nbsp;&nbsp;<a href=\"../lectures-and-workshops/index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"../how-to-apply/index.html\">How to apply </a>&nbsp;&nbsp;<a href=\"../venue/index.html\">Venue</a>&nbsp;&nbsp;<a href=\"../gallery/index.html\">Gallery</a><br></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b><br></b></p>"
+      },
+      {
+        "type": "text",
+        "body": "<h1>PROGRAMME&nbsp;</h1>"
+      },
+      {
+        "type": "text",
+        "body": "<p>17–20 JULY&nbsp;</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p>NATIONAL LIBRARY OF LATVIA, MUKUSALAS STR. 3, CONFERENCE CENTRE (LEVEL -1), ROOM A</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;July 16</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.00 – 18.00 &nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration, technical support&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 17</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;8.30 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.30 – 09.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Opening",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.50 – 11.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Keynote</b> <i>Liina Lindström, Kristel Uiboaed</i>\n<br>&nbsp;<b>Digital Humanities and Small Languages: Expectations\nand Reality\n</b><br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;11.35 – 12.35 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Fredrik Norén</i>\n<br><b>&nbsp;Geography and the Pope: Exploring Digital Tools and\nthe Papal Documents 2013–2016</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;12.35 – 13.35 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Rimvydas Laužikas\n</i><br><b>&nbsp;GIS Application for Understanding of Historical Space:\nA Case Study of the Dubingiai Micro-region in Lithuania</b>\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>&nbsp;Workshop 1</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Nika Aleksejeva\n</i><br>&nbsp;<b>Data Visualisation Basics </b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;14.20 – 15.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lecture 1\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;16.05 – 17.35 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;17.35 – 18.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;18.30&nbsp;–&nbsp;20.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Reception<br>&nbsp;11th floor",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 18</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;9.00 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 2</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Ilze Auziņa, Baiba Saulīte&nbsp;</i><br>&nbsp;<b>Introduction to Corpus Linguistics</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.30 – 11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lecture 2\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;11.15 – 12.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;15.20 – 17.10",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Kārlis Dagilis\n</i><br>&nbsp;<b>Data Journalism: USA’s Experience</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 19</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;9.00 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 3/4</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Jan Rybicki\n</i><br>&nbsp;<b>Stylometry Day in Riga</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.30 – 11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lecture 3/4\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;11.15 – 12.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 3 (stylo)\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 3 (stylo)\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;15.15 – 16.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 4 (Gephi)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;16.45 – 18.15",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 4 (Gephi)",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;<b>July 20</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;9.00 – 9.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 5</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i>&nbsp;Pim van Bree, Geert Kessels</i>\n<br>&nbsp;<b>Nodegoat Data Modelling Workshop</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;09.30 – 11.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lecture 5\n<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 15 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;11.15 – 12.45",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 5<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lunch 45 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 5<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 30 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;15.30 – 17.00 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<i>Elīna Lange Ionatamishvili\n</i><br>&nbsp;<b>Analysing Online Content: How Can We Tell if it is the\nReal Thing?</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;17.10 – 18.00 ",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Summer school closing",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "",
+        "level": "h2",
+        "body": "\n                    <p></p><p><a href=\"http://dhlv.mozello.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a></p><a href=\"../../2018.html\">About</a>&nbsp;&nbsp;<a href=\"../programme.html\">Programme</a>&nbsp;&nbsp;<a href=\"index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"../how-to-apply/index.html\">How to apply</a>&nbsp;&nbsp;<a href=\"../venue/index.html\">Venue</a>&nbsp;&nbsp;<a href=\"../gallery/index.html\">Gallery</a><br><p></p><p><b><br></b></p><p></p>\n            \n\n                    Keynote<br><b>Digital Humanities and Small Languages: Expectations and Reality</b><br>"
+      },
+      {
+        "heading": "Liina Lindström&nbsp;",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Kristel Uiboaed",
+        "level": "h2",
+        "body": "July 17, 9.50 - 11.20 (1 hr 30 min)\n            \n\n                    <p><b>SUMMARY:</b> Digital humanities are gradually becoming an inseparable part of all branches of humanities research. Methods used in other fields are increasingly implemented in humanities, and new methods are constantly being developed. On the one hand, this is a natural development in interdisciplinary research but on the other hand it is an inevitable outcome of the availability of massive data in the humanities already in digital form. Using digital data presupposes digital methods and skills to handle this data. This creates new opportunities for more versatile research and opens the humanities to greater collaboration with other fields. Objectively, this should suffice to enforce these positive trends in humanities research. However, there are constant obstacles in doing so. Technical skills and know-how for working with data are still generally not part of humanities curricula. Methods and tools developed in other fields cannot always be directly transferred to solving research questions in the humanities and often need to be adapted before implementation. &nbsp;Additional problems may rise when the data comes from poorly-resourced and less studied language. Tools developed for English, for example, cannot be directly transferred to languages with more complex morphology. Furthermore, there are fewer people working in the field and the workload cannot always be distributed as needed, i.e. the researcher should do everything by her/himself. This imposes a restriction on research topics that can be exhaustively studied.<br></p>\n\n<p>In this presentation we discuss\nproblems that are common to digital humanities research, concentrating on\ncharacteristics of research in small and complex languages like Estonian. We\nintroduce data and tools we have implemented in our DH projects at the&nbsp;University\nof Tartu and give an overview of obstacles and problems we have faced in this\nprocess. As our background is in linguistics, we mostly discuss linguistic data and language technology tools. In the end\nwe summarize the main problems and provide some solutions to improve DH\nresearch and mutually lucrative interdisciplinary collaboration.</p><p></p><p><b>Liina Lindström</b> is an associate professor\nof Estonian language at the <a href=\"https://www.ut.ee/en\" target=\"_blank\" rel=\"noopener\">University of Tartu</a>. She has studied Estonian word\norder, syntax of spoken Estonian as well as syntax of Estonian dialects, using linguistic\ncorpora. She has leaded a compilation and annotation of the Corpus of Estonian\nDialects, which is a huge collection of spoken dialect data in digital form.\nMore recently, she has been in charge of developing possibilities to teach and\nlearn digital humanities at the University of Tartu.</p>\n            \n\n                    <b>Geography and the Pope: Exploring Digital Tools and the Papal Documents 2013–2016</b><br>"
+      },
+      {
+        "heading": "Fredrik Norén",
+        "level": "h2",
+        "body": "July 17, 11.35 – 12.35 (1 hr)\n            \n\n                    <b>SUMMARY:</b> This is a method-oriented presentation of a work in progress that seeks to explore what an atlas of the popes would look like. How can geography and the Vatican be studied together through texts? Can one study places in texts to map latent meanings of political and religious ambitions, and anticipate evolving trends? Is spatial analysis a way to better understand a closed institution such as the Holy See? The Vatican is often associated with conservative stability. The papacy has, after all, managed to prevail while states and supranational organizations have come and gone. At the same time, the Vatican has shown remarkable capacity to gradually adapt to scientific paradigms as well as a changing world. What happens when a new pope is elected to the Office of Peter? How does the perception of places change? Does the relationship between cities, countries, and regions constitute fixed patterns, or are these geographical structures evolving as a new pope is elected?<br>The basis of the analysis is all English translated papal documents from Benedict XVI (2005–2013) and Francis (2013–), retrieved from the <a href=\"http://www.vatican.va/holy_father/index.htm\" target=\"_blank\" rel=\"noopener\">Vatican web page</a>. The presentation emphasizes the methodological process as a way to explore geography in text. More specifically, it uses different digital methods and tool to study geographical dimensions of the papal collection. For this purpose, the presentation will discuss methods such as named entity recognition, network clustering, topic modeling, and word embedding.<p></p>Starting in 2014, <b>Fredrik Norén</b> is a doctoral student in media and communication studies, geared towards media history and digital humanities. He has an academic background in film studies and political science from Lund University (2004-2011). After graduation, Norén was employed as a trainee in a program for future leaders and special advisors for the municipal sector, after which he worked as a project manager for the municipality of Klippan (2011-2014).<p></p>\n            \n\n                    <b>GIS application for understanding of historical space: a case study of the Dubingiai micro-region in Lithuania</b><br>"
+      },
+      {
+        "heading": "Rimvydas Laužikas",
+        "level": "h2",
+        "body": "July 17, 12.35 – 13.35 (1 hr)\n            \n\n                    <b>SUMMARY:</b> Understanding space and time is the basic structure for investigating past societies, but our modern geographical knowledge, geographical stereotypes, scientific meta-theories, and historical narratives are powerful firewalls that can get in the way of retrieval, interpretation and reuse of spatial information from historical documents. The article will introduce the GIS application &nbsp;possibilities for understanding of basic concepts of mapping medieval and renaissance territories, borders, micro-regions, and administrative regions, and theoretical approaches to symbolic-iconographic interpretations of medieval and renaissance maps. This paper is based on an interdisciplinary case study of investigations of historical spatiality in the Dubingiai micro-region (near Vilnius, Lithuania) as part of “The Beginnings of Lithuanian Statehood According to the Exploration of Dubingiai micro-region (1st to 15th centuries)” research project.<br><p></p><b>Rimvydas Laužikas</b> is a Professor of digital Social Science and Humanities and the Head of&nbsp;<a href=\"http://www.kf.vu.lt/en/structure/institutes/department-of-museology\" target=\"_blank\" rel=\"noopener\">Department of Museology in the Faculty of Communication of Vilnius University</a>. His education is in the interdisciplinary SSH fields of educational sciences, archaeology and communication and information sciences.&nbsp;Rimvydas’s&nbsp;research interests cover medieval and early modern archaeology, digital SSH, information and communication of cultural heritage, and the history of gastronomy. He has been actively involved in national projects in the fields of his interests and has also participated in several international projects, and been active in international organizations, networks and working groups (such as COST&nbsp;ARKWORK, Digital&nbsp;preservation&nbsp;Europe, Connecting Archaeology and Architecture to Europeana, Local content in a Europeana cloud, Europeana Food and Drink). He has written numerous articles on the archaeology of XV-XVIII century Lithuanian church and manors, using computers in SSH, digitisation, information and communication of cultural heritage, standardization, museology, and history of gastronomy.\n            \n\n                    <b>Data journalism: USA’s experience</b><br>"
+      },
+      {
+        "heading": "Kārlis Dagilis",
+        "level": "h2",
+        "body": "July 18, 15.20 - 16.50 (1 hr 30 min)\n            \n\n                    <p><b>SUMMARY: </b>Some say that there are no bigger lies than statistics. However, for journalists whose main task is to seek the truth numbers are everything. Diving deep into complex data sets can help find a story or reveal a problem otherwise well hidden. While investigative journalists in the United States have been using open data sets for decades, it is now more than ever this method takes a significant role in producing groundbreaking stories about our life in the digital world. Moreover, it has exceeded the borders of journalism or communication science. &nbsp;Nowadays it is a highly interdisciplinary field, impossible to imagine without computer science.<br></p>This lecture will focus on data journalism academic experience at The University of Maryland, give a broader look at data journalism today in the United States and reveal experience working with The Washington Post to uncover Russia's interference into U.S. presidential elections.<br><p><b>Karlis Dagilis</b> is a lecturer in Radio Journalism at the <a href=\"https://www.lu.lv/eng/\" target=\"_blank\" rel=\"noopener\">University of Latvia</a>. For more than 17 years he has been working as a journalist for Latvian national broadcasting organizations Latvijas Radio (LR) and Latvijas Televīzija (LTV). Karlis is also a founder of multimedia radio station for youth Pieci.lv. During his Hubert H. Humphrey fellowship program in 2016/2017, he did extensive studies of data journalism at The University of Maryland, which has one of the leading journalism colleges in United States. Furthermore, he collaborated with the Pulitzer Prize winning journalist Dana Priest from The Washington Post to shed the light of Russia's interference into U.S. presidential elections. As of fall 2018, Karlis will start his PhD studies at The Philip Merrill College of journalism.<br></p>\n            \n\n                    <b>Analysing Online Content: How Can We Tell if it is the Real Thing?</b><br>"
+      },
+      {
+        "heading": "Elīna Lange-Ionatamišvili",
+        "level": "h2",
+        "body": "July 20, 15.30 - 17.00 (1 hr 30 min)\n            \n\n                    <b>SUMMARY:</b> Authenticity of online content is one of the most discussed topics these days, in particular due to rapid technological developments. &nbsp;New technology allows for cheap and widely accessible ways of creating fake discourse and channelling it to audiences without geographic limitations. During this lecture you will get an insight into the work of the NATO Strategic Communications Centre of Excellence on detecting human and robotic activity in creating fake discourse online, including methods to identify organised human trolling, robotic activity mimicking human activity and experimenting with new possibilities to manipulate video material with the purpose of impersonation.<br><p><b>Elīna Lange-Ionatamišvili</b> is a Senior Expert at the NATO Strategic Communications Centre of Excellence (NATO StratCom COE) in Riga, Latvia. She holds MA in Communications Science (2006) and has spent large part of her career working for the Ministry of Defence of Latvia and NATO. Large part of Elīna’s work at the NATO StratCom COE is related to the analysis of Russia’s information confrontation in the context of the new generation warfare and on strategic communications terminology. She is also a Trainer on Behavioural Dynamics Institute’s Target Audience Analysis Methodology.<br></p>\n            \n\n                    <b>Workshop 1. Data visualisation basics</b><br>"
+      },
+      {
+        "heading": "Nika Aleksejeva",
+        "level": "h2",
+        "body": "<p>July 17, 14.20 - 18.20 (3 hr 45 min)<br></p>\n            \n\n                    <b>SUMMARY:</b> The workshop aims to share practical skills of visualizing data in most common cases. It will be achieved by mixing theoretical claims with practical assignments that will help to deal with a final project of a day. The workshop will map out the diverse world of visual communication and pin-point data visualization in it. The main emphasis of the workshop is put on a skill to choose the most appropriate data visualization format or a chart type for a case. It largely depends on the communication goal and the nature of a data set, therefore basic skills of working with data tables will be requested. The workshop will also share some tips and tricks for making successful data-driven story. The practical work during the workshop will focus on data visualization decision-making based on a data set and intended communication goal for a target audience. Depending on participants’ preferences, the actual data visualization can be done with one of digital tools suggested by the trainer or on paper. The expected outcome of the workshop is an evaluation of the final data visualization projects and lessons learned during the workshop.<br><b>Nika Aleksejeva</b> is a data visualization and data journalism trainer. Her workshops cover data storytelling, data visualization and functional information design. Nika has over 10 years of experience in mass media and communication. Her professional background&nbsp;is&nbsp;journalism. After working at a Latvian business magazine Kapitāls, she joined Infogram, a popular data visualization service that empowers non-designers to create beautiful data visualizations. In 2014, she launched an international Infogram Ambassador Network that united about 100 data enthusiasts all over the world. In 2016, she became a School of Data fellow, with a mission to share data literacy and skills to present data-driven stories with European journalists.&nbsp;Currently&nbsp;she works to empower Latvian society with basic data literacy and data visualisation skills at School of Data Latvia.<br>\n            \n\n                    <b>Workshop 2. Introduction to Corpus Linguistics</b><br>"
+      },
+      {
+        "heading": "Ilze Auziņa&nbsp;",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Baiba Saulīte",
+        "level": "h2",
+        "body": "July 18, 9.30 - 15.00 (4 hr 30 min)\n            \n\n                    <b>SUMMARY:</b>&nbsp;This course will introduce summer school participants to language corpora and demonstrate the use of corpus linguistics in the humanities.&nbsp;Following issues are to be discussed:&nbsp;<ul><li>The history of corpus linguistics&nbsp;<br></li><li>Definition and content of a corpus<br></li><li>Types of text corpora (general, specialized, monolingual, parallel, text, speech etc.)<br></li><li>Quantitative data<br></li><li>Corpora and computational linguistics<br></li></ul>We will develop practical skills for extracting, annotating, and analysing corpus data of various kinds, including:<ul><li>The use of corpora for different purposes<br></li><li>Corpus queries and regular expressions<br></li><li>Freely available corpora tools<br></li><li>Morphologically annotated corpora (part of speech analysis and tagging of a corpus)<br></li><li>Searching in morphologically annotated corpora<br></li></ul>The course includes both theory and practice of corpus-based linguistic research.In order to analyze a corpus and search for certain words or phrases a specific corpus software is necessary. Therefore, the students will be introduced to several corpora tools - concordancers, that are freely available, for example, Antconc.<p><b>Ilze Auziņa</b>, PhD, is a leading researcher at the <a href=\"http://lumii.lv/?lang=en\" target=\"_blank\" rel=\"noopener\">Institute of Mathematics and Computer Science</a>, University of Latvia. Ilze is Latvian linguist, defended her PhD thesis on computational phonology investigating syllable structure, grapheme-phoneme correspondences, phonotactics of Latvian. She co-authored “The grammar on modern Latvian” on phonetics and phonology. Ilze has more than 20 years experience in phonological un phonetic analysis of Latvian. Ilze also has an experience in the speech data processing and analysis, development of speech synthesis system and automatic phonetic transcription system. She has carried out several specialized corpora development projects (as the project coordinator and the leading researcher), for example, The Corpus of the Transcripts of the Saeima’s (Parliament of Latvia) Sessions, An annotated longitudinal Latvian children's speech corpus, The Latvian Speech Recognition Corpus. </p><p><b>Baiba Saulīte</b>, PhD, is a leading researcher at the <a href=\"http://lumii.lv/?lang=en\" target=\"_blank\" rel=\"noopener\">Institute of Mathematics and Computer Science</a>, University of Latvia. Baiba is Latvian linguist, defended her PhD thesis on word order and information structure in Latvian. She co-authored “The grammar on modern Latvian” on syntax and information structure. Baiba has over 10 years experience in morphological, syntactic and semantic analysis of Latvian. Her research in computational linguistics focuses on multi-layered semantically annotated language resources for Latvian (anchored in widely acknowledged multilingual representations like AMR, PropBank, FrameNet, Universal Dependencies, etc.) needed for natural language processing. She is currently working on the analysis of deverbal derivatives in Latvian.<br></p>\n            \n\n                    <b>Workshops 3/4.&nbsp;Stylometry Day in Riga</b><br>"
+      },
+      {
+        "heading": "Jan Rybicki",
+        "level": "h2",
+        "body": "July 19, 9.30 - 18.15 (7 hr. 30 min)\n            \n\n                    <b>SUMMARY:</b> “Stylometry Day in Riga” is aimed at introducing participants to the field of computational stylistics. An introductory lecture in the morning will show the main tenets and methods of the field, together with examples of research in authorship attribution and distant reading. In the following hands-on workshop, the participants will be acquainted with stylo, a package for the statistical programming environment R; this package is a way to avoid R’s steep learning curve so that humanists can easily perform advanced quantitative analyses of texts. While stylo has its own built-in visualization tools, the second part of the workshop will also introduce gephi, a piece of network analysis software. In the afternoon session, the participants will be able to perform their first own analyses on their own collections of texts or on those provided for them, beginning with inputting electronic texts through tokenization, distance measure calculation, cluster analysis, all the way to various modes of visualization. No programming skills are required!<br><p>If the participants wish to work on their own computers, they are strongly recommended to download and install R and gephi (and check if they are functioning correctly on their computers).</p><p></p><ol><li>R: <a href=\"https://cran.r-project.org/\" target=\"_blank\" rel=\"noopener\">cran.r-project.org/</a><br></li><li>Gephi: <a href=\"https://gephi.org/\" target=\"_blank\" rel=\"noopener\">gephi.org/</a><br></li><li>Download link for sample text collection for first analysis: <a href=\"http://1drv.ms/u/s!AjWxtkrEXCa7hPVFz9Aw1AKGsNrvkA\" target=\"_blank\" rel=\"noopener\">https://1drv.ms</a><br></li></ol><p></p><p>If the participants plan to try out the new methods on their own texts, these should be in plain text (.txt) format, UTF-8 encoded. Preferably, the file names should follow the pattern: author_title_date.txt (keep the underscores). It makes sense to bring texts by at least five authors, at least two texts each (from short story to novel or full piece of drama) – but the more the merrier.</p><p></p>Dr.&nbsp;<b>Jan Rybicki</b> is Assistant Professor at the&nbsp;<a href=\"http://www.ifa.filg.uj.edu.pl/en_US/jednostka\" target=\"_blank\" rel=\"noopener\">Institute of English Studies of the Jagiellonian University</a>&nbsp;in Kraków, Poland. With a background in literary translation and comparative literature, he now mostly deals with distant reading, stylometry and authorship attribution, and some of his studies in the latter field, namely on Harper Lee and Elena Ferrante, have made headlines in the media. His latest publications range from a distant reading of Polish literature: \"Pierwszy&nbsp;rzut&nbsp;oka&nbsp;na&nbsp;stylometryczną mapę&nbsp;literatury&nbsp;polskiej,\" (Teksty Drugie, 2014) and \"A Second Glance at a Stylometric Map of Polish Literature\" (Forum&nbsp;poetyki, 2017); through a new outlook on the sermons of the American Great Awakening: \"Is God Really Angry at Sinners? A Stylometric Study of Jonathan Edwards's Representations of God,\" (2017, with Michał Choiński); to a study of gender in English literature: \"Vive la différence: Tracing the (Authorial) Gender Signal by Multivariate Analysis of Word Frequencies” (Digital Scholarship in the Humanities, 2016). Together with Maciej Eder and Mike, Kestemont, he is a co-author of&nbsp;stylo, the stylometric package for R (\"Stylometry with R: A Package for Computational Text Analysis,\" R Journal, 2016).\n            \n\n                    <b>Workshop 5. nodegoat Data Modelling Workshop<br></b>"
+      },
+      {
+        "heading": "Pim van Bree&nbsp;",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "Geert Kessels (LAB1100)",
+        "level": "h2",
+        "body": "July 20, 9.30 - 15.00 (4 hr 30 min)\n            \n\n                    <p><b>SUMMARY: </b>A well thought-out database for digital history projects allows for various modes of analysis, visualisation, and interconnectivity. Each database with historical data requires a thorough understanding of the underlying conceptual data model and logical data model. Moreover, the interface at hand has to be scrutinised as well. This workshop will deal with the following three distinct levels of any data modelling process:<br>1. Creating a conceptual data model<br>What are the types of information that can be identified in the research process, and how do they relate to one another?<br>2. Creating a logical data model<br>How will different kinds of information be stored and how to deal with vague / ambiguous / uncertain / contradictory / unique / irregular data?<br>3. Using a database application<br>Which options does the database application offer and how can the conceptualised data model best be implemented?<br>During the workshop, we will first focus on getting a good understanding of these three distinct levels and explore how these levels inform each other. After this, participants will be able to create/refine a data model of their own and learn how to implement this in <a href=\"http://nodegoat.net/\" target=\"_blank\" rel=\"noopener\">nodegoat</a>.<br>Requirements<br>No prior knowledge is required to attend this workshop. Participants are required to bring their own laptop to the workshop. No new software has to be installed, as you only need to use a (modern) web-browser.</p><p><b><a href=\"https://lab1100.com/\" target=\"_blank\" rel=\"noopener\">LAB1100</a> </b>is a research and development firm established in <a href=\"https://twitter.com/LAB1100/status/135730435027255296\" target=\"_blank\" rel=\"noopener\">2011</a> by Pim van Bree and Geert Kessels. Their joint skill set in new media, history, and software development allows them to conceptualise and develop complex software applications. Working together with universities, research institutes, and musea, LAB1100 has built the digital research platform <a href=\"http://nodegoat.net/\" target=\"_blank\" rel=\"noopener\"> nodegoat </a> and produces interactive data visualisations.</p><p><b>Pim van Bree</b> received his MA in New Media and Digital Culture at the University of Amsterdam. He graduated with a thesis on the actor network of transnational online dating, investigating the crossroads between the local, national, global, and the online assemblage. His work experience in the field of new media: digital strategist at Tribal DDB Amsterdam and software developer at KIWA.</p><p><b>Geert Kessels</b> received his BA in History from Radboud University Nijmegen and completed the research master program in History at the University of Amsterdam. He graduated with a thesis on the influences of German Idealism on the Slovak romantic intellectual Ľudovit Štúr. During his studies he completed an internship at the Study Platform on Interlocking Nationalisms and worked as a project manager for EUROCLIO - The European Association of History Educators.</p>\n            "
+      }
+    ],
+    "venue": "\n                    <p></p><p><a href=\"https://www.digitalhumanities.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a></p><a href=\"../index.html\">About </a>&nbsp; <a href=\"../programme.html\">Programme</a>&nbsp;&nbsp;<a href=\"../lectures-and-workshops/index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"../how-to-apply/index.html\">How to apply </a>&nbsp; <a href=\"index.html\">Venue</a>&nbsp;&nbsp;<a href=\"../gallery/index.html\">Gallery</a><p></p><p><b><br></b></p><p><br></p><p></p><h1>THE VENUE</h1>The Summer School will take place in the building of the <a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a> (Mūkusalas street 3, Riga) where the <a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a> (University of Latvia) is also located.<br><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as large congresses, conferences, workshops, concerts, presentations, receptions and other. The entire building – all the reading rooms, event spaces and services – is accessible to all visitors, also to people with special needs, including those with reduced mobility. Visually impaired and blind people may be accompanied by their guide dogs.</p><p><br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.15 EUR (single journey), 2.30 EUR (1h ticket) and 5.00 EUR (24h ticket).</p>\n            ",
+    "registration": "\n                    <p></p><p><a href=\"https://www.digitalhumanities.lv/bssdh2018/\" target=\"_blank\" rel=\"noopener\"><img src=\"/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png\" alt=\"\"></a><br><a href=\"../../2018.html\">About </a>&nbsp;&nbsp;<a href=\"../programme.html\"> Programme</a>&nbsp;&nbsp;<a href=\"../lectures-and-workshops/index.html\">Lectures and workshops</a>&nbsp;&nbsp;<a href=\"index.html\">How to apply </a>&nbsp; <a href=\"../venue/index.html\">Venue</a>&nbsp;&nbsp;<a href=\"../gallery/index.html\">Gallery</a><br>&nbsp;</p><h1>HOW TO APPLY</h1><p>21/06/2018</p><p><b>Registration is closed!</b></p><p><b>&nbsp;</b><br>15/06/2018</p><p><b>Last places available! Contact <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a> for further information!</b></p><p><b><br></b></p><hr><p><b>Step 1: Pre-registration (April 16 - May 1)&nbsp;</b></p><p>Pre-register your interest for the Baltic Summer School of Digital Humanities 2018 below! You will be first to receive registration information!&nbsp;<br>If the number of applications exceeds the maximum number of available places (max. 40 participants for workshops), the preference will be given according to the pre-registration order.&nbsp;&nbsp;<br></p><p>Pre-registration is finished now!</p><p><b>Step 2: Registration (after May 2)<br></b></p><p>Registration is open from May 2 to June 30.&nbsp; Information on how to register is sent to pre-registered participants on May 2.</p><p>Should you have any questions, please, contact Anda Baklāne <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>.</p>\n            ",
+    "gallery": [
+      {
+        "src": "/assets/bssdh/legacy/fe2a8ed35c-BSSDH2018b.png",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/967ceaa8d5-IMG_1128-14d2b94c.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/82865b536c-IMG_1147-91755eb0.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/86c8f5df51-IMG_1156-fc9ef143.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/25966bc0ca-IMG_1158-191e119a.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/4dfe1aae83-IMG_1160-56a8ac5f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/f16b2b0af7-IMG_1162-773944ba.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/d963857e0f-IMG_1167-1cfeff2c.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/5f5def22b7-IMG_1172-f18ab267.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/81b617ba7f-IMG_1174-88a79b14.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/19666b177c-IMG_1175-e0c0dafe.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/adb9cd2880-IMG_1176-8200cf30.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/947b3ed465-IMG_1178-f7f687a1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/8a218f4aa4-IMG_1185-0f8a7449.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/c17329c1d5-IMG_1187-af8b47ca.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ea48aa819f-IMG_1193-8dd647c5.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/d365786b62-IMG_1199-17466ae1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/50a0c83471-IMG_1207-52f5a726.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/b22750d715-IMG_1211-aaacca39.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/2ab0e0fc8f-IMG_1212-baf22071.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/fd9a1b1ac7-IMG_1213-c5551c63.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a313012cee-IMG_1214-89f996dc.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/53f660177e-IMG_1217-ba03be5b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/7c616d05c8-IMG_1218-3c05adb1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ce11debb87-IMG_1220-d5eedfce.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/796797997b-IMG_1232-a034b2b9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/5002f165e6-IMG_1234-1b61a970.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0f7983729e-IMG_1236-fd81cc32.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/eaebf2cae5-IMG_1238-2a5305ed.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/29cbebae24-IMG_1240-19a78514.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6cf30ce9c6-IMG_1241-20b41994.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a51fe57351-IMG_1243-3a11e188.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ccc81a5f80-IMG_1245-d8e06824.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/df9ceb9005-IMG_1248-42ed9792.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/7666a3a852-IMG_1254-5ecd5dfb.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/b6a64b6d8b-IMG_1257-6ea74b64.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/fa5b64354d-IMG_1260-3bbd8716.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/16228ce335-IMG_1263-30af0f93.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/77194a2888-IMG_1264-d5271589.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/89d3310557-IMG_1266-97beedd5.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/924a89148c-IMG_1267-c69f5396.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/2aa13321b9-IMG_1269-a1aaa3a1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/d5ef7a502b-IMG_1272-734e5a05.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/96099595a0-IMG_1277-794c89c6.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/b4db5b3173-IMG_1279-96fc5943.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ce71baf348-IMG_1280-e0b38b85.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/53bd011826-IMG_1282-8d87561b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/9ec5facd1d-IMG_1283-6462f25a.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ba7ce23e23-IMG_1284-6b542110.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/5df442d496-IMG_1286-1561f4d8.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/877427f5ce-IMG_1290-3b5f676b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/9aaa04a0de-IMG_1291-c9eab0d6.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/50ac7a1baf-IMG_1295-9b48833e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/76b3983798-IMG_1297-cb311b27.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6432604e5d-IMG_1312-2ce79ce8.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/cf35b19063-IMG_1314-62c064fa.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a54aef8974-IMG_1317-389abd97.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/bd44a531fd-IMG_1318-e266821f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6474f15cbf-IMG_1319-89744232.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/38346e6c95-IMG_1320-cfc07c63.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/397f40c580-IMG_1321-af3520d4.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/060450733d-IMG_1323-cd9bd742.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/f5e532c1ec-IMG_1326-aff602f1.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/dad886ad2a-IMG_1327-5437712b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/c518f9cd34-IMG_1328-f75ce5c4.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/61afa86581-IMG_1332-3b6ada51.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/46cb9a4098-IMG_1334-7ee71b4e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/427368044b-IMG_1337-0fa199f9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/695103bdb2-IMG_1338-8facae94.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/83c487d95d-IMG_1340-12f870e7.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/813683159a-IMG_1343-f11391c7.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a83a08a6d9-IMG_1345-bbeb96ae.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0e30322f53-IMG_1351-af7c9b8a.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0752b0f019-IMG_1353-9763b522.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/ffa011d0ec-IMG_1356-5cad146c.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/c8cfb7c8da-IMG_1357-52c7df7b.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/628bdf8480-IMG_1359-726ab7b9.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/697add404a-IMG_1360-afb6628f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/6c248f6c24-IMG_1361-f57c5b36.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/1621c9cd3c-IMG_1363-92e7b0f5.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/a62e9a31bf-IMG_1364-9e624c5a.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/83e8d21383-IMG_1365-b50b9772.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/df8cfefbe4-IMG_1368-81a7537c.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/0a9790e180-IMG_1369-8e6a9649.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/11e0a1aa6a-IMG_1371-56a4098e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/bcb14e0428-IMG_1373-ec24d751.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/10a38df904-IMG_1374-0b98c77e.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/adfa65d96f-IMG_1376-17dcb314.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/bbd4b31d5c-IMG_1379-95656e8f.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      },
+      {
+        "src": "/assets/bssdh/legacy/64690078c2-IMG_1381-c3f0eb47.webp",
+        "alt": "",
+        "href": "",
+        "width": "",
+        "height": ""
+      }
+    ],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  }
+}

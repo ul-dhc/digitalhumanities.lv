@@ -1,0 +1,2488 @@
+{
+  "lv": {
+    "year": "2022",
+    "edition": "4th",
+    "dates": "26–29 July 2022",
+    "place": "National Library of Latvia and online",
+    "theme": "Essentials of News Data Mining",
+    "image": "/assets/bssdh/2022.jpg",
+    "topics": [
+      "News data mining",
+      "Python and R",
+      "Web harvesting",
+      "Network visualisation"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b>Baltic Summer School of Digital Humanities\n</b><i><b>Essentials of News </b></i><i><b>Data Mining</b></i></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <b>When</b>: 26 July - 29 July\n2022<b>Where</b>: Riga, National Library of Latvia and Online\n<b>Language</b>: English<b>Duration</b>: 4 days<b>Credits</b>: 3 ECTS<b>Fee</b>: Free of charge\n<p></p><hr><p></p>\n\n\n<p>Welcome to the\nannual Baltic Summer School of Digital Humanities (BSSDH 2022)!<br>This year’s\nprogramme offers must-have introductory courses for digital humanists and\ndigital social scientists who wish to come to grips with programming,\ncollecting web data, and visualization. The course is co-taught by an\ninternational team of researchers and practitioners of digital humanities and\ndigital social sciences coming from Latvia, Estonia, Finland, Luxembourg, and\nCanada. As always, this will be a great opportunity to meet colleagues and\nmentors from other countries and explore different perspectives!</p><p></p><p><b>The programme includes workshops and lectures in:</b></p><p></p><ul><li>programming\n     with Python</li></ul><ul><li>programming\n     with R</li></ul><ul><li>collecting\n     structured web data</li></ul><ul><li>text\n     mining</li></ul><ul><li>working\n     with non-English texts</li></ul><ul><li>analyzing\n     digital historical news sources</li></ul><ul><li>applications\n     of artificial intelligence</li></ul><p></p><p><b>PARTICIPANTS</b></p><p></p>\n\n\n<p>The Baltic Summer\nSchool of Digital Humanities is aimed at students and researchers of humanities\nand social sciences, library, and archives professionals. There are no\nprerequisites for participation, as the course does not require any background\nin DH computing. The working language of the summer school is English.</p>\n\n<p></p>\n\n<p>After successful\ncompletion of the summer course, students will be awarded 3 ECTS by the University\nof Latvia.</p><p><b>REGISTRATION FEE</b><br></p><p></p><p>Free of charge.\nRegistration will be open in June.</p><p>Registered participants will have access to all workshops, lectures and coffee breaks according to the programme. Lectures and workshops will happen on premises and online.&nbsp;The satellite&nbsp;lecture on July 25 is available free of charge without registration, working language Latvian.<br></p><p></p><p><b>ORGANIZERS</b><br></p><p>BSSDH 2022 is organized by a joint effort of the <a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>, <a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia), <a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Social Sciences</a>&nbsp;and <a href=\"http://hzf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities</a> of the University of Latvia. </p><p><b>SUPPORTERS\n</b></p><p><a href=\"https://lzp.gov.lv/programmas/valsts-petijumu-programmas/\" target=\"_blank\" rel=\"noopener\">State Research programme </a>(Nr. VPP-IZM-DH-2020/1-0001)</p><b><p>\n</p></b><p></p><p><b>CONTACT US</b></p>Coordinator Anda Baklāne<a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><br>+371 29 143 299<p><br></p><p></p><p></p><p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<h1>PROGRAMME&nbsp;</h1>"
+      },
+      {
+        "type": "text",
+        "body": "<p>25–29 JULY, 2022&nbsp;</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location</b>: \nNational Library of Latvia, Conference center (level -1)\n\n\n\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;<br>25 JULY&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>15.00 –17.00&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n\n\n<p><b>Sattelite Event (level 8)&nbsp;</b>in Latvian</p><p></p><i>Ilze Auziņa, Baiba Saulīte</i><b><b>Korpusu analīze NoSketch platformā</b></b><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b><br>26 JULY</b><br><br>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00\n– 09.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>&nbsp;Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20 – 09.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n\n\n<p></p><i>Anda Baklāne</i><b><b>Opening</b></b><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.30 – 10.50&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i>\n\n\n<p>\n\n\n</p><p><b>Open lecture</b></p><p></p><i>Marten Düring</i><b>Machine Learning to Read Yesterday’s News. How Semantic Enrichments Enhance the Study of Digitised Historical Newspapers</b><br><p>Streamed on <a href=\"https://youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">Youtube</a>&nbsp;and <a href=\"https://facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook</a></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p></p><i>Uldis Bojārs, Valdis Saulespurēns</i><b><b>Language Processing and Visualization with Python I</b></b><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n\n\n<p></p><p><i>Andres Karjus<br></i><b>Basics of R for Data&nbsp;<b>Analysis and</b>\n\n Visualization&nbsp;<br></b>Importing, exploring and visualizing\nmultilingual data in R</p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "10.50 – 12.20&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lunch 1 hour\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.20 – 14.50&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 20 min\t",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.10 – 16.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;27 JULY</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 09.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20&nbsp;\n–\n\n 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture</b><i><i>Javier Cha</i></i><b>Fine-Tuning the Historian's Macroscope: Data Reuse and Medieval Korean Biographical Records in Neo4j</b><p>\nStreamed on <a href=\"https://youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">Youtube</a> and <a href=\"https://facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook</a>\n\n<b><br></b></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "10.50&nbsp;&nbsp;– 12.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Open lecture</b><i><i></i></i>\n<p><i>Jani Marjanen<br></i><b>Digital History Between Measuring and Interpreting</b></p><p>\nStreamed on <a href=\"https://youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">Youtube</a> and <a href=\"https://facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook</a>\n\n<br></p>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i>\n\n\n<p></p><i>Uldis Bojārs, Valdis Saulespurēns</i><b><b>Language Processing and Visualization with\nPython II</b></b><p></p>\n\n\n\n\n\n<b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p>&nbsp;<br><i>Andres Karjus<br></i><b>Basics of R for Data&nbsp;<b>Analysis and</b></b><b>&nbsp;Visualization&nbsp;</b><b><br></b>Working with (non-English) text in R</p>\n\n\n\n\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.20 – 14.50\n\n\n\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.10 – 16.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.40 – 18.10\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;28 JULY</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 9.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 3</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i>\n\n\n<p></p><i>Marija Isupova</i><b><b>Web Data Harvesting</b></b><p></p>\n\n\n\n\n\n<b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20 – 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min<br>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.20 – 16.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open Lecture</b><p><i>Raivis Vilūns<br></i><b>There is No Journalism Without Data Journalism</b></p><p>\nStreamed on <a href=\"https://youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">Youtube</a> and <a href=\"https://facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook<b></b></a>\n\n<br></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;29&nbsp; JULY&nbsp;<br>\n\n</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "9.00 – 9.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p><i>\n<br>Noemi Chow, Fidel Thomet<br></i><b>Network Visualization&nbsp;</b><b>–&nbsp;</b><b>Sense-Making Through Design and Aesthetics</b></p>\n\n\n\n\n\n<b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20 – 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "12.30 – 14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "14.00&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee and Summer school closing<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "",
+        "level": "h2",
+        "body": "\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 1 (Python).<br></b><b><i><br>Language Processing and Visualization with Python I</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Uldis Bojārs<br>Valdis Saulespurēns</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 26",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\nPython has grown to being the 3<sup>rd</sup> most popular programming language in the world according to the renowned TIOBE language index. Most of the popularity and growth have been due to Python’s ease of use and accessibility to professionals across various fields unrelated to computer science.<br>Python has been called the \"glue language\" that holds together various components of IT systems. It also comes with a variety of built-in libraries (\"batteries included\") and has many external libraries for tasks such as Natural Language Processing (NLP), machine learning, and data visualization.Introduction to Python:<p></p><ul><li>Using Jupyter Notebooks for interactive coding<br></li><li>Basics of Python programming language:Python data structuresprogram flowbasic functions</li><li>Importing data in Python<br></li><li>Text pre-processing, tokenization, lemmatization</li></ul><p></p>Following Python libraries will be used: nlkt, pandas, spacy, plotly, and scikit-learn<p></p><p><b></b></p><p><b><i>Valdis Saulespurens</i></b> is a programming instructor at Riga Coding School. He teaches adult professionals new to programming Python and Javascript among other skills. Valdis specializes in Data Analysis and Web Scraping. He enjoys wrangling unruly data into structured knowledge. Valdis has over 20 years programming experience. He wrote his first professional programs for quantum scientists at University of California at Santa Barbara. Prior to teaching he wrote software for a radio broadcast equipment manufacturer. He holds a Master's degree in Computer Science from University of Latvia. When not spending time with his family Valdis likes to bike and play chess, sometimes at the same time.</p>\n\n<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 2 (Python).<br></b><b><i><br>Language Processing and Visualization with Python II</i></b>",
+        "level": "h2",
+        "body": "<h2></h2>"
+      },
+      {
+        "heading": "<b>Uldis Bojārs<br>Valdis Saulespurēns</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 27",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\nPrior basic knowledge about Python (or participation in the workshop Language Processing and Visualization with Python I) is recommended.As we progress in the course, we will overview popular text processing and machine learning algorithms related to NLP.&nbsp; We will discuss:<p></p><ul><li>Analyzing data, text analysis</li><li>Elements of machine learning</li><li>Data export and visualization</li></ul><p></p>Following Python libraries will be used:nlkt, pandas, spacy, plotly, and scikit-learn\n\n<p></p>\n            \n\n                    <h2></h2>\n<h3></h3>"
+      },
+      {
+        "heading": "<b>Workshop 1 (R).</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<i><b>Basics of R for Data&nbsp;<b><i>Analysis and</i></b>\n\n Visualization<br></b></i><b>Importing, exploring and visualizing multilingual data in R</b>",
+        "level": "h3",
+        "body": ""
+      },
+      {
+        "heading": "<b>Andres Karjus</b>",
+        "level": "h3",
+        "body": "<b><b></b><p></p></b>"
+      },
+      {
+        "heading": "July 26",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\nThe first workshop is an introduction – or a refresher, if you've dabbled – to R, an easy to learn, versatile programming language widely used across data science and academia. There will be minimal lecturing involved, as the mode here is learning by doing. Students will be guided through various exercises, while being encouraged to collaborate and discuss possible solutions. The examples focus mostly on exploring and visualizing data, using tidyverse packages such as dplyr and ggplot2. After first getting comfortable with using neat, clean and English-language datasets, we will look into working with more messy data, and also data in languages other than English, on the example of a historical Latvian publications database.<br><p></p><p><b></b></p><p><b><i>Andres Karjus</i></b> is a computational linguist and computational humanist (PhD, University of Edinburgh 2020). He studies language and culture using a combination of text corpora, computational simulations and human experiments. All these approaches produce lots of information, usually too much to analyze qualitatively - this is where careful application of machine learning and rigorous statistical modelling can help to make sense of (and make predictions based on) the data. He is currently engaged in a number of projects, on changes in language in social and traditional media, quantifying visual art complexity, and on dynamics of television and film festival programming.</p>\n\n<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 2 (R). </b><b><p><b><i><br>Basics of R for Data Analysis and Visualization <br></i></b><b>Working with (non-English) text in R</b></p></b>",
+        "level": "h2",
+        "body": "<h3><b></b></h3><h2></h2><p><b></b></p>"
+      },
+      {
+        "heading": "<p><b><b>Andres Karjus</b></b></p>",
+        "level": "h2",
+        "body": "<b></b><p></p>"
+      },
+      {
+        "heading": "July 27",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\nThis workshop is all about text, and not just text in English and the Latin alphabet. We will go over various corpus formats and how to deal with them, including Unicode issues and working with data that is larger than would fit into working memory. We will also look into some simple natural language processing tasks, such as searching with regular expressions, stemming, lemmatization, topic modelling and using pretrained word embeddings. This workshop assumes either participation in the first workshop the day before, or some prior knowledge of R.<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 3.&nbsp;</b><b><p><b><i><br>\nWeb Data Harvesting&nbsp;</i></b></p></b>",
+        "level": "h2",
+        "body": "<h3><b></b></h3><h2></h2><p><b></b></p>"
+      },
+      {
+        "heading": "<b>Marija Isupova</b>",
+        "level": "h2",
+        "body": "<p>\n</p>"
+      },
+      {
+        "heading": "July 28",
+        "level": "h3",
+        "body": "<p></p>\n            \n\n                    <h2></h2>\nIn order to analyse large amounts of data, we need to collect and store it first. This workshop will focus on collecting data from the Web using several methods: Web Scraping with Python, API to get access to the data directly, and different tools that help automate this process. During the workshop, we will extract data from social media and social messaging platforms (e.g. Twitter and Telegram) and news articles. We will look into analysing the harvested data, using theacquired knowledge from prior either R or Python workshops.<br><b><i>Marija Isupova</i> </b>is a software engineer at NATO StratCom COE, where she is researching methods of understanding the information environment landscape in online and social media. She has a statistics and data analytics background using Python and R. She holds a Master's degree in Computer Science from the University of Latvia.<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 4. </b><b><p><b><i><br></i></b></p></b><b><p><b><i>Network Visualisation – Sense-Making Through Design and Aesthetics</i></b></p></b>",
+        "level": "h2",
+        "body": "<h3><b></b></h3><h2></h2><p><b></b></p>"
+      },
+      {
+        "heading": "<b>Noemi Chow, Fidel Thomet</b>",
+        "level": "h2",
+        "body": "<p></p>"
+      },
+      {
+        "heading": "July 29",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <p></p>This workshop kicks off with an introduction to data visualisation basics, followed by a deep dive into network visualisation. We will look into approaches to visualising entities and relations (or nodes and edges) and discuss the reasons for visualising complex networks and their aesthetics.In the hands-on part of the workshop, we will first focus on sense-making. You will create your own information network using analogue materials. Based on that, you will investigate the network's narrative qualities by using it as a storytelling device.<p></p><p><b><i>Noemi Chow</i></b> is a scientific illustrator. In her research work in the field of Knowledge Visualisation at the Zurich University of the Arts, she deals with mediation through visualisation, immersive and three-dimensional media. </p><p><b><i>Fidel Thomet</i></b><i> </i>is an interaction designer working on data visualisation, investigative interfaces, and speculative futures. He is a research associate at uclab, a visualisation research group situated between design, computing, and the humanities at the University of Applied Sciences Potsdam. Before that, he worked for the City of Zurich’s statistical office, the Aargauer Kunsthaus, as a Google News Lab Fellow for the Frankfurter Allgemeine Zeitung.<br></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b><p><b><i>Machine Learning to Read Yesterday’s News.\nHow Semantic Enrichments Enhance the Study of Digitised Historical Newspapers</i></b></p></b>",
+        "level": "h2",
+        "body": "<p></p><h2><p><b><b></b></b></p><p><b><b><b></b></b></b></p></h2>\n\n\n<p><b></b></p>\n"
+      },
+      {
+        "heading": "<p><b><b><b></b></b></b></p><p><b><b><b><b>Marten Düring</b></b></b></b></p><b><b>\n\n\n\n\n\n</b></b><p></p>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "July 26",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n\n<p>Newspapers count among the most attractive\nsources for historical research. Following mass digitisation efforts over the\npast decades, researchers now face the problem of overabundance of materials\nwhich can no longer be managed with keyword search and basic content filtering\ntechniques alone even though only a fraction of the overall archival record has\nactually been made available. This poses challenges for the contextualisation\nand critical assessment of these sources which can be effectively addressed\nusing semantic enrichments based on natural language processing techniques. In\nthis lecture we will discuss epistemological challenges in data exploration and\ninterface design as well as opportunities in terms of source criticism and\ncontent exploration, based on the impresso interface.</p>\n\n<p><b><i>Marten Düring</i></b> is an <a href=\"https://www.c2dh.uni.lu/de/people/marten-during\" target=\"_blank\" rel=\"noopener\">Assistant Professor in Digital History</a> at the Luxembourg Centre for Contemporary\nand Digital History (C<sup>2</sup>DH) and holds a PhD in contemporary history. His\nresearch is positioned on the intersection between historical thinking, novel\ncomputational methods, and software design. In his ongoing work prof. Düring\ncoordinates the C²DH-based team of the <a href=\"http://impresso-project.ch/\" target=\"_blank\" rel=\"noopener\"><i>impresso</i></a> project for the exploration of semantically enriched historical\nnewspapers, works as a founding editor on the <a href=\"https://jhnr.uni.lu/\" target=\"_blank\" rel=\"noopener\">Journal of Historical Network Research</a>, coordinates the <a href=\"https://historicalnetworkresearch.org/\" target=\"_blank\" rel=\"noopener\">Historical Network Research Community</a>, and contributes to the <a href=\"http://dharpa.org/\" target=\"_blank\" rel=\"noopener\">DHARPA project</a>.</p>\n\n\n\n\n\n<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b><p><b><i>Fine-Tuning the Historian's Macroscope: Data Reuse and Medieval Korean Biographical Records in Neo4j</i></b></p></b>",
+        "level": "h2",
+        "body": "<h2></h2><p><b></b></p>"
+      },
+      {
+        "heading": "<p><b><b>Javier Cha</b></b></p>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 27",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n<p></p>\nThis lecture proposes that historians create personal libraries tailored to their projects rather than engage in macro-level “distant reading” of a centralized repository. This methodological intervention prioritizes contextualization and authentication in data-driven historical research, which technologically translates into robust management, connecting, and querying of records culled from a variety of pertinent databases. After experimenting with the standard set of general-purpose “macroscopes” comprised of SQL, Gephi, and Cytoscape, I present a new workflow that utilizes iterative Python code to extract data subsets from universal databases and imports them into the graph \ndatabase\n\nmanagement software Neo4j. I discuss why I make certain choices and explain how digital historians can use a macroscope powered by Neo4j to zero in on potentially insightful fields of view.\n<p></p><br>\n\n<p><b><i>Javier Cha</i></b> is Associate Professor at Seoul National University and the principal investigator of the Big Data Studies Lab, which approaches data centers and the global telecommunications infrastructure similarly to how a medieval book historian would explore the material bibliography of manuscripts and libraries. As an intellectual historian of medieval Korea and a technologist, Cha has been active in the digital humanities community for fourteen years. Cha is the recipient of the prestigious Innovative and Pioneering Research Scheme, which provides financial support for his digital humanities research lab. He serves on the editorial boards of the International Journal of Humanities and Arts Computing and Cursor Mundi as well as the international nominations committee for Digital Humanities Awards.</p>\n\n<p></p>\n            \n\n                    <h2><b></b></h2>\n\n\n<p><b>\n</b></p>"
+      },
+      {
+        "heading": "<b><b><p><b><i>Digital History Between Measuring and Interpreting</i></b></p></b></b>",
+        "level": "h2",
+        "body": "<p></p><p><b>Jani Marjanen</b><br></p>\n\n"
+      },
+      {
+        "heading": "July 27",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b></b>\n\n\n</p><p>Working with digitized data is liberating. We can\nsuddenly do things that would have been either impossible or too time consuming\nbefore. Still, in our liberated state, we need to be extra careful in thinking\nabout what it is our new methods actually measure and how we can interpret\nthose results. In this talk, I will present three case studies that use\nhistorical digitized newspapers to make historical arguments. The first of them\nuses topic models, the second is based on word embeddings and the third on\nsimple bigram counts. Through these cases, I will discuss the transparency of\ndifferent methods, and how they make it more or less difficult to communicate\nto a reader what is being measured and where humanistic interpretation starts.\nI will argue that machine-learning methods are sometimes better for exploration\nand for identifying themes for qualitative analysis, whereas count-based\nmethods can be more useful for analyzing quantitative trends in data.</p>\n\n\n\n\n\n<p></p><b></b>\n\n\n<p><b><i>Dr. Jani Marjanen</i></b> is a senior researcher at the University of Helsinki. He is a historian\nspecializing in the history of patriotism and nationalism, the history of\nideology, the history of newspapers and book printing, and the theory and\nmethodology of conceptual history. In his work, he combines traditional\nhistorical inquiry with new methods from the digital humanities. A list of his\npublications can be found here:<a href=\"https://researchportal.helsinki.fi/en/persons/jani-marjanen/publications/\" target=\"_blank\" rel=\"noopener\">\nhttps://researchportal.helsinki.fi/en/persons/jani-marjanen/publications/</a></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<p>\n</p><p><b><i>There is No Journalism Without Data Journalism</i></b></p><p></p><p></p><p>Raivis Vilūns<b><br></b></p><p></p>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "July 28",
+        "level": "h3",
+        "body": "\n            \n\n                    <p>\n</p>While sometimes data journalism is described as one of the types of journalistic content, the truth is - any good news journalism material can and quite possibly should be either born out of a phenomenon hidden in the data or strengthened by data. In the era of fake news, data can be a powerful tool for any type of journalist to contextualize and explain the truth - from hard-hitting investigations into corruption and abuses of power to sports stories and soft news. The past, present, and future of journalism are tied to data. <br><b>Raivis Vilūns</b> has been working in various Latvian media outlets for more than ten years. He has covered a wide range of topics - from feature stories about science and history to investigative and analytical reporting about municipality governance and political events. Now he works for the most read news website in Latvia - Delfi.lv where he writes about business, economics, and the financial world. Vilūns is the author of a weekly satirical webcomic published in the \"Delfi Business\". When not writing or drawing he is working on his doctoral thesis about online media and journalism in Latvia.<p></p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1>THE VENUE</h1><p>The Summer School will take place in the building of the&nbsp;<a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>&nbsp;(Mūkusalas street 3, Riga) where the&nbsp;<a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia) is also located.<br></p><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as congresses, conferences, workshops, concerts, presentations, receptions, and exhibitions. All reading rooms and event spaces are accessible to people with reduced mobility. Visually impaired visitors may be accompanied by guide dogs.<br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.15 EUR (single journey), 2.30 EUR (1h ticket) and 5.00 EUR (24h ticket).</p>\n            ",
+    "registration": "\n                    <p><b></b></p>\n\n\n<p>Dear learners, due to the huge popularity of the course, we have reached the capacity limit of online participation! Students who want to join the workshops on-site, please contact <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>.</p><p>The lectures of Marten Düring, Javier Cha, Jani Pekka Marjanen, and Raivis Vilūns will be broadcasted on <a href=\"https://www.youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">YouTube </a>and <a href=\"https://www.facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook </a>channels of the <a href=\"http://lnb.lv\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a> according to the schedule.<br></p>\n            ",
+    "gallery": [],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  },
+  "en": {
+    "year": "2022",
+    "edition": "4th",
+    "dates": "26–29 July 2022",
+    "place": "National Library of Latvia and online",
+    "theme": "Essentials of News Data Mining",
+    "image": "/assets/bssdh/2022.jpg",
+    "topics": [
+      "News data mining",
+      "Python and R",
+      "Web harvesting",
+      "Network visualisation"
+    ],
+    "status": "published",
+    "overview": [
+      {
+        "heading": "<b><p><b>Baltic Summer School of Digital Humanities\n</b><i><b>Essentials of News </b></i><i><b>Data Mining</b></i></p></b>",
+        "level": "h1",
+        "body": "\n            \n\n                    <b>When</b>: 26 July - 29 July\n2022<b>Where</b>: Riga, National Library of Latvia and Online\n<b>Language</b>: English<b>Duration</b>: 4 days<b>Credits</b>: 3 ECTS<b>Fee</b>: Free of charge\n<p></p><hr><p></p>\n\n\n<p>Welcome to the\nannual Baltic Summer School of Digital Humanities (BSSDH 2022)!<br>This year’s\nprogramme offers must-have introductory courses for digital humanists and\ndigital social scientists who wish to come to grips with programming,\ncollecting web data, and visualization. The course is co-taught by an\ninternational team of researchers and practitioners of digital humanities and\ndigital social sciences coming from Latvia, Estonia, Finland, Luxembourg, and\nCanada. As always, this will be a great opportunity to meet colleagues and\nmentors from other countries and explore different perspectives!</p><p></p><p><b>The programme includes workshops and lectures in:</b></p><p></p><ul><li>programming\n     with Python</li></ul><ul><li>programming\n     with R</li></ul><ul><li>collecting\n     structured web data</li></ul><ul><li>text\n     mining</li></ul><ul><li>working\n     with non-English texts</li></ul><ul><li>analyzing\n     digital historical news sources</li></ul><ul><li>applications\n     of artificial intelligence</li></ul><p></p><p><b>PARTICIPANTS</b></p><p></p>\n\n\n<p>The Baltic Summer\nSchool of Digital Humanities is aimed at students and researchers of humanities\nand social sciences, library, and archives professionals. There are no\nprerequisites for participation, as the course does not require any background\nin DH computing. The working language of the summer school is English.</p>\n\n<p></p>\n\n<p>After successful\ncompletion of the summer course, students will be awarded 3 ECTS by the University\nof Latvia.</p><p><b>REGISTRATION FEE</b><br></p><p></p><p>Free of charge.\nRegistration will be open in June.</p><p>Registered participants will have access to all workshops, lectures and coffee breaks according to the programme. Lectures and workshops will happen on premises and online.&nbsp;The satellite&nbsp;lecture on July 25 is available free of charge without registration, working language Latvian.<br></p><p></p><p><b>ORGANIZERS</b><br></p><p>BSSDH 2022 is organized by a joint effort of the <a href=\"http://lnb.lv/\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>, <a href=\"http://lulfmi.lv/\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia), <a href=\"https://www.szf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Social Sciences</a>&nbsp;and <a href=\"http://hzf.lu.lv/\" target=\"_blank\" rel=\"noopener\">Faculty of Humanities</a> of the University of Latvia. </p><p><b>SUPPORTERS\n</b></p><p><a href=\"https://lzp.gov.lv/programmas/valsts-petijumu-programmas/\" target=\"_blank\" rel=\"noopener\">State Research programme </a>(Nr. VPP-IZM-DH-2020/1-0001)</p><b><p>\n</p></b><p></p><p><b>CONTACT US</b></p>Coordinator Anda Baklāne<a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a><br>+371 29 143 299<p><br></p><p></p><p></p><p></p><p></p>\n            "
+      }
+    ],
+    "programme": [
+      {
+        "type": "text",
+        "body": "\n                    "
+      },
+      {
+        "type": "text",
+        "body": "<h1>PROGRAMME&nbsp;</h1>"
+      },
+      {
+        "type": "text",
+        "body": "<p>25–29 JULY, 2022&nbsp;</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "text",
+        "body": "<p><b>Location</b>: \nNational Library of Latvia, Conference center (level -1)\n\n\n\n</p>"
+      },
+      {
+        "type": "text",
+        "body": "<p></p>"
+      },
+      {
+        "type": "table",
+        "rows": [
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;<br>25 JULY&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<br>15.00 –17.00&nbsp; &nbsp; &nbsp; &nbsp;&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n\n\n<p><b>Sattelite Event (level 8)&nbsp;</b>in Latvian</p><p></p><i>Ilze Auziņa, Baiba Saulīte</i><b><b>Korpusu analīze NoSketch platformā</b></b><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b><br>26 JULY</b><br><br>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00\n– 09.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>&nbsp;Registration</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20 – 09.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n\n\n<p></p><i>Anda Baklāne</i><b><b>Opening</b></b><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.30 – 10.50&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i>\n\n\n<p>\n\n\n</p><p><b>Open lecture</b></p><p></p><i>Marten Düring</i><b>Machine Learning to Read Yesterday’s News. How Semantic Enrichments Enhance the Study of Digitised Historical Newspapers</b><br><p>Streamed on <a href=\"https://youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">Youtube</a>&nbsp;and <a href=\"https://facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook</a></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 1</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p></p><i>Uldis Bojārs, Valdis Saulespurēns</i><b><b>Language Processing and Visualization with Python I</b></b><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "\n\n\n<p></p><p><i>Andres Karjus<br></i><b>Basics of R for Data&nbsp;<b>Analysis and</b>\n\n Visualization&nbsp;<br></b>Importing, exploring and visualizing\nmultilingual data in R</p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "10.50 – 12.20&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Lunch 1 hour\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.20 – 14.50&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 20 min\t",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.10 – 16.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 1",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 1 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;27 JULY</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 09.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20&nbsp;\n–\n\n 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open lecture</b><i><i>Javier Cha</i></i><b>Fine-Tuning the Historian's Macroscope: Data Reuse and Medieval Korean Biographical Records in Neo4j</b><p>\nStreamed on <a href=\"https://youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">Youtube</a> and <a href=\"https://facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook</a>\n\n<b><br></b></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "10.50&nbsp;&nbsp;– 12.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Open lecture</b><i><i></i></i>\n<p><i>Jani Marjanen<br></i><b>Digital History Between Measuring and Interpreting</b></p><p>\nStreamed on <a href=\"https://youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">Youtube</a> and <a href=\"https://facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook</a>\n\n<br></p>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 2</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i>\n\n\n<p></p><i>Uldis Bojārs, Valdis Saulespurēns</i><b><b>Language Processing and Visualization with\nPython II</b></b><p></p>\n\n\n\n\n\n<b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p>&nbsp;<br><i>Andres Karjus<br></i><b>Basics of R for Data&nbsp;<b>Analysis and</b></b><b>&nbsp;Visualization&nbsp;</b><b><br></b>Working with (non-English) text in R</p>\n\n\n\n\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.20 – 14.50\n\n\n\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.10 – 16.40",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "16.40 – 18.10\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;Workshop 2\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 2 - R",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;28 JULY</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.00 – 9.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;<b>Workshop 3</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<i></i>\n\n\n<p></p><i>Marija Isupova</i><b><b>Web Data Harvesting</b></b><p></p>\n\n\n\n\n\n<b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20 – 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Lunch 1 hour",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "13.30 – 15.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 3<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 20 min<br>\n\n",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "15.20 – 16.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Open Lecture</b><p><i>Raivis Vilūns<br></i><b>There is No Journalism Without Data Journalism</b></p><p>\nStreamed on <a href=\"https://youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">Youtube</a> and <a href=\"https://facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook<b></b></a>\n\n<br></p><p></p>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "<b>&nbsp;29&nbsp; JULY&nbsp;<br>\n\n</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "9.00 – 9.20",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Registration",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<b>Workshop 4</b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "<p><i>\n<br>Noemi Chow, Fidel Thomet<br></i><b>Network Visualization&nbsp;</b><b>–&nbsp;</b><b>Sense-Making Through Design and Aesthetics</b></p>\n\n\n\n\n\n<b></b>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "09.20 – 10.50",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Break 10 min",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "11.00 – 12.30",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "12.30 – 14.00",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Workshop 4<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          },
+          {
+            "day": false,
+            "cells": [
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "14.00&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "Coffee and Summer school closing<br>",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              },
+              {
+                "body": "&nbsp;",
+                "header": false,
+                "colspan": 1,
+                "rowspan": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "<br>"
+      },
+      {
+        "type": "text",
+        "body": "\n            "
+      }
+    ],
+    "lectures": [
+      {
+        "heading": "",
+        "level": "h2",
+        "body": "\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 1 (Python).<br></b><b><i><br>Language Processing and Visualization with Python I</i></b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<b>Uldis Bojārs<br>Valdis Saulespurēns</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 26",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\nPython has grown to being the 3<sup>rd</sup> most popular programming language in the world according to the renowned TIOBE language index. Most of the popularity and growth have been due to Python’s ease of use and accessibility to professionals across various fields unrelated to computer science.<br>Python has been called the \"glue language\" that holds together various components of IT systems. It also comes with a variety of built-in libraries (\"batteries included\") and has many external libraries for tasks such as Natural Language Processing (NLP), machine learning, and data visualization.Introduction to Python:<p></p><ul><li>Using Jupyter Notebooks for interactive coding<br></li><li>Basics of Python programming language:Python data structuresprogram flowbasic functions</li><li>Importing data in Python<br></li><li>Text pre-processing, tokenization, lemmatization</li></ul><p></p>Following Python libraries will be used: nlkt, pandas, spacy, plotly, and scikit-learn<p></p><p><b></b></p><p><b><i>Valdis Saulespurens</i></b> is a programming instructor at Riga Coding School. He teaches adult professionals new to programming Python and Javascript among other skills. Valdis specializes in Data Analysis and Web Scraping. He enjoys wrangling unruly data into structured knowledge. Valdis has over 20 years programming experience. He wrote his first professional programs for quantum scientists at University of California at Santa Barbara. Prior to teaching he wrote software for a radio broadcast equipment manufacturer. He holds a Master's degree in Computer Science from University of Latvia. When not spending time with his family Valdis likes to bike and play chess, sometimes at the same time.</p>\n\n<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 2 (Python).<br></b><b><i><br>Language Processing and Visualization with Python II</i></b>",
+        "level": "h2",
+        "body": "<h2></h2>"
+      },
+      {
+        "heading": "<b>Uldis Bojārs<br>Valdis Saulespurēns</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 27",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\nPrior basic knowledge about Python (or participation in the workshop Language Processing and Visualization with Python I) is recommended.As we progress in the course, we will overview popular text processing and machine learning algorithms related to NLP.&nbsp; We will discuss:<p></p><ul><li>Analyzing data, text analysis</li><li>Elements of machine learning</li><li>Data export and visualization</li></ul><p></p>Following Python libraries will be used:nlkt, pandas, spacy, plotly, and scikit-learn\n\n<p></p>\n            \n\n                    <h2></h2>\n<h3></h3>"
+      },
+      {
+        "heading": "<b>Workshop 1 (R).</b>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "<i><b>Basics of R for Data&nbsp;<b><i>Analysis and</i></b>\n\n Visualization<br></b></i><b>Importing, exploring and visualizing multilingual data in R</b>",
+        "level": "h3",
+        "body": ""
+      },
+      {
+        "heading": "<b>Andres Karjus</b>",
+        "level": "h3",
+        "body": "<b><b></b><p></p></b>"
+      },
+      {
+        "heading": "July 26",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\nThe first workshop is an introduction – or a refresher, if you've dabbled – to R, an easy to learn, versatile programming language widely used across data science and academia. There will be minimal lecturing involved, as the mode here is learning by doing. Students will be guided through various exercises, while being encouraged to collaborate and discuss possible solutions. The examples focus mostly on exploring and visualizing data, using tidyverse packages such as dplyr and ggplot2. After first getting comfortable with using neat, clean and English-language datasets, we will look into working with more messy data, and also data in languages other than English, on the example of a historical Latvian publications database.<br><p></p><p><b></b></p><p><b><i>Andres Karjus</i></b> is a computational linguist and computational humanist (PhD, University of Edinburgh 2020). He studies language and culture using a combination of text corpora, computational simulations and human experiments. All these approaches produce lots of information, usually too much to analyze qualitatively - this is where careful application of machine learning and rigorous statistical modelling can help to make sense of (and make predictions based on) the data. He is currently engaged in a number of projects, on changes in language in social and traditional media, quantifying visual art complexity, and on dynamics of television and film festival programming.</p>\n\n<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 2 (R). </b><b><p><b><i><br>Basics of R for Data Analysis and Visualization <br></i></b><b>Working with (non-English) text in R</b></p></b>",
+        "level": "h2",
+        "body": "<h3><b></b></h3><h2></h2><p><b></b></p>"
+      },
+      {
+        "heading": "<p><b><b>Andres Karjus</b></b></p>",
+        "level": "h2",
+        "body": "<b></b><p></p>"
+      },
+      {
+        "heading": "July 27",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\nThis workshop is all about text, and not just text in English and the Latin alphabet. We will go over various corpus formats and how to deal with them, including Unicode issues and working with data that is larger than would fit into working memory. We will also look into some simple natural language processing tasks, such as searching with regular expressions, stemming, lemmatization, topic modelling and using pretrained word embeddings. This workshop assumes either participation in the first workshop the day before, or some prior knowledge of R.<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 3.&nbsp;</b><b><p><b><i><br>\nWeb Data Harvesting&nbsp;</i></b></p></b>",
+        "level": "h2",
+        "body": "<h3><b></b></h3><h2></h2><p><b></b></p>"
+      },
+      {
+        "heading": "<b>Marija Isupova</b>",
+        "level": "h2",
+        "body": "<p>\n</p>"
+      },
+      {
+        "heading": "July 28",
+        "level": "h3",
+        "body": "<p></p>\n            \n\n                    <h2></h2>\nIn order to analyse large amounts of data, we need to collect and store it first. This workshop will focus on collecting data from the Web using several methods: Web Scraping with Python, API to get access to the data directly, and different tools that help automate this process. During the workshop, we will extract data from social media and social messaging platforms (e.g. Twitter and Telegram) and news articles. We will look into analysing the harvested data, using theacquired knowledge from prior either R or Python workshops.<br><b><i>Marija Isupova</i> </b>is a software engineer at NATO StratCom COE, where she is researching methods of understanding the information environment landscape in online and social media. She has a statistics and data analytics background using Python and R. She holds a Master's degree in Computer Science from the University of Latvia.<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b>Workshop 4. </b><b><p><b><i><br></i></b></p></b><b><p><b><i>Network Visualisation – Sense-Making Through Design and Aesthetics</i></b></p></b>",
+        "level": "h2",
+        "body": "<h3><b></b></h3><h2></h2><p><b></b></p>"
+      },
+      {
+        "heading": "<b>Noemi Chow, Fidel Thomet</b>",
+        "level": "h2",
+        "body": "<p></p>"
+      },
+      {
+        "heading": "July 29",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <p></p>This workshop kicks off with an introduction to data visualisation basics, followed by a deep dive into network visualisation. We will look into approaches to visualising entities and relations (or nodes and edges) and discuss the reasons for visualising complex networks and their aesthetics.In the hands-on part of the workshop, we will first focus on sense-making. You will create your own information network using analogue materials. Based on that, you will investigate the network's narrative qualities by using it as a storytelling device.<p></p><p><b><i>Noemi Chow</i></b> is a scientific illustrator. In her research work in the field of Knowledge Visualisation at the Zurich University of the Arts, she deals with mediation through visualisation, immersive and three-dimensional media. </p><p><b><i>Fidel Thomet</i></b><i> </i>is an interaction designer working on data visualisation, investigative interfaces, and speculative futures. He is a research associate at uclab, a visualisation research group situated between design, computing, and the humanities at the University of Applied Sciences Potsdam. Before that, he worked for the City of Zurich’s statistical office, the Aargauer Kunsthaus, as a Google News Lab Fellow for the Frankfurter Allgemeine Zeitung.<br></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b><p><b><i>Machine Learning to Read Yesterday’s News.\nHow Semantic Enrichments Enhance the Study of Digitised Historical Newspapers</i></b></p></b>",
+        "level": "h2",
+        "body": "<p></p><h2><p><b><b></b></b></p><p><b><b><b></b></b></b></p></h2>\n\n\n<p><b></b></p>\n"
+      },
+      {
+        "heading": "<p><b><b><b></b></b></b></p><p><b><b><b><b>Marten Düring</b></b></b></b></p><b><b>\n\n\n\n\n\n</b></b><p></p>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "July 26",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n\n\n<p>Newspapers count among the most attractive\nsources for historical research. Following mass digitisation efforts over the\npast decades, researchers now face the problem of overabundance of materials\nwhich can no longer be managed with keyword search and basic content filtering\ntechniques alone even though only a fraction of the overall archival record has\nactually been made available. This poses challenges for the contextualisation\nand critical assessment of these sources which can be effectively addressed\nusing semantic enrichments based on natural language processing techniques. In\nthis lecture we will discuss epistemological challenges in data exploration and\ninterface design as well as opportunities in terms of source criticism and\ncontent exploration, based on the impresso interface.</p>\n\n<p><b><i>Marten Düring</i></b> is an <a href=\"https://www.c2dh.uni.lu/de/people/marten-during\" target=\"_blank\" rel=\"noopener\">Assistant Professor in Digital History</a> at the Luxembourg Centre for Contemporary\nand Digital History (C<sup>2</sup>DH) and holds a PhD in contemporary history. His\nresearch is positioned on the intersection between historical thinking, novel\ncomputational methods, and software design. In his ongoing work prof. Düring\ncoordinates the C²DH-based team of the <a href=\"http://impresso-project.ch/\" target=\"_blank\" rel=\"noopener\"><i>impresso</i></a> project for the exploration of semantically enriched historical\nnewspapers, works as a founding editor on the <a href=\"https://jhnr.uni.lu/\" target=\"_blank\" rel=\"noopener\">Journal of Historical Network Research</a>, coordinates the <a href=\"https://historicalnetworkresearch.org/\" target=\"_blank\" rel=\"noopener\">Historical Network Research Community</a>, and contributes to the <a href=\"http://dharpa.org/\" target=\"_blank\" rel=\"noopener\">DHARPA project</a>.</p>\n\n\n\n\n\n<p></p>\n            \n\n                    <h2></h2>\n"
+      },
+      {
+        "heading": "<b><p><b><i>Fine-Tuning the Historian's Macroscope: Data Reuse and Medieval Korean Biographical Records in Neo4j</i></b></p></b>",
+        "level": "h2",
+        "body": "<h2></h2><p><b></b></p>"
+      },
+      {
+        "heading": "<p><b><b>Javier Cha</b></b></p>",
+        "level": "h2",
+        "body": ""
+      },
+      {
+        "heading": "July 27",
+        "level": "h3",
+        "body": "\n\n<p></p>\n            \n\n                    <h2></h2>\n<p></p>\nThis lecture proposes that historians create personal libraries tailored to their projects rather than engage in macro-level “distant reading” of a centralized repository. This methodological intervention prioritizes contextualization and authentication in data-driven historical research, which technologically translates into robust management, connecting, and querying of records culled from a variety of pertinent databases. After experimenting with the standard set of general-purpose “macroscopes” comprised of SQL, Gephi, and Cytoscape, I present a new workflow that utilizes iterative Python code to extract data subsets from universal databases and imports them into the graph \ndatabase\n\nmanagement software Neo4j. I discuss why I make certain choices and explain how digital historians can use a macroscope powered by Neo4j to zero in on potentially insightful fields of view.\n<p></p><br>\n\n<p><b><i>Javier Cha</i></b> is Associate Professor at Seoul National University and the principal investigator of the Big Data Studies Lab, which approaches data centers and the global telecommunications infrastructure similarly to how a medieval book historian would explore the material bibliography of manuscripts and libraries. As an intellectual historian of medieval Korea and a technologist, Cha has been active in the digital humanities community for fourteen years. Cha is the recipient of the prestigious Innovative and Pioneering Research Scheme, which provides financial support for his digital humanities research lab. He serves on the editorial boards of the International Journal of Humanities and Arts Computing and Cursor Mundi as well as the international nominations committee for Digital Humanities Awards.</p>\n\n<p></p>\n            \n\n                    <h2><b></b></h2>\n\n\n<p><b>\n</b></p>"
+      },
+      {
+        "heading": "<b><b><p><b><i>Digital History Between Measuring and Interpreting</i></b></p></b></b>",
+        "level": "h2",
+        "body": "<p></p><p><b>Jani Marjanen</b><br></p>\n\n"
+      },
+      {
+        "heading": "July 27",
+        "level": "h3",
+        "body": "\n            \n\n                    <p><b></b>\n\n\n</p><p>Working with digitized data is liberating. We can\nsuddenly do things that would have been either impossible or too time consuming\nbefore. Still, in our liberated state, we need to be extra careful in thinking\nabout what it is our new methods actually measure and how we can interpret\nthose results. In this talk, I will present three case studies that use\nhistorical digitized newspapers to make historical arguments. The first of them\nuses topic models, the second is based on word embeddings and the third on\nsimple bigram counts. Through these cases, I will discuss the transparency of\ndifferent methods, and how they make it more or less difficult to communicate\nto a reader what is being measured and where humanistic interpretation starts.\nI will argue that machine-learning methods are sometimes better for exploration\nand for identifying themes for qualitative analysis, whereas count-based\nmethods can be more useful for analyzing quantitative trends in data.</p>\n\n\n\n\n\n<p></p><b></b>\n\n\n<p><b><i>Dr. Jani Marjanen</i></b> is a senior researcher at the University of Helsinki. He is a historian\nspecializing in the history of patriotism and nationalism, the history of\nideology, the history of newspapers and book printing, and the theory and\nmethodology of conceptual history. In his work, he combines traditional\nhistorical inquiry with new methods from the digital humanities. A list of his\npublications can be found here:<a href=\"https://researchportal.helsinki.fi/en/persons/jani-marjanen/publications/\" target=\"_blank\" rel=\"noopener\">\nhttps://researchportal.helsinki.fi/en/persons/jani-marjanen/publications/</a></p>\n            \n\n                    "
+      },
+      {
+        "heading": "<p>\n</p><p><b><i>There is No Journalism Without Data Journalism</i></b></p><p></p><p></p><p>Raivis Vilūns<b><br></b></p><p></p>",
+        "level": "h2",
+        "body": "\n\n"
+      },
+      {
+        "heading": "July 28",
+        "level": "h3",
+        "body": "\n            \n\n                    <p>\n</p>While sometimes data journalism is described as one of the types of journalistic content, the truth is - any good news journalism material can and quite possibly should be either born out of a phenomenon hidden in the data or strengthened by data. In the era of fake news, data can be a powerful tool for any type of journalist to contextualize and explain the truth - from hard-hitting investigations into corruption and abuses of power to sports stories and soft news. The past, present, and future of journalism are tied to data. <br><b>Raivis Vilūns</b> has been working in various Latvian media outlets for more than ten years. He has covered a wide range of topics - from feature stories about science and history to investigative and analytical reporting about municipality governance and political events. Now he works for the most read news website in Latvia - Delfi.lv where he writes about business, economics, and the financial world. Vilūns is the author of a weekly satirical webcomic published in the \"Delfi Business\". When not writing or drawing he is working on his doctoral thesis about online media and journalism in Latvia.<p></p>\n            "
+      }
+    ],
+    "venue": "\n                    <h1>THE VENUE</h1><p>The Summer School will take place in the building of the&nbsp;<a href=\"https://lnb.lv/en\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a>&nbsp;(Mūkusalas street 3, Riga) where the&nbsp;<a href=\"http://en.lfk.lv/news\" target=\"_blank\" rel=\"noopener\">Institute of Literature, Folklore and Art</a>&nbsp;(University of Latvia) is also located.<br></p><p></p><p></p><p>The NLL offers modern, diverse and well-equipped premises for different types of events, such as congresses, conferences, workshops, concerts, presentations, receptions, and exhibitions. All reading rooms and event spaces are accessible to people with reduced mobility. Visually impaired visitors may be accompanied by guide dogs.<br></p>\n            \n\n                    <h1>The National Library of Latvia</h1>\n            \n\n                    <h2><b>HOW TO REACH RIGA</b></h2><p></p><h3><i>By air</i></h3><p></p><p>Riga International Airport (RIX) is located just 10 km from the city centre and is easily accessible by public transport or taxi. It offers routes to 83 destinations, including most European capitals and transfer hubs.</p><h3><i>By sea</i></h3><p></p><p>The Stockholm–Riga line is served by Tallink.</p><h3><i>By land</i></h3><p></p><p>There is a bus service between Riga and many European countries. This route is served by Lux Express and Simple Express, Eurolines and Ecolines, and others.</p><h2><b>HOW TO REACH THE VENUE</b></h2><p></p><p><a href=\"https://lnb.lv/en/contacts/location\" target=\"_blank\" rel=\"noopener\">The National Library of Latvia</a>&nbsp;is located on the left bank of the river Daugava in Riga. The venue is easily accessible from the&nbsp;center&nbsp;by public transport, taxi or walking. Trams (e. g. No. 1 and No. 5) and buses (e. g. No. 22 and No. 3) run close to all the hotels in Riga Old Town, cross the bridge and stop close to the conference venue at the stop 'Nacionālā bibliotēka'.</p><p>Bus: #3, #4, #4Z, #7, #8, #10, #21, #22, #23, #25, #26, #30, #35, #38, #39, #43, #55</p><p>Tram: #1, #2, #5, #10</p><p>Trolley Bus: #9, #27</p><p></p><p>Ticket price 1.15 EUR (single journey), 2.30 EUR (1h ticket) and 5.00 EUR (24h ticket).</p>\n            ",
+    "registration": "\n                    <p><b></b></p>\n\n\n<p>Dear learners, due to the huge popularity of the course, we have reached the capacity limit of online participation! Students who want to join the workshops on-site, please contact <a href=\"mailto:dh@lnb.lv\">dh@lnb.lv</a>.</p><p>The lectures of Marten Düring, Javier Cha, Jani Pekka Marjanen, and Raivis Vilūns will be broadcasted on <a href=\"https://www.youtube.com/c/LNBlv_video\" target=\"_blank\" rel=\"noopener\">YouTube </a>and <a href=\"https://www.facebook.com/lnb.lv\" target=\"_blank\" rel=\"noopener\">Facebook </a>channels of the <a href=\"http://lnb.lv\" target=\"_blank\" rel=\"noopener\">National Library of Latvia</a> according to the schedule.<br></p>\n            ",
+    "gallery": [],
+    "organizations": [],
+    "supporters": [],
+    "contact": {},
+    "logos": []
+  }
+}
