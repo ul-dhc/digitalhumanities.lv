@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=https://sveltiacms.app/schema.json
+backend:
+  name: github
+  repo: ul-dhc/digitalhumanities.lv
+  branch: main
+  auth_methods: [oauth]
+  base_url: https://digitalhumanities-cms-auth.odd-band-83ae.workers.dev
+
+site_url: https://digitalhumanities.lv
+display_url: https://digitalhumanities.lv
+logo:
+  src: /favicon.svg
+  show_in_header: false
+publish_mode: editorial_workflow
+media_folder: public/media/uploads
+public_folder: /media/uploads
+i18n:
+  structure: single_file
+  locales: [lv, en]
+  default_locale: lv
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: '-'
+
+collections:
+  - name: news
+    label: Jaunumi un notikumi
+    label_singular: Jaunums
+    description: 'Jauni CMS ieraksti. Esošos Google Sheets ierakstus turpiniet rediģēt tabulā. Saglabātie melnraksti kļūst publiski tikai pēc publicēšanas un vietnes pārbūves.'
+    folder: content/news
+    create: true
+    delete: true
+    format: json
+    extension: json
+    slug: '{{slug}}'
+    i18n: true
+    fields:
+      - {name: title, label: Nosaukums, widget: string, i18n: true}
+      - name: content_type
+        label: Satura veids
+        widget: select
+        options: [{label: Ziņa, value: news}, {label: Pasākums, value: event}]
+        default: news
+        i18n: duplicate
+      - &published_at
+        name: published_at
+        label: Publicēšanas datums
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: DD.MM.YYYY
+        time_format: false
+        i18n: duplicate
+        hint: 'Datums attēlošanai vietnē. Nākotnes datums pats par sevi neatliek publicēšanu.'
+      - name: event_date
+        label: Pasākuma datums
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: DD.MM.YYYY
+        time_format: false
+        required: false
+        i18n: duplicate
+        hint: 'Pasākumam obligāts, parastai ziņai nav jāaizpilda.'
+      - &summary {name: summary, label: Īss ievads, widget: text, i18n: true}
+      - &image
+        name: image_url
+        label: Galvenais attēls
+        widget: image
+        required: false
+        i18n: duplicate
+        hint: 'Izvēlieties vai augšupielādējiet attēlu. Tā izkārtojumu nosaka vietnes veidne.'
+      - &alt
+        name: image_alt
+        label: Attēla apraksts
+        widget: string
+        required: false
+        i18n: true
+        hint: 'Ja pievienots attēls, obligāti īsi aprakstiet tajā redzamo.'
+      - &body
+        name: body_markdown
+        label: Pilns teksts
+        widget: richtext
+        i18n: true
+        buttons: [bold, link, bulleted-list]
+        editor_components: []
+        modes: [rich_text]
+      - &external {name: external_url, label: Papildu informācijas saite, widget: string, required: false, i18n: true}
+      - &featured {name: featured, label: Izcelt sākumlapā, widget: boolean, default: false, i18n: duplicate}
+      - &status {name: status, widget: hidden, default: published, i18n: duplicate}
+
+  - name: seminars
+    label: Semināri
+    label_singular: Seminārs
+    description: 'Jauni CMS semināri. Saglabājiet melnrakstu, pārbaudiet abas valodas un tad publicējiet. Esošie semināri joprojām rediģējami Google Sheets.'
+    folder: content/seminars
+    create: true
+    delete: true
+    format: json
+    extension: json
+    slug: '{{slug}}'
+    i18n: true
+    fields:
+      - {name: title, label: Nosaukums, widget: string, i18n: true}
+      - *published_at
+      - name: event_date
+        label: Semināra datums
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: DD.MM.YYYY
+        time_format: false
+        i18n: duplicate
+      - name: event_time
+        label: Sākuma laiks Rīgā
+        widget: string
+        required: false
+        pattern: ['^([01][0-9]|2[0-3]):[0-5][0-9]$', 'Ievadiet laiku, piemēram, 14:00.']
+        i18n: duplicate
+      - {name: speakers, label: Lektori, widget: string, required: false, i18n: true}
+      - {name: location, label: Norises vieta, widget: string, required: false, i18n: true}
+      - *summary
+      - *image
+      - *alt
+      - *body
+      - {name: registration_url, label: Reģistrācijas saite, widget: string, required: false, i18n: true}
+      - {name: recording_url, label: Ieraksta saite, widget: string, required: false, i18n: true}
+      - *external
+      - *featured
+      - *status

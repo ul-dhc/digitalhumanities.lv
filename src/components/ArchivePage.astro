@@ -5,7 +5,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import HomeBackLink from './HomeBackLink.astro';
 import archiveData from '../data/archive.json';
 import legacyLatvianData from '../data/legacy-lv-archive.json';
-import newData from '../data/new-entries.json';
+import { newsEntries as newData } from '../data/editorial-content';
 
 type Language = 'lv' | 'en';
 interface RecordItem {
