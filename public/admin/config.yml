@@ -132,6 +132,8 @@ collections:
     label_singular: Epizode
     description: 'Esošās un jaunās epizodes. Izmaiņas šeit atjaunina raidieraksta sadaļu; paziņojumu aktualitātēs vajadzības gadījumā pievienojiet atsevišķi.'
     folder: content/podcast
+    media_folder: /public/assets/podcast
+    public_folder: /assets/podcast
     create: true
     format: json
     extension: json
@@ -164,6 +166,8 @@ collections:
     label: Digitālās pētniecības seriāls
     label_singular: Videosērija
     folder: content/video-series
+    media_folder: /public/assets/digital-research-series
+    public_folder: /assets/digital-research-series
     create: true
     format: json
     extension: json
@@ -227,6 +231,6 @@ collections:
               - {name: theme, label: Tēma, widget: string}
               - {name: dates, label: Norises datumi, widget: string}
               - {name: place, label: Norises vieta, widget: string}
-              - {name: image, label: Attēls, widget: image, required: false}
+              - {name: image, label: Attēls, widget: image, required: false, media_folder: /public/assets/bssdh, public_folder: /assets/bssdh}
               - {name: topics, label: Tēmas un rīki, widget: list, required: false}
               - {name: externalUrl, label: Ārējās gada lapas saite, widget: string, required: false}
